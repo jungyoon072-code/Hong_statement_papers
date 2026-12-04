@@ -5,6 +5,26 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Independent Assessment of the Credibility of a Machine-Learning Model for Identifying Non-Credible Scholarly Journals is Required</title>
+<link>https://doi.org/10.64539/msts.v2i2.2026.601</link>
+<guid isPermaLink="false">10.64539/msts.v2i2.2026.601</guid>
+<pubDate>Sat, 05 Dec 2026 04:00:32 +0900</pubDate>
+<description>[한글 제목] 신뢰할 수 없는 학술지를 식별하기 위한 기계 학습 모델의 신빙성에 대한 독립적인 평가가 필요하다
+Methods in Science and Technology Studies · Teixeira da Silva
+
+The scientific community has interest in being able to differentiate a scholarly or academic journal from a non-scholarly one, even more so if the latter is hijacked or suspected to be predatory. Manual attempts to discern these two categories of journals have not been entirely successful for several years. The closest attempt to try and classify the “predatory” nature of open access journals was by Jeffrey Beall, but his original blacklists were discontinued in 2017. A study recently published in this journal used the Beall blacklists to develop a machine-learning model (DOI: 10.64539/msts.v2…</description>
+</item>
+<item>
+<title>From Trauma to Testimony: An Integrative Psychological Framework for Memory, Disclosure, and Investigative Interviewing in Criminal Cases</title>
+<link>https://doi.org/10.63056/jllsa.2.11.2026.479</link>
+<guid isPermaLink="false">10.63056/jllsa.2.11.2026.479</guid>
+<pubDate>Sat, 05 Dec 2026 04:00:32 +0900</pubDate>
+<description>[한글 제목] 트라우마에서 증언으로: 형사 사건에서의 기억, 사실 공개 및 수사면담을 위한 통합적 심리학적 틀
+Journal of Language, Literature &amp; Social Affairs · Ahsan
+
+Psychological evidence from witnesses and victims is central to criminal investigations, yet the interpretation of their accounts is frequently shaped by competing assumptions about trauma, emotional behaviour, and memory accuracy. This conceptual research article develops the Contextual Memory and Interviewing Framework (CMIF), a transparent model for examining how event exposure, selective encoding, postevent social information, disclosure conditions, interview practices, and independent corroboration jointly influence the informational value of testimony. Drawing on convergent insights from…</description>
+</item>
+<item>
 <title>Beyond Surrogate Accuracy: Credibility-Aware LLM-Guided Design Space Exploration for High-Level Synthesis</title>
 <link>https://doi.org/10.1145/3871844</link>
 <guid isPermaLink="false">10.1145/3871844</guid>
@@ -639,25 +659,5 @@ Fifty‐seven healthy adults underwent an IFI task, randomised to lying or truth
 Psychology, Crime &amp; Law · Coşkun, Uçar
 
 The ‘victim as everyman’ critique highlights how treating victims as a homogeneous group can obscure differences in their experiences and support needs. Using this critique as an interpretive lens, this study examined forensic interviewers’ experiences with victims with disabilities in Türkiye. Semi-structured interviews were conducted with 19 interviewers across seven judicial districts and analyzed using reflexive thematic analysis. Four interconnected themes described a progressive process. First, the absence of disability-specific training, information and protocols left interviewers unpre…</description>
-</item>
-<item>
-<title>When college students perceive GAI feedback as credible: the role of perceived GAI feedback credibility in promoting deep learning through cognitive engagement</title>
-<link>https://doi.org/10.3389/fpsyg.2026.1986129</link>
-<guid isPermaLink="false">10.3389/fpsyg.2026.1986129</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 대학생들이 GAI 피드백을 신뢰할 만하다고 인식할 때: 인지적 참여를 통한 심층 학습 촉진에서 GAI 피드백의 신빙성 인식이 수행하는 역할
-Frontiers in Psychology · Guo, Ren
-
-Generative artificial intelligence (GAI) has rapidly developed in higher education and has raised new questions from an educational psychology perspective. Why does GAI feedback promote meaningful learning for some college students but fail to produce similar learning benefits for others? To answer this question, this study develops a theoretical framework based on Information Processing Theory, Elaboration Likelihood Model, and Constructivist Learning Theory. This study examines how perceived GAI feedback credibility influences college students’ deep learning and explores the mediating role o…</description>
-</item>
-<item>
-<title>Deception Detection Technologies: Current Advances andForensic Challenges</title>
-<link>https://doi.org/10.3390/forensicsci6040094</link>
-<guid isPermaLink="false">10.3390/forensicsci6040094</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 거짓말 탐지 기술: 최신 발전 동향과 법의학적 과제
-Forensic Sciences · Llerena, Flor-Unda, Toscano-Villamarín, Chango
-
-Deception detection remains a significant challenge in forensic, security, and legal contexts because traditional tools, such as the polygraph, measure physiological responses associated with stress rather than deception itself. This scoping review examines current deception-detection technologies, with particular emphasis on their technological advances, challenge and limitations in forensic applications, and future research directions. Following the PRISMA-ScR guidelines, searches were conducted in Scopus, PubMed, IEEE Xplore, and ScienceDirect to identify 80 journal articles and conference …</description>
 </item>
 </channel></rss>
