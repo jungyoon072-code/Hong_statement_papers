@@ -1,0 +1,210 @@
+{
+ "generated_at": "2026-12-04T17:21:28+09:00",
+ "mode": "첫 수집",
+ "rescan_reason": "",
+ "sources": {
+  "crossref": {
+   "state": "ok",
+   "msg": "",
+   "name": "Crossref"
+  },
+  "europepmc": {
+   "state": "warn",
+   "msg": "초록 보강 중 접속 문제: 서버 오류(HTTP 503)",
+   "name": "Europe PMC"
+  },
+  "openalex": {
+   "state": "ok",
+   "msg": "",
+   "name": "OpenAlex"
+  },
+  "s2": {
+   "state": "warn",
+   "msg": "Semantic Scholar 가 바빠서 이번에는 건너뜀(다음 실행 때 다시 시도)",
+   "name": "Semantic Scholar"
+  },
+  "unpaywall": {
+   "state": "ok",
+   "msg": "",
+   "name": "Unpaywall"
+  },
+  "deepl": {
+   "state": "ok",
+   "msg": "이번 기간 사용량 199,803 / 1,000,000자",
+   "name": "DeepL"
+  }
+ },
+ "journals": {
+  "ejpalc": {
+   "ok": true,
+   "fetched": 20,
+   "since": "2024-12-04"
+  },
+  "lhb": {
+   "ok": true,
+   "fetched": 175,
+   "since": "2024-12-04"
+  },
+  "jarmc": {
+   "ok": true,
+   "fetched": 162,
+   "since": "2024-12-04"
+  },
+  "lcp": {
+   "ok": true,
+   "fetched": 116,
+   "since": "2024-12-04"
+  },
+  "pcl": {
+   "ok": true,
+   "fetched": 195,
+   "since": "2024-12-04"
+  },
+  "apj": {
+   "ok": true,
+   "fetched": 34,
+   "since": "2024-12-04"
+  },
+  "bsl": {
+   "ok": true,
+   "fetched": 133,
+   "since": "2024-12-04"
+  },
+  "acp": {
+   "ok": true,
+   "fetched": 315,
+   "since": "2024-12-04"
+  },
+  "ppl": {
+   "ok": true,
+   "fetched": 167,
+   "since": "2024-12-04"
+  },
+  "jpcp": {
+   "ok": true,
+   "fetched": 162,
+   "since": "2024-12-04"
+  },
+  "pppl": {
+   "ok": true,
+   "fetched": 92,
+   "since": "2024-12-04"
+  },
+  "jipop": {
+   "ok": true,
+   "fetched": 34,
+   "since": "2024-12-04"
+  },
+  "tva": {
+   "ok": true,
+   "fetched": 410,
+   "since": "2024-12-04"
+  },
+  "can": {
+   "ok": true,
+   "fetched": 896,
+   "since": "2024-12-04"
+  },
+  "cm": {
+   "ok": true,
+   "fetched": 160,
+   "since": "2024-12-04"
+  },
+  "jiv": {
+   "ok": true,
+   "fetched": 884,
+   "since": "2024-12-04"
+  },
+  "jecp": {
+   "ok": true,
+   "fetched": 402,
+   "since": "2024-12-04"
+  },
+  "jcsa": {
+   "ok": true,
+   "fetched": 142,
+   "since": "2024-12-04"
+  },
+  "acta": {
+   "ok": true,
+   "fetched": 3564,
+   "since": "2024-12-04"
+  },
+  "front": {
+   "ok": true,
+   "fetched": 12191,
+   "since": "2024-12-04"
+  },
+  "crpi": {
+   "ok": true,
+   "fetched": 169,
+   "since": "2024-12-04"
+  },
+  "jlsp": {
+   "ok": true,
+   "fetched": 91,
+   "since": "2024-12-04"
+  },
+  "jepa": {
+   "ok": true,
+   "fetched": 115,
+   "since": "2024-12-04"
+  },
+  "cjb": {
+   "ok": true,
+   "fetched": 196,
+   "since": "2024-12-04"
+  },
+  "mem": {
+   "ok": true,
+   "fetched": 194,
+   "since": "2024-12-04"
+  },
+  "jnb": {
+   "ok": true,
+   "fetched": 56,
+   "since": "2024-12-04"
+  },
+  "psybul": {
+   "ok": true,
+   "fetched": 154,
+   "since": "2024-12-04"
+  },
+  "pspi": {
+   "ok": true,
+   "fetched": 18,
+   "since": "2024-12-04"
+  },
+  "pps": {
+   "ok": true,
+   "fetched": 82,
+   "since": "2024-12-04"
+  },
+  "psysci": {
+   "ok": true,
+   "fetched": 124,
+   "since": "2024-12-04"
+  }
+ },
+ "counts": {
+  "total": 753,
+  "new_this_run": 753,
+  "removed_this_run": 0,
+  "pending": 43,
+  "journals_ok": 30,
+  "journals_failed": 0,
+  "translated_this_run": 757,
+  "translation_waiting": 707,
+  "translated_papers": 688
+ },
+ "deepl_usage": {
+  "count": 199803,
+  "limit": 1000000
+ },
+ "notes": [
+  "번역을 기다리는 논문 글 707건은 다음 실행 때 이어서 번역합니다.",
+  "초록이 아직 공개되지 않은 논문 43편은 초록이 나오면 다시 판별합니다."
+ ],
+ "openalex_key": true,
+ "last_success": "2026-12-04T17:21:28+09:00"
+}
