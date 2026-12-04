@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T17:21:28+09:00",
- "mode": "첫 수집",
+ "generated_at": "2026-12-04T18:20:49+09:00",
+ "mode": "수집",
  "rescan_reason": "",
  "sources": {
   "crossref": {
@@ -9,8 +9,8 @@
    "name": "Crossref"
   },
   "europepmc": {
-   "state": "warn",
-   "msg": "초록 보강 중 접속 문제: 서버 오류(HTTP 503)",
+   "state": "ok",
+   "msg": "",
    "name": "Europe PMC"
   },
   "openalex": {
@@ -19,8 +19,8 @@
    "name": "OpenAlex"
   },
   "s2": {
-   "state": "warn",
-   "msg": "Semantic Scholar 가 바빠서 이번에는 건너뜀(다음 실행 때 다시 시도)",
+   "state": "ok",
+   "msg": "",
    "name": "Semantic Scholar"
   },
   "unpaywall": {
@@ -30,181 +30,181 @@
   },
   "deepl": {
    "state": "ok",
-   "msg": "이번 기간 사용량 199,803 / 1,000,000자",
+   "msg": "이번 기간 사용량 399,585 / 1,000,000자",
    "name": "DeepL"
   }
  },
  "journals": {
   "ejpalc": {
    "ok": true,
-   "fetched": 20,
-   "since": "2024-12-04"
+   "fetched": 1,
+   "since": "2026-10-31"
   },
   "lhb": {
    "ok": true,
-   "fetched": 175,
-   "since": "2024-12-04"
+   "fetched": 2,
+   "since": "2026-11-20"
   },
   "jarmc": {
    "ok": true,
-   "fetched": 162,
-   "since": "2024-12-04"
+   "fetched": 3,
+   "since": "2026-11-30"
   },
   "lcp": {
    "ok": true,
-   "fetched": 116,
-   "since": "2024-12-04"
+   "fetched": 2,
+   "since": "2026-11-11"
   },
   "pcl": {
    "ok": true,
-   "fetched": 195,
-   "since": "2024-12-04"
+   "fetched": 2,
+   "since": "2026-12-01"
   },
   "apj": {
    "ok": true,
-   "fetched": 34,
-   "since": "2024-12-04"
+   "fetched": 1,
+   "since": "2026-11-22"
   },
   "bsl": {
    "ok": true,
-   "fetched": 133,
-   "since": "2024-12-04"
+   "fetched": 1,
+   "since": "2026-11-25"
   },
   "acp": {
    "ok": true,
-   "fetched": 315,
-   "since": "2024-12-04"
+   "fetched": 5,
+   "since": "2026-11-30"
   },
   "ppl": {
    "ok": true,
-   "fetched": 167,
-   "since": "2024-12-04"
+   "fetched": 14,
+   "since": "2026-10-25"
   },
   "jpcp": {
    "ok": true,
-   "fetched": 162,
-   "since": "2024-12-04"
+   "fetched": 3,
+   "since": "2026-11-28"
   },
   "pppl": {
    "ok": true,
-   "fetched": 92,
-   "since": "2024-12-04"
+   "fetched": 1,
+   "since": "2026-11-27"
   },
   "jipop": {
    "ok": true,
-   "fetched": 34,
-   "since": "2024-12-04"
+   "fetched": 2,
+   "since": "2026-11-07"
   },
   "tva": {
    "ok": true,
-   "fetched": 410,
-   "since": "2024-12-04"
+   "fetched": 3,
+   "since": "2026-11-23"
   },
   "can": {
    "ok": true,
-   "fetched": 896,
-   "since": "2024-12-04"
+   "fetched": 10,
+   "since": "2026-11-30"
   },
   "cm": {
    "ok": true,
-   "fetched": 160,
-   "since": "2024-12-04"
+   "fetched": 1,
+   "since": "2026-11-27"
   },
   "jiv": {
    "ok": true,
-   "fetched": 884,
-   "since": "2024-12-04"
+   "fetched": 1,
+   "since": "2026-11-27"
   },
   "jecp": {
    "ok": true,
-   "fetched": 402,
-   "since": "2024-12-04"
+   "fetched": 2,
+   "since": "2026-12-01"
   },
   "jcsa": {
    "ok": true,
-   "fetched": 142,
-   "since": "2024-12-04"
+   "fetched": 2,
+   "since": "2026-11-27"
   },
   "acta": {
    "ok": true,
-   "fetched": 3564,
-   "since": "2024-12-04"
+   "fetched": 37,
+   "since": "2026-11-30"
   },
   "front": {
    "ok": true,
-   "fetched": 12191,
-   "since": "2024-12-04"
+   "fetched": 146,
+   "since": "2026-12-01"
   },
   "crpi": {
    "ok": true,
-   "fetched": 169,
-   "since": "2024-12-04"
+   "fetched": 2,
+   "since": "2026-11-30"
   },
   "jlsp": {
    "ok": true,
-   "fetched": 91,
-   "since": "2024-12-04"
+   "fetched": 1,
+   "since": "2026-11-28"
   },
   "jepa": {
    "ok": true,
-   "fetched": 115,
-   "since": "2024-12-04"
+   "fetched": 1,
+   "since": "2026-11-27"
   },
   "cjb": {
    "ok": true,
-   "fetched": 196,
-   "since": "2024-12-04"
+   "fetched": 4,
+   "since": "2026-11-30"
   },
   "mem": {
    "ok": true,
-   "fetched": 194,
-   "since": "2024-12-04"
+   "fetched": 1,
+   "since": "2026-11-30"
   },
   "jnb": {
    "ok": true,
-   "fetched": 56,
-   "since": "2024-12-04"
+   "fetched": 1,
+   "since": "2026-11-29"
   },
   "psybul": {
    "ok": true,
-   "fetched": 154,
-   "since": "2024-12-04"
+   "fetched": 9,
+   "since": "2026-11-30"
   },
   "pspi": {
    "ok": true,
-   "fetched": 18,
-   "since": "2024-12-04"
+   "fetched": 3,
+   "since": "2026-06-01"
   },
   "pps": {
    "ok": true,
-   "fetched": 82,
-   "since": "2024-12-04"
+   "fetched": 2,
+   "since": "2026-11-21"
   },
   "psysci": {
    "ok": true,
-   "fetched": 124,
-   "since": "2024-12-04"
+   "fetched": 3,
+   "since": "2026-11-21"
   }
  },
  "counts": {
-  "total": 753,
-  "new_this_run": 753,
+  "total": 759,
+  "new_this_run": 6,
   "removed_this_run": 0,
-  "pending": 43,
+  "pending": 36,
   "journals_ok": 30,
   "journals_failed": 0,
-  "translated_this_run": 757,
-  "translation_waiting": 707,
-  "translated_papers": 688
+  "translated_this_run": 194,
+  "translation_waiting": 525,
+  "translated_papers": 759
  },
  "deepl_usage": {
-  "count": 199803,
+  "count": 399585,
   "limit": 1000000
  },
  "notes": [
-  "번역을 기다리는 논문 글 707건은 다음 실행 때 이어서 번역합니다.",
-  "초록이 아직 공개되지 않은 논문 43편은 초록이 나오면 다시 판별합니다."
+  "번역을 기다리는 논문 글 525건은 다음 실행 때 이어서 번역합니다.",
+  "초록이 아직 공개되지 않은 논문 36편은 초록이 나오면 다시 판별합니다."
  ],
  "openalex_key": true,
- "last_success": "2026-12-04T17:21:28+09:00"
+ "last_success": "2026-12-04T18:20:49+09:00"
 }

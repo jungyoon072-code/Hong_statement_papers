@@ -2,153 +2,153 @@
  "journals": {
   "ejpalc": {
    "watermark": "2026-11-03",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 20
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 1
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 175
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-03",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 162
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 3
   },
   "lcp": {
    "watermark": "2026-11-14",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 116
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 2
   },
   "pcl": {
    "watermark": "2026-12-04",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 195
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 2
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 34
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 1
   },
   "bsl": {
    "watermark": "2026-11-28",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 133
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 1
   },
   "acp": {
    "watermark": "2026-12-03",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 315
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 5
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 167
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-01",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 162
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 3
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 92
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 1
   },
   "jipop": {
    "watermark": "2026-11-10",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 34
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 2
   },
   "tva": {
    "watermark": "2026-11-26",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 410
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 3
   },
   "can": {
    "watermark": "2026-12-03",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 896
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 10
   },
   "cm": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 160
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 1
   },
   "jiv": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 884
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 1
   },
   "jecp": {
    "watermark": "2026-12-04",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 402
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 2
   },
   "jcsa": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 142
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 2
   },
   "acta": {
-   "watermark": "2026-12-03",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 3564
+   "watermark": "2026-12-04",
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 37
   },
   "front": {
    "watermark": "2026-12-04",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 12191
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 146
   },
   "crpi": {
    "watermark": "2026-12-03",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 169
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 2
   },
   "jlsp": {
    "watermark": "2026-12-01",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 91
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 1
   },
   "jepa": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 115
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-03",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 196
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 4
   },
   "mem": {
    "watermark": "2026-12-03",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 194
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 1
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 56
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-03",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 154
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 9
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 18
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 3
   },
   "pps": {
    "watermark": "2026-11-24",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 82
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 2
   },
   "psysci": {
    "watermark": "2026-11-24",
-   "last_ok": "2026-12-04T17:21:28+09:00",
-   "fetched": 124
+   "last_ok": "2026-12-04T18:20:49+09:00",
+   "fetched": 3
   }
  },
  "broad": {
@@ -365,88 +365,6 @@
    "date": "2026-12-01",
    "date_prec": "day",
    "created": "2026-12-01",
-   "since": "2026-12-04"
-  },
-  {
-   "doi": "10.1016/j.chiabu.2026.108453",
-   "title": "The contribution of child death review to identifying child maltreatment deaths and sudden unexpected infant deaths in Taiwan, 2020–2023",
-   "journal": "Child Abuse & Neglect",
-   "jid": "can",
-   "group": "child",
-   "authors": [
-    {
-     "g": "Chun-Chih",
-     "f": "Peng"
-    },
-    {
-     "g": "Frank Leigh",
-     "f": "Lu"
-    },
-    {
-     "g": "Jung",
-     "f": "Lee"
-    },
-    {
-     "g": "Chia-Hsiang",
-     "f": "Hsu"
-    },
-    {
-     "g": "Yi-Jing",
-     "f": "Lin"
-    },
-    {
-     "g": "Ching-Fen",
-     "f": "Shen"
-    },
-    {
-     "g": "Tsung-Hsueh",
-     "f": "Lu"
-    }
-   ],
-   "date": "2026-12-02",
-   "date_prec": "day",
-   "created": "2026-12-02",
-   "volume": "183",
-   "page": "108453",
-   "article_number": "108453",
-   "since": "2026-12-04"
-  },
-  {
-   "doi": "10.1016/j.chiabu.2026.108423",
-   "title": "What are the barriers and facilitators to recognising and reporting of child abuse by acute hospital-based health and social care professionals? A scoping review",
-   "journal": "Child Abuse & Neglect",
-   "jid": "can",
-   "group": "child",
-   "authors": [
-    {
-     "g": "Susan",
-     "f": "Roe"
-    },
-    {
-     "g": "Suja",
-     "f": "Somanadhan"
-    },
-    {
-     "g": "Sarah",
-     "f": "Roarty"
-    },
-    {
-     "g": "Jim",
-     "f": "Hickson"
-    },
-    {
-     "g": "Brynne",
-     "f": "Gilmore"
-    }
-   ],
-   "date": "2026-12-02",
-   "date_prec": "day",
-   "created": "2026-12-02",
-   "volume": "183",
-   "page": "108423",
-   "article_number": "108423",
-   "oa_url": "https://doi.org/10.2139/ssrn.7154700",
-   "oa_status": "green",
    "since": "2026-12-04"
   },
   {
@@ -711,40 +629,6 @@
    "page": "108268",
    "article_number": "108268",
    "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108268",
-   "oa_status": "cc",
-   "since": "2026-12-04"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108245",
-   "title": "Spotting changes in a dynamic world: the interplay of autistic and psychotic traits on change inference",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "R.S.",
-     "f": "Lisøy"
-    },
-    {
-     "g": "E.F.",
-     "f": "Steen"
-    },
-    {
-     "g": "G.",
-     "f": "Pfuhl"
-    },
-    {
-     "g": "R.",
-     "f": "Biegler"
-    }
-   ],
-   "date": "2026-12-03",
-   "date_prec": "day",
-   "created": "2026-12-03",
-   "volume": "271",
-   "page": "108245",
-   "article_number": "108245",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108245",
    "oa_status": "cc",
    "since": "2026-12-04"
   },
@@ -1182,162 +1066,6 @@
    "since": "2026-12-04"
   },
   {
-   "doi": "10.1080/09658211.2026.2765350",
-   "title": "Expanding the collectives in collective future thinking: the valence of future thinking depends on the group people are thinking about",
-   "journal": "Memory",
-   "jid": "mem",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Elija S.",
-     "f": "Hicks",
-     "a": "Furman University"
-    },
-    {
-     "g": "Alexa K.",
-     "f": "Rosenblatt",
-     "a": "Furman University"
-    },
-    {
-     "g": "Roy M.",
-     "f": "Bower",
-     "a": "Furman University"
-    },
-    {
-     "g": "Adam L.",
-     "f": "Putnam",
-     "o": "0000-0002-8708-9268",
-     "a": "Furman University"
-    }
-   ],
-   "date": "2026-12-03",
-   "date_prec": "day",
-   "created": "2026-12-03",
-   "page": "1-15",
-   "since": "2026-12-04"
-  },
-  {
-   "doi": "10.1037/bul0000536",
-   "title": "On the crucial role of community support for transparent research syntheses.",
-   "journal": "Psychological Bulletin",
-   "jid": "psybul",
-   "group": "top",
-   "authors": [
-    {
-     "g": "Blair T.",
-     "f": "Johnson",
-     "o": "0000-0002-2688-0398"
-    }
-   ],
-   "date": "2026-12-03",
-   "date_prec": "day",
-   "created": "2026-12-03",
-   "volume": "152",
-   "issue": "11-12",
-   "page": "908-909",
-   "since": "2026-12-04"
-  },
-  {
-   "doi": "10.1037/bul0000538",
-   "title": "When power tempers risk-taking: A meta-analytic review on the moderating role of diverse pathways to other-orientation.",
-   "journal": "Psychological Bulletin",
-   "jid": "psybul",
-   "group": "top",
-   "authors": [
-    {
-     "g": "Eftychia",
-     "f": "Stamkou",
-     "o": "0000-0003-4393-3639"
-    },
-    {
-     "g": "František",
-     "f": "Bartoš",
-     "o": "0000-0002-0018-5573"
-    },
-    {
-     "g": "Andrew",
-     "f": "Choi",
-     "o": "0000-0002-5726-9145"
-    },
-    {
-     "g": "Cameron",
-     "f": "Anderson"
-    }
-   ],
-   "date": "2026-12-03",
-   "date_prec": "day",
-   "created": "2026-12-03",
-   "volume": "152",
-   "issue": "11-12",
-   "page": "821-852",
-   "oa_url": "https://doi.org/10.1037/bul0000538",
-   "oa_status": "cc",
-   "since": "2026-12-04"
-  },
-  {
-   "doi": "10.1037/bul0000539",
-   "title": "Examination of the benefits of inhibitory retrieval strategies across human fear extinction and exposure-based interventions: A qualitative and meta-analytic review.",
-   "journal": "Psychological Bulletin",
-   "jid": "psybul",
-   "group": "top",
-   "authors": [
-    {
-     "g": "Sarah C.",
-     "f": "Jessup",
-     "o": "0000-0003-4162-965X"
-    },
-    {
-     "g": "Bunmi O.",
-     "f": "Olatunji"
-    }
-   ],
-   "date": "2026-12-03",
-   "date_prec": "day",
-   "created": "2026-12-03",
-   "volume": "152",
-   "issue": "11-12",
-   "page": "853-884",
-   "since": "2026-12-04"
-  },
-  {
-   "doi": "10.1037/bul0000543",
-   "title": "Decoding speech modulation across registers: A Bayesian network meta-analysis of acoustic patterns in infant-, foreigner-, and pet-directed speech.",
-   "journal": "Psychological Bulletin",
-   "jid": "psybul",
-   "group": "top",
-   "authors": [
-    {
-     "g": "Yu",
-     "f": "Zhang"
-    },
-    {
-     "g": "Jin",
-     "f": "Wang"
-    },
-    {
-     "g": "Min",
-     "f": "Zhu"
-    },
-    {
-     "g": "Zhongzheng",
-     "f": "Zhang",
-     "o": "0009-0006-8722-3726"
-    },
-    {
-     "g": "Fei",
-     "f": "Chen",
-     "o": "0000-0002-4500-2590"
-    }
-   ],
-   "date": "2026-12-03",
-   "date_prec": "day",
-   "created": "2026-12-03",
-   "volume": "152",
-   "issue": "11-12",
-   "page": "885-907",
-   "since": "2026-12-04"
-  },
-  {
    "doi": "10.1037/bul0000538.supp",
    "title": "Supplemental Material for When Power Tempers Risk-Taking: A Meta-Analytic Review on the Moderating Role of Diverse Pathways to Other-Orientation",
    "journal": "Psychological Bulletin",
@@ -1441,6 +1169,44 @@
    "page": "106723",
    "article_number": "106723",
    "since": "2026-12-04"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108229",
+   "title": "From AI literacy to academic AI use: Modeling AI practices and competencies among secondary education students",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Belén",
+     "f": "Donate-Beby",
+     "o": "0000-0002-2722-1140"
+    },
+    {
+     "g": "Marta",
+     "f": "López-Costa",
+     "o": "0000-0003-0199-4089"
+    },
+    {
+     "g": "Antoni",
+     "f": "Badia",
+     "o": "0000-0003-1294-8061"
+    },
+    {
+     "g": "Lorena",
+     "f": "Becerril Balín",
+     "o": "0000-0001-6357-1300"
+    }
+   ],
+   "date": "2026-12-04",
+   "date_prec": "day",
+   "created": "2026-12-04",
+   "volume": "272",
+   "page": "108229",
+   "article_number": "108229",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108229",
+   "oa_status": "cc",
+   "since": "2026-12-04"
   }
  ],
  "rejected": {
@@ -1500,6 +1266,7 @@
   "10.1016/j.actpsy.2026.108240": "2026-12-02",
   "10.1016/j.actpsy.2026.108241": "2026-11-27",
   "10.1016/j.actpsy.2026.108243": "2026-11-28",
+  "10.1016/j.actpsy.2026.108245": "2026-12-03",
   "10.1016/j.actpsy.2026.108246": "2026-12-01",
   "10.1016/j.actpsy.2026.108247": "2026-12-02",
   "10.1016/j.actpsy.2026.108248": "2026-11-28",
@@ -1515,10 +1282,12 @@
   "10.1016/j.actpsy.2026.108269": "2026-12-02",
   "10.1016/j.chiabu.2026.108401": "2026-11-24",
   "10.1016/j.chiabu.2026.108407": "2026-11-30",
+  "10.1016/j.chiabu.2026.108423": "2026-12-02",
   "10.1016/j.chiabu.2026.108431": "2026-11-24",
   "10.1016/j.chiabu.2026.108435": "2026-12-02",
   "10.1016/j.chiabu.2026.108444": "2026-12-02",
   "10.1016/j.chiabu.2026.108448": "2026-11-27",
+  "10.1016/j.chiabu.2026.108453": "2026-12-02",
   "10.1016/j.jecp.2026.106711": "2026-11-25",
   "10.1016/j.jecp.2026.106713": "2026-11-27",
   "10.1016/j.jecp.2026.106714": "2026-11-27",
@@ -1526,8 +1295,13 @@
   "10.1016/j.jecp.2026.106716": "2026-12-01",
   "10.1016/j.jecp.2026.106717": "2026-11-30",
   "10.1016/j.jecp.2026.106719": "2026-11-30",
+  "10.1037/bul0000536": "2026-12-03",
+  "10.1037/bul0000538": "2026-12-03",
+  "10.1037/bul0000539": "2026-12-03",
+  "10.1037/bul0000543": "2026-12-03",
   "10.1037/xap0000594": "2026-11-30",
   "10.1080/09658211.2026.2763605": "2026-11-25",
+  "10.1080/09658211.2026.2765350": "2026-12-03",
   "10.1080/09658211.2026.2766321": "2026-11-25",
   "10.1080/10538712.2026.2766858": "2026-11-27",
   "10.1080/1068316x.2026.2771948": "2026-12-01",
@@ -1881,5 +1655,5 @@
   "10.3389/fpsyg.2026.2054846": "2026-12-04",
   "10.5093/apj2026a9c": "2026-11-25"
  },
- "last_success": "2026-12-04T17:21:28+09:00"
+ "last_success": "2026-12-04T18:20:49+09:00"
 }

@@ -5,6 +5,68 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Beyond Surrogate Accuracy: Credibility-Aware LLM-Guided Design Space Exploration for High-Level Synthesis</title>
+<link>https://doi.org/10.1145/3871844</link>
+<guid isPermaLink="false">10.1145/3871844</guid>
+<pubDate>Fri, 04 Dec 2026 18:20:49 +0900</pubDate>
+<description>[한글 제목] 대리 모델의 정확도를 넘어: 고수준 합성을 위한 신빙성 기반 LLM 유도 설계 공간 탐색
+ACM Transactions on Reconfigurable Technology and Systems · Yan, Chen, Chen, Huang, Cheng, Zhu
+
+High-level synthesis (HLS) automates the translation of C/C++ programs into register-transfer level (RTL) implementations, yet achieving high-quality designs still requires navigating a vast pragma configuration space. Model-free design space exploration (DSE) incurs prohibitive synthesis costs, whereas model-based DSE relies on surrogate predictors that often generalize poorly in sparse, highly nonlinear configuration spaces—degrading Bayesian optimization (BO) when uncertainty estimates become unreliable for out-of-distribution inputs. We propose LENS-HLS, a two-stage DSE framework that inte…</description>
+</item>
+<item>
+<title>The Psychology of Disclosure after Childhood Sexual Abuse</title>
+<link>https://doi.org/10.36948/ijfmr.2026.v08i06.93315</link>
+<guid isPermaLink="false">10.36948/ijfmr.2026.v08i06.93315</guid>
+<pubDate>Fri, 04 Dec 2026 18:20:49 +0900</pubDate>
+<description>[한글 제목] 아동기 성적 학대 후의 고백에 관한 심리학
+International Journal For Multidisciplinary Research · Joshi, Tomar
+
+Childhood sexual abuse (CSA) is a profound form of trauma that could result in psychological, interpersonal, and social consequences. The sharing of such trauma becomes an essential part of healing, but the disclosure here, rather than being a single event, is actually a much more complex process. The decision to reveal such traumatic experiences is often influenced by many factors such as relationship with the perpetrator, fear, shame, self-blame, threats, family relationships, social stigma, and expectations concerning the response of others. Sharing of trauma is not the only factor responsi…</description>
+</item>
+<item>
+<title>Perceptions of precision health research participation: a cognitive interview study</title>
+<link>https://doi.org/10.1186/s12889-026-30638-9</link>
+<guid isPermaLink="false">10.1186/s12889-026-30638-9</guid>
+<pubDate>Fri, 04 Dec 2026 18:20:49 +0900</pubDate>
+<description>[한글 제목] 정밀 의학 연구 참여에 대한 인식: 인지면담 연구
+BMC Public Health · Werner, Karim, Cunningham, Moultrie, Goodwine, Ueberroth 외
+
+The Precision rEsearCh pArticipatioN (PECAN) study aims to explore factors that influence perceptions of precision health research participation - defined as research integrating genetic, behavioral, and environmental determinants to tailor individualized disease prevention and treatment - focusing on diverse communities in South Carolina. The objective is to identify factors influencing participation in precision health research and inform strategies to reduce barriers among populations disproportionately affected by health disparities. To ensure the cultural accessibility and comprehensibili…</description>
+</item>
+<item>
+<title>P-1555. Cognitive Interview Guided Refinement of a Pre-Vaccination Immunodeficiency Screening Instrument for Pediatric Oral Polio Vaccine Administration: First Round Findings From the CRIST Project</title>
+<link>https://doi.org/10.1093/ofid/ofag633.1450</link>
+<guid isPermaLink="false">10.1093/ofid/ofag633.1450</guid>
+<pubDate>Fri, 04 Dec 2026 18:20:49 +0900</pubDate>
+<description>[한글 제목] P-1555. 소아 경구 소아마비 백신 접종을 위한 백신 접종 전 면역결핍 선별 도구의 인지면담 기반 개선: CRIST 프로젝트의 1차 결과
+Open Forum Infectious Diseases · Tadakamalla, Jayaprakash, Pedarasi, Meesala, Kancharla, Chava 외
+
+Background:
+
+Per WHO guidance, oral poliovirus vaccine (OPV) is contraindicated in severely immunocompromised children. India's Intensified Pulse Polio Immunization (IPPI) vaccinates without an immune status assessment. We developed the Child Risk Identification Screening Tool (CRIST), a three-item caregiver-reported instrument, refined through internal team review and first-round cognitive interviews with caregivers.Appendix:Semi-Structured Interview GuideA standardized six-item cognitive interview protocol designed to evaluate candidate parent-facing immunodeficiency screening questions acro…</description>
+</item>
+<item>
+<title>The association between egalitarian gender perception and stereotype-consistent false memories: an individual differences approach</title>
+<link>https://doi.org/10.1007/s10339-026-01411-y</link>
+<guid isPermaLink="false">10.1007/s10339-026-01411-y</guid>
+<pubDate>Fri, 04 Dec 2026 18:20:49 +0900</pubDate>
+<description>[한글 제목] 평등주의적 성별 인식과 고정관념에 부합하는 허위기억 간의 연관성: 개인차 접근법
+Cognitive Processing · Şahin
+
+This study examined whether individual differences in egalitarian gender perception are associated with memory accuracy and response confidence for gender-themed versus neutral material in the Deese-Roediger-McDermott (DRM) paradigm. A sample of 195 adults completed the Gender Perception Scale and a DRM recognition task that included gender-themed and neutral lists. Egalitarian gender perception was unrelated to global recognition sensitivity (d'). More egalitarian perceptions were associated with higher hit rates for studied words from gender-themed lists and fewer false alarms to gender-them…</description>
+</item>
+<item>
+<title>Comparative Study of Admissibility and Credibility of Child Witness under Law and Practice in Pakistan and India</title>
+<link>https://doi.org/10.35484/pssr.2024(8-iv)27</link>
+<guid isPermaLink="false">10.35484/pssr.2024(8-iv)27</guid>
+<pubDate>Fri, 04 Dec 2026 18:20:49 +0900</pubDate>
+<description>[한글 제목] 파키스탄과 인도의 법률 및 실무에 따른 아동 증인의 증거능력 및 신빙성에 관한 비교 연구
+Pakistan Social Sciences Review · Kauser, Leghari, Soomro
+
+The object of present research is to compare the credibility of child witness in Pakistan and India and to determine how to determine and solve the issues of competency and admissibility of testimony of child witness is dealt in Pakistan and India with reference to international Human rights laws. Under Qanun-e-Shahadat, Article 3, the question of "who may testify" and the definition of a witness are covered. The article states categorically that everyone is competent to witness, with the exception of those whom the court determines are too young, infirm, or otherwise unable to grasp the quest…</description>
+</item>
+<item>
 <title>مفاهيم ودلالات الخداع اللفظية وغير اللفظية في اللغة الكردية Conceptual and Semiotic Cues of Verbal and Non-verbal Deception in KurdishLanguage</title>
 <link>https://doi.org/10.66026/ss6k8n93</link>
 <guid isPermaLink="false">10.66026/ss6k8n93</guid>
@@ -597,87 +659,5 @@ Generative artificial intelligence (GAI) has rapidly developed in higher educati
 Forensic Sciences · Llerena, Flor-Unda, Toscano-Villamarín, Chango
 
 Deception detection remains a significant challenge in forensic, security, and legal contexts because traditional tools, such as the polygraph, measure physiological responses associated with stress rather than deception itself. This scoping review examines current deception-detection technologies, with particular emphasis on their technological advances, challenge and limitations in forensic applications, and future research directions. Following the PRISMA-ScR guidelines, searches were conducted in Scopus, PubMed, IEEE Xplore, and ScienceDirect to identify 80 journal articles and conference …</description>
-</item>
-<item>
-<title>The history of an idea: The cognitive interview</title>
-<link>https://doi.org/10.1111/lcrp.70066</link>
-<guid isPermaLink="false">10.1111/lcrp.70066</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 한 아이디어의 역사: 인지면담
-Legal and Criminological Psychology · Fisher, Geiselman, Ashkenazi
-
-Purpose:
-
-We describe here the 40‐year history of the Cognitive Interview (CI) protocol, which was developed initially to enhance victim and witness recall of crime.
-
-Methods:
-
-We begin with the serendipitous events that led to the creation of the CI, initially a simple procedure, and then describe the various events and encounters that led to revising the technique. Much of the development of the CI benefited from our learning from other psychologists and real‐world practitioners.
-
-Results:
-
-We describe the controlled, laboratory testing of the CI, and equally important, testing in real‐world…</description>
-</item>
-<item>
-<title>Enhancing Ecological Validity in Forensic Assessments: Immediate and Delayed Suggestibility Across Video Viewing and Spoken Narrative Modalities</title>
-<link>https://doi.org/10.1002/bsl.70102</link>
-<guid isPermaLink="false">10.1002/bsl.70102</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 법의학적 평가에서 생태적 타당성 강화: 영상 시청 및 구두 서술 방식에 따른 즉각적 및 지연적 피암시성
-Behavioral Sciences &amp; the Law · Giostra, Morresi, Ottaviani, Vagni
-
-In forensic contexts, measuring witness suggestibility is a key issue; however, existing tools typically assess suggestibility vulnerability regarding spoken narrative memory. The main aim of this study is to measure immediate and delayed suggestibility concerning episodic memory—elicited via audiovisual stimuli—using a novel tool: the Suggestive Eyewitness Memory Interview (SEMI). A total of 144 adult participants were administered both the SEMI and the Gudjonsson Suggestibility Scale 2 (GSS2). The SEMI demonstrated satisfactory fit indices and convergent validity with the GSS2. A comparison …</description>
-</item>
-<item>
-<title>“Something was happening, and on the other hand, it wasn't”: Relational knowledge formation in intrafamilial child sexual abuse</title>
-<link>https://doi.org/10.1016/j.chiabu.2026.108382</link>
-<guid isPermaLink="false">10.1016/j.chiabu.2026.108382</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] “무언가 일어나고 있는 것 같기도 하고, 또 그렇지 않은 것 같기도 했다”: 가족 내 아동 성학대 사례에서 나타나는 관계적 지식 형성
-Child Abuse &amp; Neglect · Klebanov, Katz
-
-BACKGROUND: Intrafamilial child sexual abuse (IFCSA) frequently occurs in the presence of significant others who face complex challenges in recognizing the abuse. While research has increasingly examined disclosure and meaning-making in IFCSA contexts, comparatively little is known about how survivors come to know, interpret, and sustain knowledge of abuse within relational environments characterized by silencing and non-recognition. OBJECTIVE: This study examines how adult survivors of IFCSA come to know abuse that occurred in the presence of significant others who did not recognize it, and h…</description>
-</item>
-<item>
-<title>Ethical decision-making for large language model use: a six-step model for mental health professionals</title>
-<link>https://doi.org/10.3389/fpsyg.2026.1998626</link>
-<guid isPermaLink="false">10.3389/fpsyg.2026.1998626</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 대규모 언어 모델 활용을 위한 윤리적 의사결정: 정신건강 전문가를 위한 6단계 모델
-Frontiers in Psychology · Fulmer, Xiong, Zhai, Lee, Nkya, Naugle
-
-This article presents a six-step ethical decision-making model for mental health professionals confronted with ethical concerns arising when clients use large language models (LLMs) for mental health support. LLMs may introduce ethical problems that existing decision-making models were not designed to address. To provide guidance, we synthesized two bodies of research, the first concerning ethical risks posed by LLM use, and the second about existing decision-making models, to create a new model designed specifically for LLM and AI-related ethical issues. Our model addresses AI-specific phenom…</description>
-</item>
-<item>
-<title>Swedish Police Instructors’ Experiences of Training Investigative Interviewing</title>
-<link>https://doi.org/10.22215/apb.v3i4.6253</link>
-<guid isPermaLink="false">10.22215/apb.v3i4.6253</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 스웨덴 경찰 강사들의 수사면담 훈련 경험
-Applied Police Briefings · Ericsson, Öman Ekervhén, Nyström, Stenlund, Davis
-
-Swedish police instructors report three main interpersonal skills as important for interviewing: perspective taking, rapport, and social and situational flexibility.
-To optimize instruction, the instructors focus on bridging theory and practice through flexible, diverse scenarios tailored to student needs. However, these efforts are often hampered by limited training resources.
-Police instructors play a key role in actively modelling the importance of interpersonal skills for interviewing. Policy makers must also facilitate opportunity for practice and reflection to promote the transfer of the…</description>
-</item>
-<item>
-<title>Legal Evidence–Authority Dissociation in juror judgment: a multistudy reanalysis of memory contamination and AI advice</title>
-<link>https://doi.org/10.3389/fpsyg.2026.1956486</link>
-<guid isPermaLink="false">10.3389/fpsyg.2026.1956486</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 법적 증거와 권위 간의 분리 현상이 배심원 판단에 미치는 영향: 기억 오염 및 AI 조언에 대한 다중 연구 재분석
-Frontiers in Psychology · Xie
-
-Introduction:
-
-Legal decision makers may remember information without using it to update a legal judgment, and may respond differently to the same recommendation depending on its attributed source. LEAD separates these processes into memory-entry, judgment-incorporation, and authority-deference gates.
-
-Methods:
-
-We reanalyzed three public, de-identified datasets: one jury-deliberation misinformation study and two preregistered judge-versus-artificial-intelligence sentencing studies. We compared gate-specific estimates while retaining study-specific outcomes and raw units.
-
-Results:
-
-In Study 1…</description>
 </item>
 </channel></rss>
