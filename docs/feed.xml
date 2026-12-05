@@ -5,6 +5,16 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Digital Sustainability Communication on Climate Change: Credibility Assessment, Information Skepticism, And Pro-Environmental Action</title>
+<link>https://doi.org/10.55677/craj/10-2026-vol03i11</link>
+<guid isPermaLink="false">10.55677/craj/10-2026-vol03i11</guid>
+<pubDate>Sun, 06 Dec 2026 03:45:38 +0900</pubDate>
+<description>[한글 제목] 기후 변화에 관한 디지털 지속가능성 커뮤니케이션: 신빙성 평가, 정보 회의주의, 그리고 친환경 행동
+Contemporary Research Analysis Journal · Venus
+
+People are increasingly coming across climate change information on social media, but the value of that information is ultimately down to how people assess its credibility and whether it leads to any real change. This qualitative study looks at how people assess climate information on social media, what makes them question its validity, and how that information relates to actual pro-environmental behavior. It is based on interviews with 25 social media users aged 18–64 who had come across climate change content on social media in the three months prior to data collection. The interview data we…</description>
+</item>
+<item>
 <title>Breaking the Silence: Factors Associated with Likelihood of Reporting Sexual Assault Among Young Females in Lebanon</title>
 <link>https://doi.org/10.1177/08862605261500456</link>
 <guid isPermaLink="false">10.1177/08862605261500456</guid>
@@ -643,21 +653,5 @@ N
 AIP Advances · Jin
 
 Identifying deceptive statements accurately remains challenging due to subtle linguistic cues, contextual ambiguity, and domain variability. The suggested model includes several state-of-the-art elements, such as RoBERTa-based contextual word embeddings, a bidirectional gated recurrent unit (BiGRU) for sequential modeling, and an enhanced running game optimization (ERGO) algorithm for hyperparameter optimization. RoBERTa offers highly contextualized textual input representations, whereas the BiGRU layer focuses on these representations by learning bidirectional temporal dependencies. ERGO opti…</description>
-</item>
-<item>
-<title>The lie in the eyes: Ocular indicators and machine‐learning models with a cognitive load paradigm to detect lying</title>
-<link>https://doi.org/10.1111/lcrp.70074</link>
-<guid isPermaLink="false">10.1111/lcrp.70074</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 눈에 드러나는 거짓말: 거짓말 탐지를 위한 인지 부하 패러다임을 활용한 안구 지표 및 기계 학습 모델
-Legal and Criminological Psychology · Preti, Melis, Barbieri, Sartori, Crippa, Zago 외
-
-Purpose:
-
-Behavioural and ocular markers may provide reliable indicators of lying, although their combined use remains underexplored. This study examined whether eye‐tracking could contribute to the detection of lying using an Induced fake identity (IFI) paradigm, considering the association between pupillary dynamics, eye‐blinks and behavioural indices of lying. Machine learning was also used to assess the predictive value of these measures.
-
-Methods:
-
-Fifty‐seven healthy adults underwent an IFI task, randomised to lying or truth‐telling conditions. Participants responded to Control, Expected…</description>
 </item>
 </channel></rss>
