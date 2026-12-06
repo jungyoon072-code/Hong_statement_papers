@@ -5,6 +5,16 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Prep Genius AI: An LLM-Powered, Resume-Based Voice Interview System with Company-Specific Preparation, Practice Modules and Progress Analytics</title>
+<link>https://doi.org/10.26562/ijirae.2026.v1311.06</link>
+<guid isPermaLink="false">10.26562/ijirae.2026.v1311.06</guid>
+<pubDate>Mon, 07 Dec 2026 03:43:04 +0900</pubDate>
+<description>[한글 제목] Prep Genius AI: LLM 기반의 이력서 중심 음성 면접 시스템으로, 기업별 맞춤형 준비 자료, 연습 모듈 및 진행 상황 분석 기능을 제공합니다.
+International Journal of Innovative Research in Advanced Engineering · Basha
+
+Preparing for technical hiring interviews needs practice that reflects a candidate’s own resume, spoken delivery and target role, yet most mock-interview tools use generic question lists, give opaque scores and leave aptitude, coding and behavioural practice in separate places. This paper presents Prep Genius AI, a browser-based platform in which a candidate uploads a resume and takes a spoken mock interview with an LLM-driven interviewer. Questions follow a fixed 11-slot question tree (3HR and 8 technical) adapted to the candidate’s experience level, with contextual follow-ups, a four-check d…</description>
+</item>
+<item>
 <title>From Trauma to Testimony: An Integrative Psychological Framework for Memory, Disclosure, and Investigative Interviewing in Criminal Cases</title>
 <link>https://doi.org/10.63056/jllsa.2.3.2026.479</link>
 <guid isPermaLink="false">10.63056/jllsa.2.3.2026.479</guid>
@@ -638,19 +648,5 @@ Sexual abuse victimization of both children and adults is too common, yet signif
 Applied Cognitive Psychology · He, Ji, Ran, Cui, Yan, Liang
 
 Lie detection research has increasingly turned to artificial intelligence, yet the application of large language models (LLMs) remains underexplored for transcribed oral narratives. We compared five LLMs (Gemini‐3‐flash, Gemini‐3‐pro, Deepseek‐v4‐flash, GPT‐5.6‐luna, and Grok‐4) in classifying truthful and deceptive statements from interview transcripts of oral travel narratives collected from 95 Chinese‐speaking participants. Guided by Criteria‐Based Content Analysis (CBCA), Reality Monitoring (RM), and the Verifiability Approach (VA), theory‐driven prompts instructed models to score five nar…</description>
-</item>
-<item>
-<title>Confirmation Bias in Police Witness Interviews: On the Influence of Prior Information on CBCA Ratings and Credibility Judgments among Criminal Investigators and Law Students</title>
-<link>https://doi.org/10.1007/s11896-026-09873-8</link>
-<guid isPermaLink="false">10.1007/s11896-026-09873-8</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 경찰의 목격자 조사에서 나타나는 확증 편향: 형사 수사관과 법학도들의 CBCA 평가 및 신빙성 판단에 대한 사전 정보의 영향에 관하여
-Journal of Police and Criminal Psychology · Kemme, Posch
-
-Criteria-Based Content Analysis (CBCA) is the primary instrument used to evaluate the quality of a statement. To date, little research has examined whether CBCA is susceptible to cognitive bias, and existing findings are inconsistent. In this paper, we investigate how prior information about a witness, provided to detectives (Study 1,
-N
-= 91) and law students (Study 2,
-N
-= 231), influences the perceived content quality of a statement using CBCA, the credibility ratings of the statement and of the victim-witness. Participants watched one of two videos of real witness interrogations regarding an…</description>
 </item>
 </channel></rss>
