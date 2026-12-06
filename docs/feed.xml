@@ -5,6 +5,15 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>From Trauma to Testimony: An Integrative Psychological Framework for Memory, Disclosure, and Investigative Interviewing in Criminal Cases</title>
+<link>https://doi.org/10.63056/jllsa.2.3.2026.479</link>
+<guid isPermaLink="false">10.63056/jllsa.2.3.2026.479</guid>
+<pubDate>Sun, 06 Dec 2026 18:45:31 +0900</pubDate>
+<description>Journal of Language, Literature &amp; Social Affairs · Ahsan
+
+Psychological evidence from witnesses and victims is central to criminal investigations, yet the interpretation of their accounts is frequently shaped by competing assumptions about trauma, emotional behaviour, and memory accuracy. This conceptual research article develops the Contextual Memory and Interviewing Framework (CMIF), a transparent model for examining how event exposure, selective encoding, postevent social information, disclosure conditions, interview practices, and independent corroboration jointly influence the informational value of testimony. Drawing on convergent insights from…</description>
+</item>
+<item>
 <title>Digital Sustainability Communication on Climate Change: Credibility Assessment, Information Skepticism, And Pro-Environmental Action</title>
 <link>https://doi.org/10.55677/craj/10-2026-vol03i11</link>
 <guid isPermaLink="false">10.55677/craj/10-2026-vol03i11</guid>
@@ -643,15 +652,5 @@ N
 = 91) and law students (Study 2,
 N
 = 231), influences the perceived content quality of a statement using CBCA, the credibility ratings of the statement and of the victim-witness. Participants watched one of two videos of real witness interrogations regarding an…</description>
-</item>
-<item>
-<title>Lie detection using RoBERTa with bidirectional gated recurrent unit (BiGRU) optimized by enhanced running game optimization (ERGO)</title>
-<link>https://doi.org/10.1063/5.0340259</link>
-<guid isPermaLink="false">10.1063/5.0340259</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 향상된 러닝 게임 최적화(ERGO) 기법으로 최적화된 양방향 게이트 재귀 신경망(BiGRU)을 활용한 RoBERTa 기반 거짓말 탐지
-AIP Advances · Jin
-
-Identifying deceptive statements accurately remains challenging due to subtle linguistic cues, contextual ambiguity, and domain variability. The suggested model includes several state-of-the-art elements, such as RoBERTa-based contextual word embeddings, a bidirectional gated recurrent unit (BiGRU) for sequential modeling, and an enhanced running game optimization (ERGO) algorithm for hyperparameter optimization. RoBERTa offers highly contextualized textual input representations, whereas the BiGRU layer focuses on these representations by learning bidirectional temporal dependencies. ERGO opti…</description>
 </item>
 </channel></rss>
