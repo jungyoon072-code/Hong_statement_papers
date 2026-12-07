@@ -5,6 +5,42 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Machine-Learning Prediction of Tungsten-Fragment Perforation Across Steel Grades: Target Strength, Multi-Source Heterogeneity, and Prediction Credibility</title>
+<link>https://doi.org/10.1088/1742-6596/3353/4/042011</link>
+<guid isPermaLink="false">10.1088/1742-6596/3353/4/042011</guid>
+<pubDate>Mon, 07 Dec 2026 18:45:36 +0900</pubDate>
+<description>[한글 제목] 강종별 텅스텐 파편 천공에 대한 기계 학습 예측: 목표 강도, 다중 원인에 의한 이질성 및 예측 신빙성
+Journal of Physics: Conference Series · Yanghua, Yuanjian, Wanjun, Yong, Zhenfeng
+
+Machine-learning models of fragment perforation are usually built for a single target material and return a single prediction, yet engineering practice spans many steel grades and needs to know when a prediction can be trusted. This paper addresses both issues on a dataset of 271 tungsten-fragment impact records assembled from 29 independent studies, spanning target yield strengths from 225 to 1400 MPa. A random forest using four impact features together with the target yield strength predicts perforation on the pooled multi-grade dataset with an accuracy of 78.3% and an area under the receive…</description>
+</item>
+<item>
+<title>Examining Accessibility of the Values in Action Inventory of Strengths – Youth Survey to Identify Character Strengths in Autistic Young People Through Multiple Informant Perspectives: A Cognitive Interview Study</title>
+<link>https://doi.org/10.1177/13623613261509492</link>
+<guid isPermaLink="false">10.1177/13623613261509492</guid>
+<pubDate>Mon, 07 Dec 2026 18:45:36 +0900</pubDate>
+<description>[한글 제목] 다양한 정보 제공자의 관점을 통해 자폐 스펙트럼 장애 청소년의 성격 강점을 파악하기 위한 ‘실천적 가치 강점 척도(Values in Action Inventory of Strengths) – 청소년 설문조사’의 접근성 검토: 인지면담 연구
+Autism · Lei, Krouzkova
+
+Strengths-based autism research has called for greater use of positive psychology approaches, including the Character Strengths (CS) framework, to understand individual differences. However, the use of standardised CS assessments remains limited. This study explored the feasibility of the Values in Action Youth (VIA-Y) survey for assessing CS in autistic youths using a multi-informant approach (self, parent/carer and professional reports). Cognitive interviews were conducted with 13 autistic youths (12–15 years), 15 parents/carers and 11 professionals supporting autistic youths (8–15 years) in…</description>
+</item>
+<item>
+<title>EXPLORING PUBLIC AWARENESS AND ACCEPTANCE OF CHILD INTERVIEW CENTRES (CIC): A QUALITATIVE STUDY OF COMMUNICATION AND TRUST</title>
+<link>https://doi.org/10.62441/actainnovations.vi.4557</link>
+<guid isPermaLink="false">10.62441/actainnovations.vi.4557</guid>
+<pubDate>Mon, 07 Dec 2026 18:45:36 +0900</pubDate>
+<description>[한글 제목] 아동 면담 센터(CIC)에 대한 대중의 인식과 수용도 탐구: 의사소통과 신뢰에 관한 질적 연구
+Acta Innovations · </description>
+</item>
+<item>
+<title>ADVANCING CHILD FORENSIC INTERVIEWING BEST PRACTICES PROTOCOL ADHERENCE AND EMERGING INNOVATIONS A SYSTEMATIC REVIEW</title>
+<link>https://doi.org/10.62441/actainnovations.vi.4555</link>
+<guid isPermaLink="false">10.62441/actainnovations.vi.4555</guid>
+<pubDate>Mon, 07 Dec 2026 18:45:36 +0900</pubDate>
+<description>[한글 제목] 아동 법정면담 모범 사례 준수 및 새로운 혁신 방안의 발전: 체계적 문헌 고찰
+Acta Innovations · </description>
+</item>
+<item>
 <title>Prep Genius AI: An LLM-Powered, Resume-Based Voice Interview System with Company-Specific Preparation, Practice Modules and Progress Analytics</title>
 <link>https://doi.org/10.26562/ijirae.2026.v1311.06</link>
 <guid isPermaLink="false">10.26562/ijirae.2026.v1311.06</guid>
@@ -604,49 +640,5 @@ Disclosing experiences of abuse during childhood is a complex process. Previous 
 
 تهدف الدراسة الحالية الى دراسة أفعال الكلام في كشف الخداع في السلوكيات الفظية و غير اللفظية في مناظرات كينيدي-نيكسون الرئاسية عام ١٩٦٠ . أجرى الباحث مسحا لأفعال الكلام كالتأكيدات ، وصيغ الالتزام، والتعبيرات، والتوجيهات والتصريحات، بالإضافة إلى السلوكيات غير اللفظية كالإيماءات، وتعابير الوجه، والتواصل البصري، مستخدمًا مناظرات كينيدي-نيكسون الرئاسية عام ١٩٦٠ كبيانات رئيسية. تتناول هذه الدراسة البيانات النوعية والكمية لاختبار كيفية توظيف أفعال الكلام المخادعة في الجوانب اللفظية، وفي السلوكيات غير اللفظية.
 أظهرت النتائج أن معظم الأفعال الكلامية كانت أكثر ارتباطًا بالتواصل المخادع، حيث شك…</description>
-</item>
-<item>
-<title>Towards a Systemic Psychotherapeutic Analysis of the Phenomenon of Suggestibility</title>
-<link>https://doi.org/10.25016/2782-652x-2026-0-99-101-116</link>
-<guid isPermaLink="false">10.25016/2782-652x-2026-0-99-101-116</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] ‘피암시성’ 현상에 대한 체계적 심리치료적 분석을 향하여
-Bulletin of psychotherapy · Tukaev
-
-Relevance
-. A brief historical and analytical review of Russian and European and American research on suggestion and suggestibility over a period of approximately 150 years, from the late nineteenth century to the present, is presented. The main areas of research and their findings are described, and substantial limitations that have hindered the development of a systemic approach to the study and application of the phenomenon of suggestibility are identified.
-
-Intention
-. To describe the principal Russian and international theoretical approaches to the study and application of suggestion, as …</description>
-</item>
-<item>
-<title>Adverse Childhood Experiences and Rape Myth Acceptance: The Moderating Role of Early Maladaptive Schemas</title>
-<link>https://doi.org/10.1177/08862605261480146</link>
-<guid isPermaLink="false">10.1177/08862605261480146</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 아동기 부정적 경험과 강간에 대한 오해 수용: 초기 부적응적 스키마의 조절 역할
-Journal of Interpersonal Violence · Jackson, Sawyer, Stanley, Langhinrichsen-Rohling, Selwyn, Lathan
-
-Adverse childhood experiences (ACEs) may shape or distort cognitive beliefs, including the belief in an inherently just world. As such, acceptance of rape myths, often conceptualized as a type of just world belief specific to sexual assault, may be influenced by early life adversity. To date, research examining this association has been limited and mixed; however, one understudied factor that may help clarify findings is the role of early maladaptive schemas (EMSs), or broad, dysfunctional patterns of beliefs developed in childhood. The aims of the current study were to (1) examine the associa…</description>
-</item>
-<item>
-<title>Research Priorities for Responding to Sexual Victimization of Children and of Adults: A Backlash Against Believing the Victim and the Research</title>
-<link>https://doi.org/10.1177/08862605261493571</link>
-<guid isPermaLink="false">10.1177/08862605261493571</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 아동 및 성인의 성폭력 피해 대응을 위한 연구 우선순위: 피해자 신빙성에 대한 반발과 연구
-Journal of Interpersonal Violence · Geffner, McHugh, Mueller
-
-Sexual abuse victimization of both children and adults is too common, yet significant gaps remain in the available research to support professionals who are conducting investigations, evaluating disclosures, assessing credibility, and involved in the decision-making that happens in legal, law enforcement, mental health, and institutional settings. This article examines the current available research and what should be prioritized in future research across three overlapping areas: childhood sexual abuse (CSA), particularly in families where intimate partner violence (IPV) is also present and fa…</description>
-</item>
-<item>
-<title>How Large Language Models Weight Narrative Cues When Detecting Deception in Oral Accounts: A Multi‐Model Comparison</title>
-<link>https://doi.org/10.1002/acp.70297</link>
-<guid isPermaLink="false">10.1002/acp.70297</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 대규모 언어 모델이 구두 진술에서 거짓말 탐지를 수행할 때 서사적 단서를 어떻게 가중치로 반영하는가: 다중 모델 비교
-Applied Cognitive Psychology · He, Ji, Ran, Cui, Yan, Liang
-
-Lie detection research has increasingly turned to artificial intelligence, yet the application of large language models (LLMs) remains underexplored for transcribed oral narratives. We compared five LLMs (Gemini‐3‐flash, Gemini‐3‐pro, Deepseek‐v4‐flash, GPT‐5.6‐luna, and Grok‐4) in classifying truthful and deceptive statements from interview transcripts of oral travel narratives collected from 95 Chinese‐speaking participants. Guided by Criteria‐Based Content Analysis (CBCA), Reality Monitoring (RM), and the Verifiability Approach (VA), theory‐driven prompts instructed models to score five nar…</description>
 </item>
 </channel></rss>
