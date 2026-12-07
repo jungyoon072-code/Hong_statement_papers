@@ -5,6 +5,24 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Virtual Avatar Platform with Real-Time Facial Capture and Voice Conversion for Forensic Interview Training</title>
+<link>https://doi.org/10.1109/access.2026.3761069</link>
+<guid isPermaLink="false">10.1109/access.2026.3761069</guid>
+<pubDate>Tue, 08 Dec 2026 06:45:36 +0900</pubDate>
+<description>[한글 제목] 법정면담 훈련을 위한 실시간 얼굴 캡처 및 음성 변환 기능을 갖춘 가상 아바타 플랫폼
+IEEE Access · Klopčič, Žnideršič, Pesek</description>
+</item>
+<item>
+<title>The dual-consciousness mechanism of false memory guided decision making</title>
+<link>https://doi.org/10.3724/sp.j.1041.2027.0052</link>
+<guid isPermaLink="false">10.3724/sp.j.1041.2027.0052</guid>
+<pubDate>Tue, 08 Dec 2026 06:45:36 +0900</pubDate>
+<description>[한글 제목] 허위기억에 기반한 의사결정의 이중 의식 메커니즘
+Acta Psychologica Sinica · 
+
+The constructive nature of memory makes it susceptible to retrieval-related distortions that give rise to false memories. Whether—and how—false memories directly influence value-based decisions remains unclear. We integrated the Deese/Roediger-McDermott (DRM) paradigm with a reward-learning task to test whether false reward memories bias decision preferences via conscious or unconscious processing. Experiment 1 combined the DRM paradigm with a reward-learning task to examine the effect of false reward memories on decision preferences. Experiment 2 introduced a divided-attention task to reduce …</description>
+</item>
+<item>
 <title>Machine-Learning Prediction of Tungsten-Fragment Perforation Across Steel Grades: Target Strength, Multi-Source Heterogeneity, and Prediction Credibility</title>
 <link>https://doi.org/10.1088/1742-6596/3353/4/042011</link>
 <guid isPermaLink="false">10.1088/1742-6596/3353/4/042011</guid>
@@ -617,28 +635,5 @@ The circumstances surrounding memory retrieval can inform the risk of distortion
 Psychiatry, Psychology and Law · Lee
 
 Research on emotional influences on eyewitness memory has produced inconsistent findings, with emotion reported to both impair and selectively enhance memory. This PRISMA-guided systematic review synthesises findings from experimental, immersive and field-based studies to examine factors that may contribute to these differing outcomes. Across studies, emotional effects on eyewitness memory varied according to appraisal processes, physiological activation, retrieval demands, stressor timing and methodological characteristics across paradigms. Findings also suggested that retrieval-related emoti…</description>
-</item>
-<item>
-<title>The Mirror of Doubt: The Relational Process of Disclosing Violence Among Children and Young People</title>
-<link>https://doi.org/10.1177/08862605261497995</link>
-<guid isPermaLink="false">10.1177/08862605261497995</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] ‘의심의 거울’: 아동 및 청소년 간 폭력 드러내기의 관계적 과정
-Journal of Interpersonal Violence · Henze-Pedersen
-
-Disclosing experiences of abuse during childhood is a complex process. Previous research has shown that a key barrier to disclosure arises when children and young people do not recognise that what they are experiencing constitutes abuse. It is therefore crucial to deepen our understanding of how children and young people develop awareness of and grasp their experiences as abuse. This paper investigates the relational process of disclosing abuse among children and young people. The analysis highlights the central role of doubt in this process and identifies three analytically distinct but empir…</description>
-</item>
-<item>
-<title>The Role of Speech Acts in Deception Detection: Verbal Cues and Nonverbal Behaviors in Kennedy-Nixon Presidential Debates (1960)</title>
-<link>https://doi.org/10.63797/ahnza533</link>
-<guid isPermaLink="false">10.63797/ahnza533</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 거짓말 탐지에서 언어 행위의 역할: 1960년 케네디-닉슨 대통령 후보 토론회의 언어적 단서와 비언어적 행동
-مجلة الباحث · Rusual Dawood
-
-المستخلص
-
-تهدف الدراسة الحالية الى دراسة أفعال الكلام في كشف الخداع في السلوكيات الفظية و غير اللفظية في مناظرات كينيدي-نيكسون الرئاسية عام ١٩٦٠ . أجرى الباحث مسحا لأفعال الكلام كالتأكيدات ، وصيغ الالتزام، والتعبيرات، والتوجيهات والتصريحات، بالإضافة إلى السلوكيات غير اللفظية كالإيماءات، وتعابير الوجه، والتواصل البصري، مستخدمًا مناظرات كينيدي-نيكسون الرئاسية عام ١٩٦٠ كبيانات رئيسية. تتناول هذه الدراسة البيانات النوعية والكمية لاختبار كيفية توظيف أفعال الكلام المخادعة في الجوانب اللفظية، وفي السلوكيات غير اللفظية.
-أظهرت النتائج أن معظم الأفعال الكلامية كانت أكثر ارتباطًا بالتواصل المخادع، حيث شك…</description>
 </item>
 </channel></rss>
