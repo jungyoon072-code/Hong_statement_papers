@@ -5,6 +5,26 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Harnessing social media users characteristics for automated credibility score monitoring with MLOps</title>
+<link>https://doi.org/10.1177/18758967261508143</link>
+<guid isPermaLink="false">10.1177/18758967261508143</guid>
+<pubDate>Wed, 09 Dec 2026 06:45:36 +0900</pubDate>
+<description>[한글 제목] MLOps를 활용한 자동화된 신빙성 점수 모니터링을 위한 소셜 미디어 사용자 특성 활용
+Journal of Intelligent &amp; Fuzzy Systems: Applications in Engineering and Technology · Bellouqi, Assayad
+
+In the era of big data, and despite the number of social platforms users, the real-time spread of misinformation in the digital platforms has been a threat for the veracity of data and the credibility of the news. Based on our exploration on data veracity analysis on social media and building on our investigation into rumor detection, most of the researches focus on model's metrics with a lack of automation, adaptability and scalability in their approaches. This paper continues the work, introducing a complete end-to-end framework as an analytical pipeline for social media user credibility mon…</description>
+</item>
+<item>
+<title>Experiences of child protection services and fabricated or induced illness allegations among mothers of autistic children</title>
+<link>https://doi.org/10.1038/s41598-026-75659-x</link>
+<guid isPermaLink="false">10.1038/s41598-026-75659-x</guid>
+<pubDate>Wed, 09 Dec 2026 06:45:36 +0900</pubDate>
+<description>[한글 제목] 자폐 아동의 어머니들을 대상으로 한 아동 보호 서비스 경험과 허위 또는 유도된 질병 주장 사례
+Scientific Reports · Crockford, Pohl, Blakemore, Allison, Baron-Cohen
+
+Studies of autistic parenthood have consistently highlighted parents’ communication with health, education, and social services providers about their child as a source of stress due to stigmatization and discrimination. Our advisory panel suggested that mothers of autistic children might be at risk of unwarranted involvement with social services and unfounded accusations of Fabricated or Induced Illness (FII) i.e., fabricating illness in their child. The current study set out to explore these concerns. (1) To examine the degree of social service involvement in mothers who have an autistic chil…</description>
+</item>
+<item>
 <title>IDIOLECT STABILITY AND STYLOMETRIC VARIATION IN STUDENT HANDWRITTEN TEXT CORPORA: A FORENSIC LINGUISTIC ANALYSIS OF PUBLIC FIGURE NARRATIVES</title>
 <link>https://doi.org/10.66355/q88p2d27</link>
 <guid isPermaLink="false">10.66355/q88p2d27</guid>
@@ -65,7 +85,9 @@ Strengths-based autism research has called for greater use of positive psycholog
 <guid isPermaLink="false">10.62441/actainnovations.vi.4557</guid>
 <pubDate>Mon, 07 Dec 2026 18:45:36 +0900</pubDate>
 <description>[한글 제목] 아동 면담 센터(CIC)에 대한 대중의 인식과 수용도 탐구: 의사소통과 신뢰에 관한 질적 연구
-Acta Innovations · </description>
+Acta Innovations · 
+
+Child Interview Centres (CICs) play an important role in the child protection system by providing a safe, child-friendly, and ethical environment for conducting forensic interviews. However, the use of CIC services among the community is still influenced by the level of public awareness and acceptance of the institutional process. This study aims to explore the factors influencing public awareness and community acceptance of CIC services, with a focus on institutional communication and public trust. A qualitative approach was adopted using a basic qualitative inquiry design, involving in-depth…</description>
 </item>
 <item>
 <title>ADVANCING CHILD FORENSIC INTERVIEWING BEST PRACTICES PROTOCOL ADHERENCE AND EMERGING INNOVATIONS A SYSTEMATIC REVIEW</title>
@@ -73,7 +95,9 @@ Acta Innovations · </description>
 <guid isPermaLink="false">10.62441/actainnovations.vi.4555</guid>
 <pubDate>Mon, 07 Dec 2026 18:45:36 +0900</pubDate>
 <description>[한글 제목] 아동 법정면담 모범 사례 준수 및 새로운 혁신 방안의 발전: 체계적 문헌 고찰
-Acta Innovations · </description>
+Acta Innovations · 
+
+This paper aimed to advance the frontiers of knowledge and practice in child forensic interviewing by critically assessing best practices, protocol compliance, and emerging innovations as reported in contemporary literature, in line with the study’s title: "Advancing Child Forensic Interviewing: Best Practices, Protocol Adherence, and Emerging Innovations." The research adopted a Systematic Literature Review (SLR) methodology guided by PRISMA procedures, involving a multi-tiered screening process that ultimately shortlisted 23 high-quality articles for final synthesis. The findings indicated a…</description>
 </item>
 <item>
 <title>Prep Genius AI: An LLM-Powered, Resume-Based Voice Interview System with Company-Specific Preparation, Practice Modules and Progress Analytics</title>
@@ -612,25 +636,5 @@ Background/aim: Lie detection is a difficult task, hence investigative interview
 Memory · Schemmel, Kertess, Volbert
 
 Little is known about how pre-existing trauma memories change under trauma-focused therapy. We surveyed 224 German therapists trained in trauma therapy regarding observed memory changes, therapeutic practices, and beliefs about trauma and memory. Most reported using trauma-focused interventions primarily for PTSD, although some reported using them to complete fragmented memories (49%) or recover inaccessible memories (19%). Most agreed that traumatic experiences are usually remembered, but some endorsed scientifically questionable beliefs about inaccessibility or recovery being a therapeutic g…</description>
-</item>
-<item>
-<title>The Use of FSR-Based Plantar Pressure Patterns for Deception Detection</title>
-<link>https://doi.org/10.47836/pjst.34.5.06</link>
-<guid isPermaLink="false">10.47836/pjst.34.5.06</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 거짓말 탐지를 위한 FSR 기반 발바닥 압력 패턴의 활용
-Pertanika Journal of Science and Technology · Batgerel, Kwon
-
-This study investigates plantar pressure patterns as a behavioural indicator of deception by analysing postural balance responses using force-sensitive resistor (FSR) sensors. A mock interrogation task was conducted in which subjects drew an apple on one of two sheets and responded to a question about whether they had drawn the apple, while plantar pressure was recorded. A brief perturbation was applied to induce a balance disturbance. Trials were classified as truthful or non-truthful based on the consistency between the subject’s verbal responses and actual behaviour. Results showed that tru…</description>
-</item>
-<item>
-<title>Cultural Reinforcement or Commercial Reconfiguration? Unraveling how historical district regeneration reshapes Place Attachment via cross-city multi-modal analysis</title>
-<link>https://doi.org/10.1016/j.actpsy.2026.108028</link>
-<guid isPermaLink="false">10.1016/j.actpsy.2026.108028</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 문화적 강화인가, 상업적 재구성인가? 도시 간 다중 모드 분석을 통해 역사 지구 재생이 장소 애착을 어떻게 재구성하는지 규명하기
-Acta Psychologica · Hu, Wang, Li, Chen
-
-Historical district regeneration faces a persistent paradox: heritage preservation and commercial vitalization often pull in opposite directions. While we often see in regeneration practice the coexistence of cultural enhancement and commercial development, we have not fully understood their relative contributions to Place Attachment - i.e., people's emotional and cognitive bonds with places. Conventional survey- and interview-based approaches are often limited in temporal coverage and sample size, highlighting the need for scalable and dynamic measurement methods. To address this gap, we inte…</description>
 </item>
 </channel></rss>
