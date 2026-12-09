@@ -5,6 +5,16 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>AI INTERVIEWER: A RESUME-GROUNDED MOCK INTERVIEW PLATFORM WITH LLM-BASED ANSWER EVALUATION</title>
+<link>https://doi.org/10.55248/gengpi.07.1226.40050</link>
+<guid isPermaLink="false">10.55248/gengpi.07.1226.40050</guid>
+<pubDate>Wed, 09 Dec 2026 15:42:57 +0900</pubDate>
+<description>[한글 제목] AI 면담자: 이력서 기반의 모의 면접 플랫폼 및 LLM 기반 답변 평가 시스템
+International Journal of Research Publication and Reviews · Kumar, Ahamed
+
+Candidates preparing for job interviews rarely get realistic, personalised practice with immediate feedback, and generic question banks ignore what a resume actually says. This paper presents AI Interviewer, an academic full-stack web application in which a candidate enters a target role and a resume, answers a sequence of questions generated from that resume, receives a score and written feedback for every answer, and reads an overall report. The application integrates a React 18 and Vite front-end, a FastAPI service, a MongoDB database accessed through the Motor driver, and a large language …</description>
+</item>
+<item>
 <title>Harnessing social media users characteristics for automated credibility score monitoring with MLOps</title>
 <link>https://doi.org/10.1177/18758967261508143</link>
 <guid isPermaLink="false">10.1177/18758967261508143</guid>
@@ -626,15 +636,5 @@ Physical education (PE) contributes to students' physical and psychological deve
 The European Journal of Psychology Applied to Legal Context · Cavagnis, Palena, Vrij, Caso
 
 Background/aim: Lie detection is a difficult task, hence investigative interviewing techniques have been developed to facilitate it. In the present study, we combined two investigative interviewing approaches, the Shift of Strategy (SoS) and the Comparable Truth Baseline (CTB), to improve information elicitation and lie detection. Method: Participants underwent a three-phase interview about a mock criminal organisation. Mock truth tellers were instructed to be honest throughout, while lie tellers were instructed to be honest in the first phase (CTB) but to lie in the second phase (when SoS was…</description>
-</item>
-<item>
-<title>Does trauma-focused psychotherapy alter pre-existing memories? A survey of German psychotherapists</title>
-<link>https://doi.org/10.1080/09658211.2026.2743865</link>
-<guid isPermaLink="false">10.1080/09658211.2026.2743865</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 트라우마 중심 심리치료가 기존의 기억을 변화시키는가? 독일 심리치료사들을 대상으로 한 설문조사
-Memory · Schemmel, Kertess, Volbert
-
-Little is known about how pre-existing trauma memories change under trauma-focused therapy. We surveyed 224 German therapists trained in trauma therapy regarding observed memory changes, therapeutic practices, and beliefs about trauma and memory. Most reported using trauma-focused interventions primarily for PTSD, although some reported using them to complete fragmented memories (49%) or recover inaccessible memories (19%). Most agreed that traumatic experiences are usually remembered, but some endorsed scientifically questionable beliefs about inaccessibility or recovery being a therapeutic g…</description>
 </item>
 </channel></rss>
