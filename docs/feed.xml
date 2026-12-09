@@ -5,6 +5,16 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>What About Me? Children’s Experiences of Children’s Advocacy Centers and Barnahus: A Systematic Scoping Review</title>
+<link>https://doi.org/10.1177/15248380261504984</link>
+<guid isPermaLink="false">10.1177/15248380261504984</guid>
+<pubDate>Thu, 10 Dec 2026 06:45:39 +0900</pubDate>
+<description>[한글 제목] ‘나는 어쩌지?’ 아동 옹호 센터와 바르나후스에서 아동들이 겪은 경험: 체계적 탐색적 문헌고찰
+Trauma, Violence, &amp; Abuse · Haahr-Pedersen, Hardeberg Bach, Trainor, Hansen
+
+Child abuse can have serious consequences for children’s health and well-being, making timely and effective intervention essential. Immediate support is often centered around the multidisciplinary and child-centered response models such as Children’s Advocacy Centers (CAC) and Barnahus (BH). Emerging research highlights the importance of including children’s own voices in service organization, underscoring the need to synthesize this literature to better understand how service provision can be improved. The present scoping review aimed to systematically synthesize evidence on children’s firsth…</description>
+</item>
+<item>
 <title>Validity of Child Sexual Abuse Allegations Not Linked to Divorce, Custody Disputes</title>
 <link>https://doi.org/10.1176/appi.pn.1995.30.11.19</link>
 <guid isPermaLink="false">10.1176/appi.pn.1995.30.11.19</guid>
@@ -65,7 +75,9 @@ Computers in Human Behavior · Ilg, Kaufmann, Schweinberger</description>
 <guid isPermaLink="false">10.1109/access.2026.3761069</guid>
 <pubDate>Tue, 08 Dec 2026 06:45:36 +0900</pubDate>
 <description>[한글 제목] 법정면담 훈련을 위한 실시간 얼굴 캡처 및 음성 변환 기능을 갖춘 가상 아바타 플랫폼
-IEEE Access · Klopčič, Žnideršič, Pesek</description>
+IEEE Access · Klopčič, Žnideršič, Pesek
+
+Forensic interviews with child victims of crime are among the most consequential procedures in any justice system: the quality of the interview directly governs both the protection of the child and the evidentiary value of the case. Traditional training relies on live role-play, which is logistically constrained, methodologically inconsistent, and lacks audiovisual authenticity, while existing virtual-reality (VR) solutions require specialized hardware and are financially and linguistically inaccessible for many national justice systems. We present Metka.ai, a digital training platform that co…</description>
 </item>
 <item>
 <title>The dual-consciousness mechanism of false memory guided decision making</title>
@@ -624,15 +636,5 @@ Police interviews place considerable demands on suspects, who must understand qu
 Potchefstroom Electronic Law Journal · Van Graan, Roos, Katjene
 
 Purpose – The increase in financial crime worldwide emphasises the importance of effective commercial forensic interviewing in obtaining useful information in commercial forensic investigations. Previous research proposes applying the person-centred approach (PCA), which underlines interpersonal theory and relational qualities from the Interactional Pattern Analysis (IPA), as well as the structure of the PEACE model, as an effective interviewing strategy. What is still unclear, however, is the complex interactions between the commercial forensic practitioner (FP) and the interviewee in the con…</description>
-</item>
-<item>
-<title>FunEball: a promising approach to inclusive physical education for students with autism spectrum disorder</title>
-<link>https://doi.org/10.3389/fpsyg.2026.1994375</link>
-<guid isPermaLink="false">10.3389/fpsyg.2026.1994375</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] FunEball: 자폐 스펙트럼 장애 학생들을 위한 포용적 체육 교육의 유망한 접근법
-Frontiers in Psychology · Cui, Zhang, Dong
-
-Physical education (PE) contributes to students' physical and psychological development and social competence (Donnelly et al., 2016;Watson et al., 2017). For students with autism spectrum disorder (ASD), PE has the dual value of improving physical fitness and supporting social intervention (Qi et al., 2024;Li et al., 2025;Pan et al., 2025). In recent years, inclusive education has become a major focus of educational reform. Its value for students with ASD extends beyond simply placing them in general education classrooms. By adapting the instructional environment and the organization of activ…</description>
 </item>
 </channel></rss>
