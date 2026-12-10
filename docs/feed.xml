@@ -5,6 +5,24 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Can Artificial Intelligence revolutionize expert interviews in Multi-Criteria Decision Making? A framework for elicitation based on large language models</title>
+<link>https://doi.org/10.1016/j.engappai.2026.116817</link>
+<guid isPermaLink="false">10.1016/j.engappai.2026.116817</guid>
+<pubDate>Fri, 11 Dec 2026 06:45:35 +0900</pubDate>
+<description>[한글 제목] 인공지능이 다기준 의사결정(MCDM) 분야의 전문가 면담에 혁명을 일으킬 수 있을까? 대규모 언어 모델을 기반으로 한 정보 도출 프레임워크
+Engineering Applications of Artificial Intelligence · Önden</description>
+</item>
+<item>
+<title>Confounding Factors in Speech-based Deception Detection: Evidence from Real-Life Trial Data</title>
+<link>https://doi.org/10.32520/stmsi.v15i12.7141</link>
+<guid isPermaLink="false">10.32520/stmsi.v15i12.7141</guid>
+<pubDate>Fri, 11 Dec 2026 06:45:35 +0900</pubDate>
+<description>[한글 제목] 음성 기반 거짓말 탐지에서의 혼동 요인: 실제 재판 데이터에 기반한 증거
+SISTEMASI · Alsaffar
+
+The Real-Life Trial dataset (121 courtroom clips, 56 speakers) is the standard benchmark for high-stakes deception detection, and audio-based classifiers trained on it report accuracies of 75–96%. This study tests whether such results reflect deception or the speaker and the recording. Every clip was annotated with an anonymised speaker identity and perceived gender, validated against a neural speaker-verification model (AUC 0.988). Four acoustic representations (47 prosodic and spectral features, eGeMAPS, ComParE-2016 and a pretrained speaker embedding) were evaluated with nested cross-valida…</description>
+</item>
+<item>
 <title>Artificially influenced? External veracity judgements bias deception detection</title>
 <link>https://doi.org/10.1111/lcrp.70077</link>
 <guid isPermaLink="false">10.1111/lcrp.70077</guid>
@@ -93,7 +111,9 @@ The proliferation of digital technology has significantly increased text-based l
 <guid isPermaLink="false">10.1016/j.chb.2026.109279</guid>
 <pubDate>Tue, 08 Dec 2026 08:48:16 +0900</pubDate>
 <description>[한글 제목] 가상 현실을 활용한 청년 및 노년층의 목격자 기억 향상
-Computers in Human Behavior · Ilg, Kaufmann, Schweinberger</description>
+Computers in Human Behavior · Ilg, Kaufmann, Schweinberger
+
+Many national police guidelines recommend instructing eyewitnesses to visualise the crime context (mental context reinstatement [CR]) to facilitate memory; yet, Mental-CR might be suboptimal for older adults due to age-related cognitive decline. Addressing this, we asked whether virtual reality context reinstatement (VR-CR) enhances free recall and lineup identification compared to Mental-CR in general and for older adults specifically compared to young adults. We tested VR-CR by presenting a 360° photograph of the crime scene against Mental-CR in 41 young (18-35) and 41 older adults (&gt;60). On…</description>
 </item>
 <item>
 <title>Virtual Avatar Platform with Real-Time Facial Capture and Voice Conversion for Forensic Interview Training</title>
@@ -615,32 +635,5 @@ Child sexual abuse myths (CSAM) may influence professionals working in the field
 Acta Psychologica · Alnahdi
 
 This study examined how middle- and high-school programs in Saudi Arabia prepare students with intellectual disabilities (ID) for post-school life and employment. An exploratory qualitative study with a descriptive orientation combined analysis of six official student and activity books with semi-structured interviews with seven key informants: five special education teachers and two school administrators who were also fathers of individuals with ID. The books constituted the complete set for the three middle-school and three secondary/qualifying-stage grades. Textbook content was examined for…</description>
-</item>
-<item>
-<title>Evidence-Informed Recommendations for Child Sex Trafficking Identification and Response in Ontario Pediatric Emergency Departments: A Modified Delphi Method Study</title>
-<link>https://doi.org/10.1177/08862605261490520</link>
-<guid isPermaLink="false">10.1177/08862605261490520</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 온타리오주 소아 응급실에서 아동 성매매 피해자 식별 및 대응을 위한 근거 기반 권고안: 수정 델파이법 연구
-Journal of Interpersonal Violence · Balasa, Khan, Gesink, Forman, Perez-Brumer
-
-Children who experience sex trafficking often access emergency departments (EDs) while they are being exploited for related health and psychosocial concerns. However, few clinical resources exist to support ED providers in identifying and responding to presentations of child sex trafficking (CST) in Canada, an internationally recognized source, destination, and transit site for trafficking. This study used a modified Delphi method to propose evidence-informed recommendations for CST identification and response in pediatric EDs. Between July 6 and October 18, 2023,
-N
-= 58 Ontario health and soc…</description>
-</item>
-<item>
-<title>Reactions to Sexual Assault Disclosure: Differential Effects on Posttraumatic Cognitions by Race/Ethnicity</title>
-<link>https://doi.org/10.1177/08862605261495005</link>
-<guid isPermaLink="false">10.1177/08862605261495005</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 성폭력 피해 사실 공개에 대한 반응: 인종/민족에 따른 외상 후 인지 과정에 미치는 차등적 영향
-Journal of Interpersonal Violence · Sowers, Harper, Kandlur, Wiseblatt, Sexton, Anderson
-
-Survivors of sexual assault often disclose their experiences to close support members to seek emotional and practical support. Research consistently demonstrates that post-assault outcomes are shaped by the responses survivors receive following disclosure. Negative responses, in particular, are associated with worsened posttrauma outcomes; however, limited research has examined disclosure experiences among non-White/Latine women. The present study aimed to address this gap by examining associations between specific disclosure response types (
-Positive
-,
-Turning Against
-,
-Unsupportive Acknowled…</description>
 </item>
 </channel></rss>
