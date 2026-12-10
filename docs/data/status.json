@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T06:45:39+09:00",
+ "generated_at": "2026-12-10T09:53:04+09:00",
  "mode": "수집",
  "rescan_reason": "",
  "sources": {
@@ -19,8 +19,8 @@
    "name": "OpenAlex"
   },
   "s2": {
-   "state": "warn",
-   "msg": "Semantic Scholar 가 바빠서 이번에는 건너뜀(다음 실행 때 다시 시도)",
+   "state": "ok",
+   "msg": "",
    "name": "Semantic Scholar"
   },
   "unpaywall": {
@@ -97,13 +97,13 @@
   },
   "tva": {
    "ok": true,
-   "fetched": 8,
-   "since": "2026-11-23"
+   "fetched": 5,
+   "since": "2026-12-06"
   },
   "can": {
    "ok": true,
    "fetched": 6,
-   "since": "2026-12-04"
+   "since": "2026-12-06"
   },
   "cm": {
    "ok": true,
@@ -142,8 +142,8 @@
   },
   "jlsp": {
    "ok": true,
-   "fetched": 2,
-   "since": "2026-11-28"
+   "fetched": 1,
+   "since": "2026-12-06"
   },
   "jepa": {
    "ok": true,
@@ -182,18 +182,18 @@
   },
   "psysci": {
    "ok": true,
-   "fetched": 4,
-   "since": "2026-11-21"
+   "fetched": 1,
+   "since": "2026-12-06"
   }
  },
  "counts": {
   "total": 778,
-  "new_this_run": 1,
+  "new_this_run": 0,
   "removed_this_run": 0,
   "pending": 24,
   "journals_ok": 30,
   "journals_failed": 0,
-  "translated_this_run": 3,
+  "translated_this_run": 0,
   "translation_waiting": 223,
   "translated_papers": 776
  },
@@ -206,5 +206,5 @@
   "초록이 아직 공개되지 않은 논문 24편은 초록이 나오면 다시 판별합니다."
  ],
  "openalex_key": true,
- "last_success": "2026-12-10T06:45:39+09:00"
+ "last_success": "2026-12-10T09:53:04+09:00"
 }
