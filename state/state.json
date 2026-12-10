@@ -2,152 +2,152 @@
  "journals": {
   "ejpalc": {
    "watermark": "2026-11-03",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 1
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-03",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 3
   },
   "lcp": {
-   "watermark": "2026-12-08",
-   "last_ok": "2026-12-10T09:53:04+09:00",
-   "fetched": 2
+   "watermark": "2026-12-10",
+   "last_ok": "2026-12-10T18:45:38+09:00",
+   "fetched": 3
   },
   "pcl": {
    "watermark": "2026-12-08",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 1
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 1
   },
   "bsl": {
    "watermark": "2026-12-08",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 1
   },
   "acp": {
    "watermark": "2026-12-08",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 1
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-01",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 3
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 1
   },
   "jipop": {
    "watermark": "2026-11-10",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 2
   },
   "tva": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 5
   },
   "can": {
-   "watermark": "2026-12-09",
-   "last_ok": "2026-12-10T09:53:04+09:00",
-   "fetched": 6
+   "watermark": "2026-12-10",
+   "last_ok": "2026-12-10T18:45:38+09:00",
+   "fetched": 7
   },
   "cm": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 1
   },
   "jiv": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 11
   },
   "jecp": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 6
   },
   "jcsa": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 1
   },
   "acta": {
-   "watermark": "2026-12-09",
-   "last_ok": "2026-12-10T09:53:04+09:00",
-   "fetched": 9
+   "watermark": "2026-12-10",
+   "last_ok": "2026-12-10T18:45:38+09:00",
+   "fetched": 12
   },
   "front": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 21
   },
   "crpi": {
    "watermark": "2026-12-03",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 2
   },
   "jlsp": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 1
   },
   "jepa": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 1
   },
   "mem": {
    "watermark": "2026-12-08",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 2
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-03",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 9
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 3
   },
   "pps": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 1
   },
   "psysci": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-10T09:53:04+09:00",
+   "last_ok": "2026-12-10T18:45:38+09:00",
    "fetched": 1
   }
  },
@@ -687,32 +687,6 @@
    "since": "2026-12-10"
   },
   {
-   "doi": "10.3368/le.103.2.103124-0102r1",
-   "title": "Giving support to the oath approach in stated preference surveys based on evidence from a lie detection mechanism",
-   "journal": "Land Economics",
-   "jid": "other",
-   "group": "other",
-   "authors": [
-    {
-     "g": "Romain",
-     "f": "Crastes dit Sourd"
-    },
-    {
-     "g": "Pierre-Alexandre",
-     "f": "Mahieu"
-    },
-    {
-     "g": "Ewa",
-     "f": "Zawojska"
-    }
-   ],
-   "date": "2026-12-09",
-   "date_prec": "day",
-   "created": "2026-12-09",
-   "page": "103124-0102R1",
-   "since": "2026-12-10"
-  },
-  {
    "doi": "10.1176/appi.pn.1999.34.12.12",
    "title": "Patients in False-Memory Cases Sue After Being Influenced by Third Party",
    "journal": "Psychiatric News",
@@ -724,6 +698,224 @@
    "volume": "34",
    "issue": "12",
    "page": "6-22",
+   "since": "2026-12-10"
+  },
+  {
+   "doi": "10.1016/j.chiabu.2026.108463",
+   "title": "When unmet needs become neglect: Youth-informed framework for assessing basic healthcare needs and medical neglect across contexts",
+   "journal": "Child Abuse & Neglect",
+   "jid": "can",
+   "group": "child",
+   "authors": [
+    {
+     "g": "Mayada",
+     "f": "Karjawally",
+     "o": "0009-0000-7077-1263"
+    },
+    {
+     "g": "Asher",
+     "f": "Ben-Arieh"
+    }
+   ],
+   "date": "2026-12-10",
+   "date_prec": "day",
+   "created": "2026-12-10",
+   "volume": "183",
+   "page": "108463",
+   "article_number": "108463",
+   "oa_url": "https://doi.org/10.1016/j.chiabu.2026.108463",
+   "oa_status": "cc",
+   "since": "2026-12-10"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108230",
+   "title": "Understanding cognitive pathways to mobile mental health app adoption among Gen Z: A dual process theory perspective",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Vinod",
+     "f": "Sharma"
+    },
+    {
+     "g": "M.A.",
+     "f": "Sanjeev"
+    },
+    {
+     "g": "Saikat",
+     "f": "Deb"
+    },
+    {
+     "g": "Manohar",
+     "f": "Kapse"
+    },
+    {
+     "g": "Yogesh",
+     "f": "Mahajan"
+    },
+    {
+     "g": "Angéla",
+     "f": "Somogyi"
+    }
+   ],
+   "date": "2026-12-10",
+   "date_prec": "day",
+   "created": "2026-12-10",
+   "volume": "272",
+   "page": "108230",
+   "article_number": "108230",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108230",
+   "oa_status": "cc",
+   "since": "2026-12-10"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108276",
+   "title": "Social support and subjective well-being among college students with and without sensory disabilities: Trait gratitude and group differences",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Yanfei",
+     "f": "Du",
+     "o": "0009-0001-9593-8645"
+    },
+    {
+     "g": "Junshan",
+     "f": "He",
+     "o": "0009-0005-2873-3446"
+    },
+    {
+     "g": "Haihan",
+     "f": "Liu",
+     "o": "0009-0009-0117-6618"
+    },
+    {
+     "g": "Yuan",
+     "f": "Wang",
+     "o": "0000-0003-0871-983X"
+    },
+    {
+     "g": "Liang",
+     "f": "Su",
+     "o": "0009-0002-8377-2825"
+    }
+   ],
+   "date": "2026-12-10",
+   "date_prec": "day",
+   "created": "2026-12-10",
+   "volume": "272",
+   "page": "108276",
+   "article_number": "108276",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108276",
+   "oa_status": "cc",
+   "since": "2026-12-10"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108296",
+   "title": "Ageing and food well-being: Insights from older adults in India",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Saranya",
+     "f": "Prabha",
+     "o": "0009-0009-1435-1008"
+    },
+    {
+     "g": "Sanju",
+     "f": "Kaladharan",
+     "o": "0000-0002-8323-662X"
+    },
+    {
+     "g": "G.",
+     "f": "Rejikumar",
+     "o": "0000-0001-9549-352X"
+    },
+    {
+     "g": "Dhanya",
+     "f": "Manayath",
+     "o": "0000-0001-9537-5152"
+    }
+   ],
+   "date": "2026-12-10",
+   "date_prec": "day",
+   "created": "2026-12-10",
+   "volume": "272",
+   "page": "108296",
+   "article_number": "108296",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108296",
+   "oa_status": "cc",
+   "since": "2026-12-10"
+  },
+  {
+   "doi": "10.57239/pjlss-2026-24.2.026",
+   "title": "Reconstructing Financial Statement Analysis Courses in the AI Era: An OBE-Based Approach to Accounting and Financial Management Education",
+   "journal": "Pakistan Journal of Life and Social Sciences (PJLSS)",
+   "jid": "other",
+   "group": "other",
+   "authors": [
+    {
+     "g": "Jizhong",
+     "f": "Chen"
+    },
+    {
+     "g": "Zhipeng",
+     "f": "Mu"
+    },
+    {
+     "g": "Wei",
+     "f": "Cai"
+    }
+   ],
+   "date": "2026-12-10",
+   "date_prec": "day",
+   "created": "2026-12-10",
+   "volume": "24",
+   "issue": "2",
+   "since": "2026-12-10"
+  },
+  {
+   "doi": "10.3724/deim-20260023",
+   "title": "A Roadmap for Inorganic Computational Materials Databases: Capabilities, Credibility, Coverage, and the Open Frontier",
+   "journal": "Data Express in Materials",
+   "jid": "other",
+   "group": "other",
+   "authors": [
+    {
+     "g": "Liu",
+     "f": "Miao"
+    },
+    {
+     "g": "Jin",
+     "f": "Jianghao"
+    },
+    {
+     "g": "Lu",
+     "f": "Tenglong"
+    },
+    {
+     "g": "Si",
+     "f": "Jianguo"
+    },
+    {
+     "g": "Shi",
+     "f": "Yin"
+    },
+    {
+     "g": "Meng",
+     "f": "Sheng"
+    },
+    {
+     "g": "Wang",
+     "f": "Weihua"
+    }
+   ],
+   "date": "2026-12-10",
+   "date_prec": "day",
+   "created": "2026-12-10",
    "since": "2026-12-10"
   }
  ],
@@ -1058,7 +1250,8 @@
   "10.3389/fpsyg.2026.2048951": "2026-12-09",
   "10.3389/fpsyg.2026.2049231": "2026-12-04",
   "10.3389/fpsyg.2026.2054846": "2026-12-04",
-  "10.52465/josre.v4i1.388": "2026-12-08"
+  "10.52465/josre.v4i1.388": "2026-12-08",
+  "10.56238/levv17n67-034": "2026-12-10"
  },
- "last_success": "2026-12-10T09:53:04+09:00"
+ "last_success": "2026-12-10T18:45:38+09:00"
 }

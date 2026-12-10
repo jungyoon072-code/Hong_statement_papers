@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:53:04+09:00",
+ "generated_at": "2026-12-10T18:45:38+09:00",
  "mode": "수집",
  "rescan_reason": "",
  "sources": {
@@ -30,7 +30,7 @@
   },
   "deepl": {
    "state": "ok",
-   "msg": "이번 기간 사용량 967,787 / 1,000,000자",
+   "msg": "이번 기간 사용량 970,295 / 1,000,000자",
    "name": "DeepL"
   }
  },
@@ -52,7 +52,7 @@
   },
   "lcp": {
    "ok": true,
-   "fetched": 2,
+   "fetched": 3,
    "since": "2026-12-05"
   },
   "pcl": {
@@ -102,7 +102,7 @@
   },
   "can": {
    "ok": true,
-   "fetched": 6,
+   "fetched": 7,
    "since": "2026-12-06"
   },
   "cm": {
@@ -127,7 +127,7 @@
   },
   "acta": {
    "ok": true,
-   "fetched": 9,
+   "fetched": 12,
    "since": "2026-12-06"
   },
   "front": {
@@ -187,24 +187,24 @@
   }
  },
  "counts": {
-  "total": 778,
-  "new_this_run": 0,
+  "total": 780,
+  "new_this_run": 2,
   "removed_this_run": 0,
-  "pending": 24,
+  "pending": 29,
   "journals_ok": 30,
   "journals_failed": 0,
-  "translated_this_run": 0,
+  "translated_this_run": 4,
   "translation_waiting": 223,
-  "translated_papers": 776
+  "translated_papers": 778
  },
  "deepl_usage": {
-  "count": 967787,
+  "count": 970295,
   "limit": 1000000
  },
  "notes": [
   "번역을 기다리는 논문 글 223건은 DeepL 무료 한도가 다시 채워지면(다음 달) 이어서 번역합니다. 새로 실리는 논문은 남겨 둔 몫으로 먼저 번역합니다.",
-  "초록이 아직 공개되지 않은 논문 24편은 초록이 나오면 다시 판별합니다."
+  "초록이 아직 공개되지 않은 논문 29편은 초록이 나오면 다시 판별합니다."
  ],
  "openalex_key": true,
- "last_success": "2026-12-10T09:53:04+09:00"
+ "last_success": "2026-12-10T18:45:38+09:00"
 }

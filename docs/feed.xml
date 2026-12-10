@@ -5,6 +5,32 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Artificially influenced? External veracity judgements bias deception detection</title>
+<link>https://doi.org/10.1111/lcrp.70077</link>
+<guid isPermaLink="false">10.1111/lcrp.70077</guid>
+<pubDate>Thu, 10 Dec 2026 18:45:38 +0900</pubDate>
+<description>[한글 제목] 인위적인 영향? 외부적 진실성 판단이 거짓말 탐지에 편향을 일으킨다
+Legal and Criminological Psychology · Cash, Russell, Lauren, Bollinger, Lanman, Hernandez
+
+Purpose:
+
+Myriad research has examined how people determine whether statements are truthful or deceptive. However, pristine, socially sterile experimental paradigms can overlook factors that likely influence real‐world detection accuracy. One factor that remains unclear is how another evaluator's belief that a statement is truthful or deceptive influences an individual's own veracity assessment. The current study examined how access to external veracity judgements ostensibly provided by laypeople, police or AI influenced participants' veracity ratings.
+
+Method:
+
+In a series of four experiments…</description>
+</item>
+<item>
+<title>Giving support to the oath approach in stated preference surveys based on evidence from a lie detection mechanism</title>
+<link>https://doi.org/10.3368/le.103.2.103124-0102r1</link>
+<guid isPermaLink="false">10.3368/le.103.2.103124-0102r1</guid>
+<pubDate>Thu, 10 Dec 2026 18:45:38 +0900</pubDate>
+<description>[한글 제목] 거짓말 탐지 기법의 증거를 바탕으로 한 명시적 선호도 조사에서 ‘선서 방식’을 뒷받침하는 연구
+Land Economics · Crastes dit Sourd, Mahieu, Zawojska
+
+Stated preference surveys are widely used to estimate the economic value of non-market goods, although the validity of these estimates is often questioned. Several approaches have been proposed to improve the reliability of stated preferences, including the oath approach, in which respondents affirm that they will provide truthful answers. We compare this with a lie detection approach designed to encourage truthful responses. The two approaches are evaluated in a public-and private-good context. We find that both the oath and lie detection approaches significantly reduce willingness to pay.</description>
+</item>
+<item>
 <title>What About Me? Children’s Experiences of Children’s Advocacy Centers and Barnahus: A Systematic Scoping Review</title>
 <link>https://doi.org/10.1177/15248380261504984</link>
 <guid isPermaLink="false">10.1177/15248380261504984</guid>
@@ -616,25 +642,5 @@ Positive
 Turning Against
 ,
 Unsupportive Acknowled…</description>
-</item>
-<item>
-<title>Communication Difficulties and Participation in Police Interviews: Experiences of Suspects with Cognitive Disabilities</title>
-<link>https://doi.org/10.1007/s11896-026-09879-2</link>
-<guid isPermaLink="false">10.1007/s11896-026-09879-2</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 의사소통의 어려움과 경찰 조사 참여: 인지 장애가 있는 피의자들의 경험
-Journal of Police and Criminal Psychology · Dahl
-
-Police interviews place considerable demands on suspects, who must understand questions, recall events, communicate clearly and assess their legal situation under conditions of stress and uncertainty. For individuals with cognitive disabilities these demands can be especially challenging. Drawing on twelve qualitative interviews with individuals in Norway who had been suspects in criminal investigations and who reported cognitive disabilities, this study examines how participants experienced police questioning through their own accounts of these encounters. The participants described difficult…</description>
-</item>
-<item>
-<title>Commercial Forensic Practitioners' and Interviewees' Behaviour: Observations During and Experiences After Participating in a Commercial Forensic Interview</title>
-<link>https://doi.org/10.17159/1727-3781/2026/v29i0ax22387</link>
-<guid isPermaLink="false">10.17159/1727-3781/2026/v29i0ax22387</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 상업 법의학 실무자 및 피면담자의 행동: 상업 법정면담 참여 중의 관찰 및 참여 후의 경험
-Potchefstroom Electronic Law Journal · Van Graan, Roos, Katjene
-
-Purpose – The increase in financial crime worldwide emphasises the importance of effective commercial forensic interviewing in obtaining useful information in commercial forensic investigations. Previous research proposes applying the person-centred approach (PCA), which underlines interpersonal theory and relational qualities from the Interactional Pattern Analysis (IPA), as well as the structure of the PEACE model, as an effective interviewing strategy. What is still unclear, however, is the complex interactions between the commercial forensic practitioner (FP) and the interviewee in the con…</description>
 </item>
 </channel></rss>
