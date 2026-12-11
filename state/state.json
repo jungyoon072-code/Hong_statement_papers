@@ -2,152 +2,152 @@
  "journals": {
   "ejpalc": {
    "watermark": "2026-11-03",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 1
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-11T06:45:35+09:00",
-   "fetched": 6
+   "last_ok": "2026-12-11T12:22:49+09:00",
+   "fetched": 3
   },
   "lcp": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 3
   },
   "pcl": {
-   "watermark": "2026-12-08",
-   "last_ok": "2026-12-11T06:45:35+09:00",
-   "fetched": 1
+   "watermark": "2026-12-10",
+   "last_ok": "2026-12-11T12:22:49+09:00",
+   "fetched": 2
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 1
   },
   "bsl": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 2
   },
   "acp": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-11T06:45:35+09:00",
-   "fetched": 2
+   "last_ok": "2026-12-11T12:22:49+09:00",
+   "fetched": 3
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-01",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 3
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 1
   },
   "jipop": {
    "watermark": "2026-11-10",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 2
   },
   "tva": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 5
   },
   "can": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-11T06:45:35+09:00",
-   "fetched": 7
+   "last_ok": "2026-12-11T12:22:49+09:00",
+   "fetched": 8
   },
   "cm": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 1
   },
   "jiv": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 11
   },
   "jecp": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 6
   },
   "jcsa": {
-   "watermark": "2026-12-07",
-   "last_ok": "2026-12-11T06:45:35+09:00",
-   "fetched": 1
+   "watermark": "2026-12-11",
+   "last_ok": "2026-12-11T12:22:49+09:00",
+   "fetched": 2
   },
   "acta": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 14
   },
   "front": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 28
   },
   "crpi": {
    "watermark": "2026-12-03",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 2
   },
   "jlsp": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 1
   },
   "jepa": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-11T06:45:35+09:00",
-   "fetched": 2
+   "last_ok": "2026-12-11T12:22:49+09:00",
+   "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 1
   },
   "mem": {
    "watermark": "2026-12-08",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 2
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-03",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 9
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 3
   },
   "pps": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 1
   },
   "psysci": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-11T06:45:35+09:00",
+   "last_ok": "2026-12-11T12:22:49+09:00",
    "fetched": 1
   }
  },
@@ -940,6 +940,188 @@
    "date_prec": "day",
    "created": "2026-12-10",
    "since": "2026-12-11"
+  },
+  {
+   "doi": "10.1080/1068316x.2026.2776132",
+   "title": "Mapping Co-occurring vulnerabilities among adults on probation for substance use: A network analysis",
+   "journal": "Psychology, Crime & Law",
+   "jid": "pcl",
+   "group": "core",
+   "authors": [
+    {
+     "g": "Mine",
+     "f": "Pazarcıkcı",
+     "a": "Izmir Probation Directorate"
+    },
+    {
+     "g": "Duygu",
+     "f": "Altın",
+     "a": "Yalova Probation Directorate"
+    }
+   ],
+   "date": "2026-12-10",
+   "date_prec": "day",
+   "created": "2026-12-10",
+   "page": "1-22",
+   "since": "2026-12-11"
+  },
+  {
+   "doi": "10.1016/j.chiabu.2026.108460",
+   "title": "The Impact of childhood loneliness on disability in first-episode psychosis: A retrospective study",
+   "journal": "Child Abuse & Neglect",
+   "jid": "can",
+   "group": "child",
+   "authors": [
+    {
+     "g": "Ana",
+     "f": "Ortiz-Tallo"
+    },
+    {
+     "g": "María",
+     "f": "Cabello"
+    },
+    {
+     "g": "Borja",
+     "f": "García-Bueno"
+    },
+    {
+     "g": "Javier R.",
+     "f": "Caso"
+    },
+    {
+     "g": "Enrique",
+     "f": "Baca-García"
+    },
+    {
+     "g": "Ainoa",
+     "f": "Muñoz-Sanjosé"
+    },
+    {
+     "g": "Maria-Fe",
+     "f": "Bravo-Ortiz"
+    },
+    {
+     "g": "Ángela",
+     "f": "Ibáñez"
+    },
+    {
+     "g": "Isabel",
+     "f": "Martinez-Gras"
+    },
+    {
+     "g": "Roberto",
+     "f": "Rodriguez-Jimenez"
+    },
+    {
+     "g": "Marina",
+     "f": "Díaz-Marsá"
+    },
+    {
+     "g": "Pablo",
+     "f": "Mola"
+    },
+    {
+     "g": "Patricia",
+     "f": "Ruiz Poveda"
+    },
+    {
+     "g": "Vito",
+     "f": "Cavone"
+    },
+    {
+     "g": "Álvaro",
+     "f": "Andreu-Bernabeu"
+    },
+    {
+     "g": "Pablo",
+     "f": "Andrés-Camazón"
+    },
+    {
+     "g": "Covadonga M.",
+     "f": "Díaz-Caneja"
+    },
+    {
+     "g": "Celso",
+     "f": "Arango"
+    },
+    {
+     "g": "Jose Luis",
+     "f": "Ayuso-Mateos"
+    },
+    {
+     "g": "Alejandro",
+     "f": "Compaired-Sanchez"
+    },
+    {
+     "g": "Luis",
+     "f": "Sánchez-Pastor"
+    },
+    {
+     "g": "Daniel",
+     "f": "Hernández"
+    },
+    {
+     "g": "Carmen",
+     "f": "Loeck"
+    },
+    {
+     "g": "Teresa",
+     "f": "Alonso-Poza"
+    },
+    {
+     "g": "Ariel",
+     "f": "Gaona-Casas"
+    },
+    {
+     "g": "Ana",
+     "f": "Sánchez-Cámara"
+    },
+    {
+     "g": "Miriam",
+     "f": "Ayora"
+    },
+    {
+     "g": "Iosune",
+     "f": "Torio-Palmero"
+    },
+    {
+     "g": "Itziar",
+     "f": "Leal"
+    }
+   ],
+   "date": "2026-12-10",
+   "date_prec": "day",
+   "created": "2026-12-10",
+   "volume": "183",
+   "page": "108460",
+   "article_number": "108460",
+   "oa_url": "https://doi.org/10.1016/j.chiabu.2026.108460",
+   "oa_status": "cc",
+   "since": "2026-12-11"
+  },
+  {
+   "doi": "10.1080/10538712.2026.2768365",
+   "title": "Introduction to the Special Issue: Foundations of Evaluation Research for the Primary Prevention of Child Sexual Abuse Perpetration",
+   "journal": "Journal of Child Sexual Abuse",
+   "jid": "jcsa",
+   "group": "child",
+   "authors": [
+    {
+     "g": "Maggie",
+     "f": "Ingram",
+     "a": "Center for Violence Prevention Research"
+    },
+    {
+     "g": "Lindsay M.",
+     "f": "Orchowski",
+     "a": "Alpert Medical School of Brown University"
+    }
+   ],
+   "date": "2026-12-10",
+   "date_prec": "day",
+   "created": "2026-12-11",
+   "page": "1-9",
+   "since": "2026-12-11"
   }
  ],
  "rejected": {
@@ -949,6 +1131,7 @@
   "10.1002/acp.70329": "2026-12-10",
   "10.1002/acp.70330": "2026-12-08",
   "10.1002/acp.70331": "2026-12-04",
+  "10.1002/acp.70332": "2026-12-10",
   "10.1002/acp.70334": "2026-12-03",
   "10.1002/acp.70335": "2026-12-02",
   "10.1002/bsl.70109": "2026-12-04",
@@ -1231,5 +1414,5 @@
   "10.52465/josre.v4i1.388": "2026-12-08",
   "10.56238/levv17n67-034": "2026-12-10"
  },
- "last_success": "2026-12-11T06:45:35+09:00"
+ "last_success": "2026-12-11T12:22:49+09:00"
 }
