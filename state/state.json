@@ -2,152 +2,152 @@
  "journals": {
   "ejpalc": {
    "watermark": "2026-11-03",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 1
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 3
   },
   "lcp": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 3
   },
   "pcl": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 2
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 1
   },
   "bsl": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 2
   },
   "acp": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 3
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-01",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 3
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 1
   },
   "jipop": {
    "watermark": "2026-11-10",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 2
   },
   "tva": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 5
   },
   "can": {
    "watermark": "2026-12-11",
-   "last_ok": "2026-12-12T12:19:28+09:00",
-   "fetched": 9
+   "last_ok": "2026-12-12T18:45:40+09:00",
+   "fetched": 8
   },
   "cm": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 1
   },
   "jiv": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 11
   },
   "jecp": {
    "watermark": "2026-12-11",
-   "last_ok": "2026-12-12T12:19:28+09:00",
-   "fetched": 7
+   "last_ok": "2026-12-12T18:45:40+09:00",
+   "fetched": 3
   },
   "jcsa": {
    "watermark": "2026-12-11",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 1
   },
   "acta": {
-   "watermark": "2026-12-11",
-   "last_ok": "2026-12-12T12:19:28+09:00",
-   "fetched": 14
+   "watermark": "2026-12-12",
+   "last_ok": "2026-12-12T18:45:40+09:00",
+   "fetched": 15
   },
   "front": {
    "watermark": "2026-12-11",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 222
   },
   "crpi": {
    "watermark": "2026-12-03",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 2
   },
   "jlsp": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 1
   },
   "jepa": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 1
   },
   "mem": {
    "watermark": "2026-12-08",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 2
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-03",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 9
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 3
   },
   "pps": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 1
   },
   "psysci": {
    "watermark": "2026-12-09",
-   "last_ok": "2026-12-12T12:19:28+09:00",
+   "last_ok": "2026-12-12T18:45:40+09:00",
    "fetched": 1
   }
  },
@@ -489,57 +489,6 @@
    "since": "2026-12-11"
   },
   {
-   "doi": "10.1080/1068316x.2026.2776132",
-   "title": "Mapping Co-occurring vulnerabilities among adults on probation for substance use: A network analysis",
-   "journal": "Psychology, Crime & Law",
-   "jid": "pcl",
-   "group": "core",
-   "authors": [
-    {
-     "g": "Mine",
-     "f": "Pazarcıkcı",
-     "a": "Izmir Probation Directorate"
-    },
-    {
-     "g": "Duygu",
-     "f": "Altın",
-     "a": "Yalova Probation Directorate"
-    }
-   ],
-   "date": "2026-12-10",
-   "date_prec": "day",
-   "created": "2026-12-10",
-   "page": "1-22",
-   "since": "2026-12-11"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108279",
-   "title": "The relationship between social anxiety, sleep quality, and psychological distress among university students: The chain mediating role of social support and self-control",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Qi",
-     "f": "Chen"
-    },
-    {
-     "g": "Linxi",
-     "f": "Dang",
-     "o": "0009-0000-4989-6934"
-    }
-   ],
-   "date": "2026-12-11",
-   "date_prec": "day",
-   "created": "2026-12-11",
-   "volume": "272",
-   "page": "108279",
-   "article_number": "108279",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108279",
-   "oa_status": "cc",
-   "since": "2026-12-11"
-  },
-  {
    "doi": "10.1016/j.chiabu.2026.108461",
    "title": "The mental health impact of placement instability: Qualitative perspectives of care-experienced young people and social workers in the UK",
    "journal": "Child Abuse & Neglect",
@@ -636,6 +585,28 @@
    "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108283",
    "oa_status": "cc",
    "since": "2026-12-12"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108315",
+   "title": "ChatGPT-supported academic writing among English majors: Measured writing outcomes and reported self-regulatory and critical-engagement experiences",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Cao-Tuong",
+     "f": "Dinh"
+    }
+   ],
+   "date": "2026-12-12",
+   "date_prec": "day",
+   "created": "2026-12-12",
+   "volume": "272",
+   "page": "108315",
+   "article_number": "108315",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108315",
+   "oa_status": "cc",
+   "since": "2026-12-12"
   }
  ],
  "rejected": {
@@ -684,6 +655,7 @@
   "10.1016/j.actpsy.2026.108276": "2026-12-10",
   "10.1016/j.actpsy.2026.108277": "2026-12-05",
   "10.1016/j.actpsy.2026.108278": "2026-12-07",
+  "10.1016/j.actpsy.2026.108279": "2026-12-11",
   "10.1016/j.actpsy.2026.108281": "2026-12-03",
   "10.1016/j.actpsy.2026.108285": "2026-12-09",
   "10.1016/j.actpsy.2026.108286": "2026-12-05",
@@ -734,6 +706,7 @@
   "10.1080/10538712.2026.2768365": "2026-12-11",
   "10.1080/10538712.2026.2769104": "2026-12-07",
   "10.1080/1068316x.2026.2765810": "2026-12-04",
+  "10.1080/1068316x.2026.2776132": "2026-12-10",
   "10.1111/lcrp.70076": "2026-12-04",
   "10.1111/lcrp.70079": "2026-12-08",
   "10.1111/lcrp.70080": "2026-12-10",
@@ -1080,5 +1053,5 @@
   "10.52465/josre.v4i1.388": "2026-12-08",
   "10.56238/levv17n67-034": "2026-12-10"
  },
- "last_success": "2026-12-12T12:19:28+09:00"
+ "last_success": "2026-12-12T18:45:40+09:00"
 }
