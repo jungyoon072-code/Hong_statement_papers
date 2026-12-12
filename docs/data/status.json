@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:45:46+09:00",
+ "generated_at": "2026-12-12T12:19:28+09:00",
  "mode": "수집",
  "rescan_reason": "",
  "sources": {
@@ -24,8 +24,8 @@
    "name": "Semantic Scholar"
   },
   "unpaywall": {
-   "state": "ok",
-   "msg": "",
+   "state": "idle",
+   "msg": "이번 실행에서는 쓸 일이 없었음",
    "name": "Unpaywall"
   },
   "deepl": {
@@ -102,7 +102,7 @@
   },
   "can": {
    "ok": true,
-   "fetched": 8,
+   "fetched": 9,
    "since": "2026-12-07"
   },
   "cm": {
@@ -117,7 +117,7 @@
   },
   "jecp": {
    "ok": true,
-   "fetched": 6,
+   "fetched": 7,
    "since": "2026-12-06"
   },
   "jcsa": {
@@ -127,7 +127,7 @@
   },
   "acta": {
    "ok": true,
-   "fetched": 13,
+   "fetched": 14,
    "since": "2026-12-08"
   },
   "front": {
@@ -188,12 +188,12 @@
  },
  "counts": {
   "total": 785,
-  "new_this_run": 3,
+  "new_this_run": 0,
   "removed_this_run": 0,
-  "pending": 18,
+  "pending": 21,
   "journals_ok": 30,
   "journals_failed": 0,
-  "translated_this_run": 6,
+  "translated_this_run": 0,
   "translation_waiting": 223,
   "translated_papers": 783
  },
@@ -203,8 +203,8 @@
  },
  "notes": [
   "번역을 기다리는 논문 글 223건은 DeepL 무료 한도가 다시 채워지면(다음 달) 이어서 번역합니다. 새로 실리는 논문은 남겨 둔 몫으로 먼저 번역합니다.",
-  "초록이 아직 공개되지 않은 논문 18편은 초록이 나오면 다시 판별합니다."
+  "초록이 아직 공개되지 않은 논문 21편은 초록이 나오면 다시 판별합니다."
  ],
  "openalex_key": true,
- "last_success": "2026-12-12T06:45:46+09:00"
+ "last_success": "2026-12-12T12:19:28+09:00"
 }
