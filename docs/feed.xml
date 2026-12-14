@@ -5,6 +5,16 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>The Greek adaptation and validation of the Linguistic Inquiry and Word Count dictionary (El-LIWC2015)</title>
+<link>https://doi.org/10.1371/journal.pone.0363277</link>
+<guid isPermaLink="false">10.1371/journal.pone.0363277</guid>
+<pubDate>Mon, 14 Dec 2026 10:52:33 +0900</pubDate>
+<description>[한글 제목] ‘언어 탐구 및 단어 수 집계(Linguistic Inquiry and Word Count)’ 사전(El-LIWC2015)의 그리스어 버전 개발 및 타당도 검증
+PLOS One · Stamou, Varlokosta, Mikros
+
+In this study, we present the first version of Linguistic and Word Count (LIWC) for the Modern Greek (MG) language, namely EL-LIWC2015, which is based on the corresponding English EN-LIWC2015 version. The LIWC tool was initially constructed to investigate psychology-related disorders, such as depression. The tool comprises a dictionary of words and certain categories into which the words fall. It further provides a textual analysis by generating a report containing percentages of each category. We conduct four studies based on correlation analyses in order firstly to determine the equivalence …</description>
+</item>
+<item>
 <title>Media Law and Forensic Linguistic Expertise</title>
 <link>https://doi.org/10.17803/2311-5998.2026.140.4.120-125</link>
 <guid isPermaLink="false">10.17803/2311-5998.2026.140.4.120-125</guid>
@@ -620,15 +630,5 @@ Children's accounts in legal contexts can be influenced by leading and repetitiv
 Acta Psychologica · Hintz, James, Nieber, Schultheiss
 
 The present study investigated predictors of individual differences in linguistic knowledge and spontaneous language use in adults. Specifically, we examined the role of domain-general cognitive abilities-working memory, nonverbal reasoning, and processing speed-alongside implicit motivational factors, including achievement, power, and affiliation motives and activity inhibition. Linguistic knowledge was assessed through multiple tests covering receptive and productive vocabulary, grammar, spelling, and comprehension of fixed expressions, whereas language use was examined through participants'…</description>
-</item>
-<item>
-<title>From Hypotheses to Questions: Investigative Decision-Making Impact on Suspect Interview Planning</title>
-<link>https://doi.org/10.1007/s11896-026-09880-9</link>
-<guid isPermaLink="false">10.1007/s11896-026-09880-9</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 가설에서 질문으로: 수사적 의사결정이 용의자 심문 계획에 미치는 영향
-Journal of Police and Criminal Psychology · Lino, Milne, Fahsing, May, Roazzi
-
-This study examined how police officers’ investigative decision-making, particularly how their capacity to generate multiple hypotheses relates to the open-mindedness of their suspect interview planning. We also explored associations between interview planning, cognitive flexibility (CF), need for cognitive closure (NFC) and professional experience. We hypothesized that the number of hypotheses generated would be: (1) positively associated with more open-minded interview plans; (2) positively associated with CF; (3) negatively associated with NFC. 107 Brazilian civil police officers (M_age = 4…</description>
 </item>
 </channel></rss>
