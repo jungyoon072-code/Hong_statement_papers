@@ -5,6 +5,25 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Deception Recognition Methodologies: Traditional Approaches, Machine Learning Techniques, and Emerging Intelligent Frameworks</title>
+<link>https://doi.org/10.56975/ijcrt.v14i12.403673</link>
+<guid isPermaLink="false">10.56975/ijcrt.v14i12.403673</guid>
+<pubDate>Tue, 15 Dec 2026 06:45:32 +0900</pubDate>
+<description>[한글 제목] 기만 탐지 방법론: 전통적 접근법, 기계 학습 기법 및 신흥 지능형 프레임워크
+International Journal of Creative Research Thoughts · MEHRA, Shajee Mohan B.S, kant sagar, Sandeep Gupta
+
+In present era the deception is a very common phenomenon that happens in every field or in any part of life. It is seen in any of area where dishonesty or taking place like in online interviews there is cheating using AI tool or any other type of tool which is also a type of deception, deception or lying in case of personal relationships where one person will be dishonest from other person, deception recognition plays a major role in case of army or military in interrogation of terrorist attacks. This is an interdisciplinary research problem which shows a major impact in day-to-day life with t…</description>
+</item>
+<item>
+<title>Relevance, Confession, and the Vulnerable Witness in Bangladesh: The Evidence Act of 1872 in Criminal Trials</title>
+<link>https://doi.org/10.83842/criminaljusevi.a001226</link>
+<guid isPermaLink="false">10.83842/criminaljusevi.a001226</guid>
+<pubDate>Tue, 15 Dec 2026 06:45:32 +0900</pubDate>
+<description>Peer-Reviewed Academic Research Journals · Relevance, Practice, Berg, Haddad
+
+The Evidence Act of 1872 continues to govern proof in Bangladesh, organising relevance, admissions and confessions, dying declarations, expert opinion, documentary proof, burden, presumptions, privilege, and examination of witnesses within a compact colonial code. Its application in criminal trials raises a recurrent tension between formal admissibility and the social conditions under which testimony is produced. Police confessions are excluded, custodial statements are restricted, discoveries made through information from an accused in custody occupy a narrow statutory space, and dying declar…</description>
+</item>
+<item>
 <title>Suicide Notes in the Context of Jordanian Courts: A Forensic-Linguistic Study</title>
 <link>https://doi.org/10.47012/jjmll.18.3.8</link>
 <guid isPermaLink="false">10.47012/jjmll.18.3.8</guid>
@@ -603,29 +622,5 @@ This paper presents a corpus pragmatic analysis of deceptive language across thr
 Psychology, Crime &amp; Law · Ruscio, Petrou
 
 Polygraph validity is often summarized by classification accuracy, potentially obscuring whether a procedure produces a definitive decision and how errors differ for guilty and innocent examinees. This meta-analysis compared the Comparison Question Test (CQT) and Concealed Information Test (CIT) using harmonized methods across laboratory mock-crime studies. Classification analyses included 35 CQT effects comprising 2,127 participants and 22 CIT effects comprising 1,081 participants. For All-Tested Accuracy, which retained inconclusive outcomes in the denominator, pooled estimates were 71.6% fo…</description>
-</item>
-<item>
-<title>Improving the Automatic Classification of Interviewer Questions in Avatar‐Based Child Investigative Interview Simulations: A Transformer Approach</title>
-<link>https://doi.org/10.1111/lcrp.70073</link>
-<guid isPermaLink="false">10.1111/lcrp.70073</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 아바타 기반 아동 수사면담 시뮬레이션에서 면담자의 질문에 대한 자동 분류 성능 향상: 트랜스포머 접근법
-Legal and Criminological Psychology · Catalano, Vadacca, Battista, Pompedda, Santtila, Curci
-
-Purpose:
-
-Interviewer questioning style, including the types of questions asked, represents one measurable and trainable component of child investigative interview quality. Although automated approaches to question classification have been explored, previous systems have shown only moderate performance, particularly when distinguishing fine‐grained categories of questions. The present study aimed to improve the automatic multi‐class classification of interviewer questions and the detection of repetitive questioning patterns in avatar‐based simulations of child sexual abuse investigative interv…</description>
-</item>
-<item>
-<title>Child suggestibility in Mandarin interviews: An alternative wording (‘Shi‐bu‐shi’) of Yes/No questions lowers answer shifts in 4–8‐year‐olds</title>
-<link>https://doi.org/10.1111/lcrp.70075</link>
-<guid isPermaLink="false">10.1111/lcrp.70075</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 중국어 인터뷰에서 나타나는 아동의 피암시성: ‘예/아니오’ 질문에 대한 대체 표현(‘시-부-시’)이 4~8세 아동의 답변 변화를 줄여준다
-Legal and Criminological Psychology · Zhang, Santtila
-
-Background:
-
-Children's accounts in legal contexts can be influenced by leading and repetitive questioning. Best‐practice guidance recommends minimizing yes/no questions, although some are still asked once open‐ended prompts are exhausted. The Bonn Test of Statement Suggestibility (BTSS) quantifies interrogative suggestibility via Yield (endorsing misleading suggestions) and Shift (changing answers after repetition and implied disagreement). In Mandarin, polar questions can be asked with a sentence‐final particle (–ma; e.g., ‘The little girl in the story is called Xiao Bei, ma?’, roughly ‘…, r…</description>
 </item>
 </channel></rss>
