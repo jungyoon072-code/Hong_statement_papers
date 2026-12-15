@@ -5,6 +5,16 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Face Recognition in Forensic Psychology: A Literature Review on Eyewitness Testimony Research</title>
+<link>https://doi.org/10.1590/0102.3772e41nspe205.en</link>
+<guid isPermaLink="false">10.1590/0102.3772e41nspe205.en</guid>
+<pubDate>Wed, 16 Dec 2026 06:45:31 +0900</pubDate>
+<description>[한글 제목] 법의심리학에서의 얼굴 인식: 목격자 증언 연구에 관한 문헌 고찰
+Psicologia: Teoria e Pesquisa · Saraiva
+
+Eyewitnesses play a crucial role in the criminal justice system, providing crucial information during investigations and potentially assisting in the identification of suspects. This paper reviews some of the main developments in face recognition research applied to the forensic context. Special focus is given to key findings in the field of eyewitness memory, including factors that may not be controlled by the criminal justice system (e.g., presence of weapon, exposure duration, retention interval, etc.) and variables that can be controlled by the criminal justice system (e.g., interviewing a…</description>
+</item>
+<item>
 <title>The Liar's Dividend in the Courtroom: Unsubstantiated Deepfake Allegations Undermine Authentic Video Evidence and Reduce Convictions</title>
 <link>https://doi.org/10.1002/acp.70327</link>
 <guid isPermaLink="false">10.1002/acp.70327</guid>
@@ -616,15 +626,5 @@ Children with autism spectrum disorder (ASD) face an elevated risk of overweight
 Child Abuse &amp; Neglect · Klebanov
 
 BACKGROUND: Research on child sexual abuse has largely examined children's needs and expectations after disclosure. Less is known about how survivors retrospectively understand their expectations of significant others who were present during intrafamilial child sexual abuse (IFCSA), before disclosure became possible. OBJECTIVE: This study examined what adult survivors of IFCSA expected from significant others during and after the abuse, and how these expectations were shaped by others' relational roles, authority, and capacity to intervene. PARTICIPANTS AND SETTING: The study included 18 adult…</description>
-</item>
-<item>
-<title>A Corpus Pragmatic Approach to Deception Detection in Forensic Contexts</title>
-<link>https://doi.org/10.1007/s41701-026-00271-3</link>
-<guid isPermaLink="false">10.1007/s41701-026-00271-3</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 법의학 맥락에서 거짓말 탐지를 위한 코퍼스 기반 담화적 접근법
-Corpus Pragmatics · Gillings
-
-This paper presents a corpus pragmatic analysis of deceptive language across three simulated forensic contexts: police interviews, border control interviews, and opinion-giving exercises. Whilst most traditional work within deception detection, particularly within applied social psychology, has primarily utilised quantitative methods, this paper instead advocates for a more context-sensitive approach in keeping with the corpus pragmatic methodology. Using a 190, 396-word corpus of 120 participants’ truthful and deceptive responses within three spoken interviews, the analysis uses keyword, conc…</description>
 </item>
 </channel></rss>
