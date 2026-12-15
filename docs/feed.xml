@@ -5,6 +5,18 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>The Liar's Dividend in the Courtroom: Unsubstantiated Deepfake Allegations Undermine Authentic Video Evidence and Reduce Convictions</title>
+<link>https://doi.org/10.1002/acp.70327</link>
+<guid isPermaLink="false">10.1002/acp.70327</guid>
+<pubDate>Tue, 15 Dec 2026 16:37:45 +0900</pubDate>
+<description>[한글 제목] 법정에서 드러나는 거짓 진술자의 이득: 근거 없는 딥페이크 의혹이 진정한 영상 증거의 신빙성을 훼손하고 유죄 판결을 줄인다
+Applied Cognitive Psychology · Liu
+
+Deepfakes make it cheap to discredit authentic evidence by calling it fabricated (the liar's dividend), but its effect on fact‐finders is experimentally untested. Two preregistered online mock‐trial experiments gave lay evaluators an abbreviated criminal case whose only direct evidence was an authentic incriminating video. In Study 1 (
+N
+= 380), an unsubstantiated defense allegation that the video was a deepfake, compared with a probative‐value challenge, lowered perceived video credibility, raised reasonable doubt, and reduced convictions from 62% to 44%. The effect persisted among evaluators…</description>
+</item>
+<item>
 <title>Deception Recognition Methodologies: Traditional Approaches, Machine Learning Techniques, and Emerging Intelligent Frameworks</title>
 <link>https://doi.org/10.56975/ijcrt.v14i12.403673</link>
 <guid isPermaLink="false">10.56975/ijcrt.v14i12.403673</guid>
@@ -612,15 +624,5 @@ BACKGROUND: Research on child sexual abuse has largely examined children's needs
 Corpus Pragmatics · Gillings
 
 This paper presents a corpus pragmatic analysis of deceptive language across three simulated forensic contexts: police interviews, border control interviews, and opinion-giving exercises. Whilst most traditional work within deception detection, particularly within applied social psychology, has primarily utilised quantitative methods, this paper instead advocates for a more context-sensitive approach in keeping with the corpus pragmatic methodology. Using a 190, 396-word corpus of 120 participants’ truthful and deceptive responses within three spoken interviews, the analysis uses keyword, conc…</description>
-</item>
-<item>
-<title>Accuracy and decision yield in polygraph testing: a meta-analysis of the comparison question test and the concealed information test</title>
-<link>https://doi.org/10.1080/1068316x.2026.2761357</link>
-<guid isPermaLink="false">10.1080/1068316x.2026.2761357</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 거짓말 탐지기 검사에서의 정확도와 판정 수율: 비교 질문 검사와 은닉 정보 검사에 대한 메타분석
-Psychology, Crime &amp; Law · Ruscio, Petrou
-
-Polygraph validity is often summarized by classification accuracy, potentially obscuring whether a procedure produces a definitive decision and how errors differ for guilty and innocent examinees. This meta-analysis compared the Comparison Question Test (CQT) and Concealed Information Test (CIT) using harmonized methods across laboratory mock-crime studies. Classification analyses included 35 CQT effects comprising 2,127 participants and 22 CIT effects comprising 1,081 participants. For All-Tested Accuracy, which retained inconclusive outcomes in the denominator, pooled estimates were 71.6% fo…</description>
 </item>
 </channel></rss>

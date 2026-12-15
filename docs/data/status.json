@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T06:45:32+09:00",
+ "generated_at": "2026-12-15T16:37:45+09:00",
  "mode": "수집",
  "rescan_reason": "",
  "sources": {
@@ -30,7 +30,7 @@
   },
   "deepl": {
    "state": "ok",
-   "msg": "이번 기간 사용량 983,370 / 1,000,000자",
+   "msg": "이번 기간 사용량 984,544 / 1,000,000자",
    "name": "DeepL"
   }
  },
@@ -57,8 +57,8 @@
   },
   "pcl": {
    "ok": true,
-   "fetched": 3,
-   "since": "2026-12-07"
+   "fetched": 1,
+   "since": "2026-12-11"
   },
   "apj": {
    "ok": true,
@@ -72,7 +72,7 @@
   },
   "acp": {
    "ok": true,
-   "fetched": 3,
+   "fetched": 4,
    "since": "2026-12-07"
   },
   "ppl": {
@@ -82,7 +82,7 @@
   },
   "jpcp": {
    "ok": true,
-   "fetched": 3,
+   "fetched": 4,
    "since": "2026-11-28"
   },
   "pppl": {
@@ -102,8 +102,8 @@
   },
   "can": {
    "ok": true,
-   "fetched": 9,
-   "since": "2026-12-08"
+   "fetched": 3,
+   "since": "2026-12-11"
   },
   "cm": {
    "ok": true,
@@ -127,12 +127,12 @@
   },
   "acta": {
    "ok": true,
-   "fetched": 11,
+   "fetched": 12,
    "since": "2026-12-11"
   },
   "front": {
    "ok": true,
-   "fetched": 236,
+   "fetched": 250,
    "since": "2026-12-11"
   },
   "crpi": {
@@ -142,8 +142,8 @@
   },
   "jlsp": {
    "ok": true,
-   "fetched": 2,
-   "since": "2026-12-06"
+   "fetched": 1,
+   "since": "2026-12-11"
   },
   "jepa": {
    "ok": true,
@@ -167,8 +167,8 @@
   },
   "psybul": {
    "ok": true,
-   "fetched": 10,
-   "since": "2026-11-30"
+   "fetched": 1,
+   "since": "2026-12-11"
   },
   "pspi": {
    "ok": true,
@@ -187,24 +187,24 @@
   }
  },
  "counts": {
-  "total": 790,
-  "new_this_run": 2,
+  "total": 791,
+  "new_this_run": 1,
   "removed_this_run": 0,
-  "pending": 22,
+  "pending": 25,
   "journals_ok": 30,
   "journals_failed": 0,
   "translated_this_run": 2,
   "translation_waiting": 228,
-  "translated_papers": 785
+  "translated_papers": 786
  },
  "deepl_usage": {
-  "count": 983370,
+  "count": 984544,
   "limit": 1000000
  },
  "notes": [
   "번역을 기다리는 논문 글 228건은 DeepL 무료 한도가 다시 채워지면(다음 달) 이어서 번역합니다. 새로 실리는 논문은 남겨 둔 몫으로 먼저 번역합니다.",
-  "초록이 아직 공개되지 않은 논문 22편은 초록이 나오면 다시 판별합니다."
+  "초록이 아직 공개되지 않은 논문 25편은 초록이 나오면 다시 판별합니다."
  ],
  "openalex_key": true,
- "last_success": "2026-12-15T06:45:32+09:00"
+ "last_success": "2026-12-15T16:37:45+09:00"
 }
