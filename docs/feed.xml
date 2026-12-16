@@ -5,6 +5,16 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Rekomendacje Europejskiego Stowarzyszenia Psychologii i Prawa w zakresie przesłuchania małoletnich a polska procedura karna Recommendations of the European Association of Psychology and Law on forensic child interviewing and Polish criminal procedure</title>
+<link>https://doi.org/10.31648/sp.13100</link>
+<guid isPermaLink="false">10.31648/sp.13100</guid>
+<pubDate>Thu, 17 Dec 2026 06:45:34 +0900</pubDate>
+<description>[한글 제목] 미성년자 법정면담에 관한 유럽 심리학·법학 협회의 권고 사항과 폴란드 형사 소송 절차: 미성년자 법정면담에 관한 유럽 심리학·법학 협회의 권고 사항과 폴란드 형사 소송 절차
+Studia Prawnoustrojowe · Treder
+
+Przesłuchanie małoletniego świadka należy do jednej z najbardziej wymagających czynności procesowych w postępowaniu karnym, z uwagi na uwzględnienie takich czynników jak wiek, rozwój czy też szczególne potrzeby. W 2024 roku zespół badaczy działających w ramach Europejskiego Stowarzyszenia Psychologii i Prawa (EAPL) opublikował białą księgę zawierającą dziesięć kluczowych rekomendacji dotyczących przesłuchiwania dzieci w procesie karnym. Celem artykułu jest analiza przedmiotowych rekomendacji oraz porównanie ich z regulacjami obowiązującymi na gruncie polskiej procedury – głównie przepisami kod…</description>
+</item>
+<item>
 <title>Neural pattern recognition of deception-related prefrontal hemodynamic responses via truth-reference novelty detection using fNIRS</title>
 <link>https://doi.org/10.3389/fpsyg.2026.1993272</link>
 <guid isPermaLink="false">10.3389/fpsyg.2026.1993272</guid>
@@ -628,15 +638,5 @@ This study explored young women's retrospective accounts of CSA and how they und
 Journal of Interpersonal Violence · van Berkel, van Lieshout, Bicanic
 
 Sibling sexual abuse (SSA) cases were compared with two other types of child sexual abuse (CSA): sexual abuse by an adult family member and sexual abuse by a peer to identify differences in individual, family, abuse, and actor characteristics. In addition, differences in parental responses upon disclosure were examined given the importance of parental support for long-term trauma processing of children. Data from 131 client records from a children’s mental health center were used, with 43 to 44 records per type of CSA. Results suggested some specific individual and family characteristics assoc…</description>
-</item>
-<item>
-<title>Accuracy-Weighted Late Fusion of Visual, Acoustic, and Linguistic Features for Deception Detection</title>
-<link>https://doi.org/10.17148/iarjset.2026.131169</link>
-<guid isPermaLink="false">10.17148/iarjset.2026.131169</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 거짓말 탐지를 위한 시각적, 청각적, 언어적 특징의 정확도 가중치 기반 지연 융합
-IARJSET · Harishbhai, Vaghela
-
-Automated deception detection remains difficult because facial appearance, speech patterns, and language content vary across speakers and recording conditions. This study presents a decision-level framework that combines visual, acoustic, and linguistic evidence. The visual branch detects faces in sampled video frames, extracts SE-ResNet50 representations, and uses a Random Forest classifier. The acoustic branch joins eGeMAPSv02 and EmoBase descriptors from openSMILE and applies a multilayer perceptron. The linguistic branch uses RoBERTa-based representations with parameter-efficient adaptatio…</description>
 </item>
 </channel></rss>
