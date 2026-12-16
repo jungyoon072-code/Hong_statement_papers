@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:45:41+09:00",
+ "generated_at": "2026-12-17T04:54:31+09:00",
  "mode": "수집",
  "rescan_reason": "",
  "sources": {
@@ -24,8 +24,8 @@
    "name": "Semantic Scholar"
   },
   "unpaywall": {
-   "state": "ok",
-   "msg": "",
+   "state": "idle",
+   "msg": "이번 실행에서는 쓸 일이 없었음",
    "name": "Unpaywall"
   },
   "deepl": {
@@ -52,8 +52,8 @@
   },
   "lcp": {
    "ok": true,
-   "fetched": 4,
-   "since": "2026-12-07"
+   "fetched": 2,
+   "since": "2026-12-13"
   },
   "pcl": {
    "ok": true,
@@ -67,7 +67,7 @@
   },
   "bsl": {
    "ok": true,
-   "fetched": 1,
+   "fetched": 2,
    "since": "2026-12-12"
   },
   "acp": {
@@ -82,7 +82,7 @@
   },
   "jpcp": {
    "ok": true,
-   "fetched": 1,
+   "fetched": 2,
    "since": "2026-12-12"
   },
   "pppl": {
@@ -112,8 +112,8 @@
   },
   "jiv": {
    "ok": true,
-   "fetched": 8,
-   "since": "2026-12-10"
+   "fetched": 9,
+   "since": "2026-12-13"
   },
   "jecp": {
    "ok": true,
@@ -127,13 +127,13 @@
   },
   "acta": {
    "ok": true,
-   "fetched": 17,
+   "fetched": 21,
    "since": "2026-12-13"
   },
   "front": {
    "ok": true,
-   "fetched": 117,
-   "since": "2026-12-12"
+   "fetched": 122,
+   "since": "2026-12-13"
   },
   "crpi": {
    "ok": true,
@@ -182,18 +182,18 @@
   },
   "psysci": {
    "ok": true,
-   "fetched": 1,
+   "fetched": 2,
    "since": "2026-12-06"
   }
  },
  "counts": {
   "total": 795,
-  "new_this_run": 3,
+  "new_this_run": 0,
   "removed_this_run": 0,
-  "pending": 26,
+  "pending": 29,
   "journals_ok": 30,
   "journals_failed": 0,
-  "translated_this_run": 6,
+  "translated_this_run": 0,
   "translation_waiting": 229,
   "translated_papers": 790
  },
@@ -203,8 +203,8 @@
  },
  "notes": [
   "번역을 기다리는 논문 글 229건은 DeepL 무료 한도가 다시 채워지면(다음 달) 이어서 번역합니다. 새로 실리는 논문은 남겨 둔 몫으로 먼저 번역합니다.",
-  "초록이 아직 공개되지 않은 논문 26편은 초록이 나오면 다시 판별합니다."
+  "초록이 아직 공개되지 않은 논문 29편은 초록이 나오면 다시 판별합니다."
  ],
  "openalex_key": true,
- "last_success": "2026-12-16T18:45:41+09:00"
+ "last_success": "2026-12-17T04:54:31+09:00"
 }
