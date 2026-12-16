@@ -5,6 +5,48 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Neural pattern recognition of deception-related prefrontal hemodynamic responses via truth-reference novelty detection using fNIRS</title>
+<link>https://doi.org/10.3389/fpsyg.2026.1993272</link>
+<guid isPermaLink="false">10.3389/fpsyg.2026.1993272</guid>
+<pubDate>Wed, 16 Dec 2026 18:45:41 +0900</pubDate>
+<description>[한글 제목] fNIRS를 이용한 진실 기준 신기성 탐지를 통한 기만 관련 전전두엽 혈역학적 반응의 신경 패턴 인식
+Frontiers in Psychology · Xu, Xie, Liu, Sun, Guo, Nie 외
+
+Lie detection is of great importance in forensic investigation and cognitive neuroscience. However, existing approaches mainly rely on supervised classification and are limited by the imbalance between truthful and deceptive samples. They also rarely consider complex cognitive states such as false memory and unsuccessful deception. In this study, we propose a truth-reference novelty detection framework based on the Local Outlier Factor (LOF) using a publicly available fNIRS DRM memory and deception dataset. LOF uses truthful responses to establish a normal hemodynamic pattern. Deception-relate…</description>
+</item>
+<item>
+<title>Testing a conceptual taxonomy of motivations to resist in investigative interviews</title>
+<link>https://doi.org/10.1111/lcrp.70078</link>
+<guid isPermaLink="false">10.1111/lcrp.70078</guid>
+<pubDate>Wed, 16 Dec 2026 18:45:41 +0900</pubDate>
+<description>[한글 제목] 수사면담에서 저항 동기에 대한 개념적 분류 체계 검증
+Legal and Criminological Psychology · Martinez, Brimbal, Meissner, Kleinman, Phillips
+
+Purpose:
+
+We test a theoretically derived conceptual taxonomy of psychological motivations that underlie interview subjects' resistance.
+
+Methods:
+
+We asked participants about their resistance behaviours towards an interviewer and the concerns that motivated their resistance, either when imagining being interviewed (Study 1) or during an actual interview about a past illegal act they had committed (Study 2).
+
+Results:
+
+We conducted thematic analyses of participant‐generated responses obtained in Study 1 and those provided during a debriefing interview in Study 2. We identified 17 subthemes tha…</description>
+</item>
+<item>
+<title>Disclosure As a Social Process: Linked Lives and Sexual Assault in Electronic Health Records</title>
+<link>https://doi.org/10.1177/08862605261509959</link>
+<guid isPermaLink="false">10.1177/08862605261509959</guid>
+<pubDate>Wed, 16 Dec 2026 18:45:41 +0900</pubDate>
+<description>[한글 제목] 사회적 과정으로서의 정보 공개: 전자 건강 기록에 나타난 상호 연결된 삶과 성폭력
+Journal of Interpersonal Violence · Davis, Bastian, Carpenter, Davis, Stranger
+
+This study examines how family and other social relationships influence the disclosure of sexual assault in medical settings through a review of Electronic Health Records (EHRs). Drawing on the sociological concept of
+linked lives
+—which conceptualizes individuals’ lives as tied to the lives of others—we investigated how sexual survivors’ relationships shape sexual assault disclosures. Through in-depth qualitative analysis of clinical notes for 60 patients treated in a large Southern healthcare system, we identified two broad categories of linked lives in sexual assault disclosure: (a) linked …</description>
+</item>
+<item>
 <title>Face Recognition in Forensic Psychology: A Literature Review on Eyewitness Testimony Research</title>
 <link>https://doi.org/10.1590/0102.3772e41nspe205.en</link>
 <guid isPermaLink="false">10.1590/0102.3772e41nspe205.en</guid>
@@ -596,35 +638,5 @@ Sibling sexual abuse (SSA) cases were compared with two other types of child sex
 IARJSET · Harishbhai, Vaghela
 
 Automated deception detection remains difficult because facial appearance, speech patterns, and language content vary across speakers and recording conditions. This study presents a decision-level framework that combines visual, acoustic, and linguistic evidence. The visual branch detects faces in sampled video frames, extracts SE-ResNet50 representations, and uses a Random Forest classifier. The acoustic branch joins eGeMAPSv02 and EmoBase descriptors from openSMILE and applies a multilayer perceptron. The linguistic branch uses RoBERTa-based representations with parameter-efficient adaptatio…</description>
-</item>
-<item>
-<title>Displayed confidence amplifies reliance on AI verdicts: Benefits when correct, costs when wrong</title>
-<link>https://doi.org/10.1016/j.actpsy.2026.108130</link>
-<guid isPermaLink="false">10.1016/j.actpsy.2026.108130</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 자신감을 드러내면 AI 판정에 대한 의존도가 높아진다: 정답일 때는 이득, 오답일 때는 손실
-Acta Psychologica · Ha
-
-Large language models (LLMs) produce fluent text that is often only partially correct; therefore, users must decide what to accept. How certainty is displayed may shape these decisions, independent of whether the underlying claim is correct. In a fully within-subject experiment (N = 149), participants judged 16 general knowledge statements in a fixed order before and after viewing a simulated assistant's true/false verdicts accompanied by a high- or low-confidence badge. Verdict accuracy was fixed at 50%, and accuracy and confidence displays were assigned orthogonally; therefore, the badge car…</description>
-</item>
-<item>
-<title>“Feeding for happiness”: Caregiver use of food for emotion regulation and obesity in Thai children with autism spectrum disorder</title>
-<link>https://doi.org/10.1016/j.actpsy.2026.108189</link>
-<guid isPermaLink="false">10.1016/j.actpsy.2026.108189</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] “행복을 위한 식사”: 자폐 스펙트럼 장애를 가진 태국 아동의 정서 조절을 위한 보호자의 음식 활용과 비만
-Acta Psychologica · Boon-yasidhi, Thepsueb, Khongpiboonkit, Songrujirat, Saengpanit, Boon-yasidhi 외
-
-Children with autism spectrum disorder (ASD) face an elevated risk of overweight and obesity, yet post-pandemic data from Asian settings remain scarce. Caregiver feeding practices, particularly using food to regulate a child's emotions, represent a potentially modifiable pathway to excess adiposity. This cross-sectional study estimated the prevalence of overweight and obesity among Thai children with ASD and examined associations with caregiver feeding practices. We assessed 136 child-caregiver dyads (aged 5-15 years) at a tertiary psychiatric clinic in Bangkok, Thailand. Child weight and heig…</description>
-</item>
-<item>
-<title>“It is worth seeing this, and it is never too late”: Survivors' expectations of significant others during intrafamilial child sexual abuse</title>
-<link>https://doi.org/10.1016/j.chiabu.2026.108418</link>
-<guid isPermaLink="false">10.1016/j.chiabu.2026.108418</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] “이건 꼭 봐야 할 일이며, 언제 시작해도 늦지 않다”: 가족 내 아동 성학대 상황에서 생존자들이 중요한 타인에게 기대하는 바
-Child Abuse &amp; Neglect · Klebanov
-
-BACKGROUND: Research on child sexual abuse has largely examined children's needs and expectations after disclosure. Less is known about how survivors retrospectively understand their expectations of significant others who were present during intrafamilial child sexual abuse (IFCSA), before disclosure became possible. OBJECTIVE: This study examined what adult survivors of IFCSA expected from significant others during and after the abuse, and how these expectations were shaped by others' relational roles, authority, and capacity to intervene. PARTICIPANTS AND SETTING: The study included 18 adult…</description>
 </item>
 </channel></rss>
