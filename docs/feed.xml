@@ -5,6 +5,64 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Rapport and neutrality in research interviews: an interactional sociolinguistic approach to understanding communicative norms</title>
+<link>https://doi.org/10.1515/text-2025-0226</link>
+<guid isPermaLink="false">10.1515/text-2025-0226</guid>
+<pubDate>Thu, 17 Dec 2026 18:45:40 +0900</pubDate>
+<description>[한글 제목] 연구 인터뷰에서의 라포와 중립성: 의사소통 규범을 이해하기 위한 상호작용적 사회언어학적 접근
+Text &amp; Talk · Fedder Williams
+
+This article builds on frameworks developed in interactional sociolinguistics (
+framing
+and
+positioning
+) to consider how orientations to local identities and situational understandings are co-constitutive of communicative norms that interviewers and interviewees orient to in the production of a research interview. Specifically, the article presents a case study of an interview the author conducted to show how orientations to ideals of neutrality and rapport emerge as the interviewer and the interviewee negotiate both ‘what is going on’ (frames) and the locally negotiated identities they take …</description>
+</item>
+<item>
+<title>The Impact of Face Masking on Statement Credibility Assessments</title>
+<link>https://doi.org/10.12677/ap.2026.1612599</link>
+<guid isPermaLink="false">10.12677/ap.2026.1612599</guid>
+<pubDate>Thu, 17 Dec 2026 18:45:40 +0900</pubDate>
+<description>[한글 제목] 마스크 착용이 진술의 신빙성 평가에 미치는 영향
+Advances in Psychology · 刘</description>
+</item>
+<item>
+<title>Improving Disclosure Experiences: Recommendations from Survivors of Child Sexual Abuse</title>
+<link>https://doi.org/10.1080/10538712.2026.2775356</link>
+<guid isPermaLink="false">10.1080/10538712.2026.2775356</guid>
+<pubDate>Thu, 17 Dec 2026 18:45:40 +0900</pubDate>
+<description>[한글 제목] 정보 공개 경험 개선: 아동 성폭력 생존자들의 권고 사항
+Journal of Child Sexual Abuse · Herbert, Usher, Thain, Borges Jelinic, Collins, Bromfield 외</description>
+</item>
+<item>
+<title>Sexual Assault Acknowledgment and Disclosure in Relation to Posttraumatic Stress Symptoms Among Female College Students</title>
+<link>https://doi.org/10.1080/10538712.2026.2776494</link>
+<guid isPermaLink="false">10.1080/10538712.2026.2776494</guid>
+<pubDate>Thu, 17 Dec 2026 18:45:40 +0900</pubDate>
+<description>[한글 제목] 여대생의 외상 후 스트레스 증상과 관련된 성폭력 경험 인정 및 공개
+Journal of Child Sexual Abuse · Newins, Wilson</description>
+</item>
+<item>
+<title>Everyday Suggestibility and the Word Blindness Effect: An ERP Study</title>
+<link>https://doi.org/10.1080/00207144.2026.2767314</link>
+<guid isPermaLink="false">10.1080/00207144.2026.2767314</guid>
+<pubDate>Thu, 17 Dec 2026 18:45:40 +0900</pubDate>
+<description>[한글 제목] 일상적 피암시성 및 단어 실명 효과: ERP 연구
+International Journal of Clinical and Experimental Hypnosis · Raturi, Jena, Sharma
+
+The Word Blindness Suggestion Effect (WBSE) typically relies on hypnotic frameworks. This study investigated whether everyday trait suggestibility modulates behavioral, subjective, and event-related potentials (ERP) responses to a non-hypnotic WBSE. Eighty-seven adults (47 with ERP data) completed a Stroop task under suggestion and no-suggestion conditions, measured with a self-report suggestibility scale. Behaviorally, the suggestion failed to eliminate Stroop interference; however, highly suggestible individuals exhibited greater interference and facilitation, alongside subjective reports th…</description>
+</item>
+<item>
+<title>Improving Efficiency of Credibility Assessment for Hardware-in-the-Loop Simulations by Adapting DevOps</title>
+<link>https://doi.org/10.1109/ojits.2026.3763967</link>
+<guid isPermaLink="false">10.1109/ojits.2026.3763967</guid>
+<pubDate>Thu, 17 Dec 2026 18:45:40 +0900</pubDate>
+<description>[한글 제목] DevOps 도입을 통한 하드웨어-인-더-루프(HIL) 시뮬레이션의 신빙성 평가 효율성 향상
+IEEE Open Journal of Intelligent Transportation Systems · Schlatzer, Willke, Beringhoff, Schade, Krauns, Konwalinka 외
+
+Virtual test environments for autonomous driving must satisfy strict credibility requirements, while at the same time they need to be developed and iterated at an ever-increasing pace, creating a tension that demands efficiency-enhancing engineering methods. To address this challenge, we propose the application of a domain-adapted DevOps methodology. Although the DevOps approach is firmly established in software development, existing work in embedded and simulation-based environments primarily addresses individual aspects such as continuous integration (CI) / continuous delivery (CD), model ve…</description>
+</item>
+<item>
 <title>Rekomendacje Europejskiego Stowarzyszenia Psychologii i Prawa w zakresie przesłuchania małoletnich a polska procedura karna Recommendations of the European Association of Psychology and Law on forensic child interviewing and Polish criminal procedure</title>
 <link>https://doi.org/10.31648/sp.13100</link>
 <guid isPermaLink="false">10.31648/sp.13100</guid>
@@ -574,69 +632,5 @@ The growth of mobile dating platforms has coincided with a rise in romance scams
 Children and Youth Services Review · Endsjø, Jensen, Skar
 
 Background Child Advocacy Centers (CACs) and Barnahus conduct forensic interviews and medical examinations, provide follow-up and therapy, and coordinate interdisciplinary and interagency support for children who have experienced violence or abuse. There is limited knowledge on how children and parents experience these services. Objective Our objective was to explore how children and parents experience the services provided at the Barnahus, including receiving trauma-focused cognitive behavioral therapy (TF-CBT), with the aim of enhancing the quality and effectiveness of services. Methods Semi…</description>
-</item>
-<item>
-<title>Development and adapted cognitive testing of a questionnaire assessing satisfaction with family doctor among people with intellectual disability: an adapted cognitive interview study</title>
-<link>https://doi.org/10.1136/bmjph-2026-006086</link>
-<guid isPermaLink="false">10.1136/bmjph-2026-006086</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 지적장애인을 대상으로 한 가정의에 대한 만족도를 평가하는 설문지의 개발 및 인지적 타당도 검증: 수정된 인지면담 연구
-BMJ Public Health · Perdih, Jakšič Ivačič, Kogovšek, Petek
-
-Introduction: People with intellectual disabilities (ID) experience limitations in intellectual functioning and adaptive behaviour that may affect multiple aspects of their lives, including their ability to participate in research and quality-of-care assessment. Existing questionnaires are typically not adapted to their needs. This study aimed to develop and cognitively test a questionnaire assessing satisfaction with family doctor among adults with mild-to-moderate ID. Methods: The questionnaire was developed based on priorities expressed by people with ID. An adapted qualitative cognitive in…</description>
-</item>
-<item>
-<title>When Context (Doesn't) Matter: Testing the Impact of Sequencing Information in Credibility Assessment</title>
-<link>https://doi.org/10.1002/acp.70319</link>
-<guid isPermaLink="false">10.1002/acp.70319</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 맥락이 (중요하지) 않을 때: 신빙성 평가에서 순서 정보의 영향을 검증하기
-Applied Cognitive Psychology · Arui, Verschuere, Oberlader
-
-Criteria‐based content analysis (CBCA) is used to evaluate statement credibility but might be vulnerable to the influence of contextual case information. We examined whether contextual information influences credibility assessments and tested whether sequencing information could mitigate this effect. In a preregistered study, 467 participants assessed a statement on CBCA criteria before making a final credibility judgement. Contextual information designed to reduce credibility was provided before CBCA scoring (full information condition), after CBCA scoring but before the final credibility jud…</description>
-</item>
-<item>
-<title>Sensory Testimony and the Undocumented Child Witness: Rethinking Authenticity in Javier Zamora’s Solito El testimonio sensorial y el niño indocumentado como testigo: repensar la autenticidad en Solito de Javier Zamora</title>
-<link>https://doi.org/10.1057/s41276-026-00608-8</link>
-<guid isPermaLink="false">10.1057/s41276-026-00608-8</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 감각적 증언과 미등록 아동 증인: 하비에르 자모라의 『솔리토』에서 진정성에 대한 재고
-Latino Studies · Lee
-
-This article reads Javier Zamora’s Solito ( 2022 ) as a migration memoir that performs a contemporary testimonio function. By centering the sensory immediacy of a 9-year-old child witness, the memoir reconfigures testimonial authority. Rather than grounding authenticity in documentary completeness, the memoir produces what I call embodied veracity: truth-telling anchored in the body’s registration of heat, thirst, nausea, and coercive soundscapes. I develop somatic epistemology to show how the child’s body becomes an archive of knowledge when explanatory frameworks are limited and institutiona…</description>
-</item>
-<item>
-<title>Autonomic concealed information test effects revisited: a systematic replication and Bayesian cumulative meta-analysis</title>
-<link>https://doi.org/10.1080/1068316x.2026.2766409</link>
-<guid isPermaLink="false">10.1080/1068316x.2026.2766409</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 자율신경계 관련 은닉 정보 검사 효과 재검토: 체계적 재현 연구 및 베이지안 누적 메타분석
-Psychology, Crime &amp; Law · Ogata
-
-This study systematically replicated and updated the meta-analysis of autonomic Concealed Information Test (CIT) effects reported by Meijer et al. (2014. Memory detection with the concealed information test: A meta analysis of skin conductance, respiration, heart rate, and P300 data. Psychophysiology, 51(9), 879–904), focusing on skin conductance response (SCR), respiration, and heart rate (HR). Twenty-eight primary reports met the eligibility criteria, of which 19 reports contributed 60 effect-size estimates (24 SCR, 20 respiration, and 16 HR). Bayesian random-effects meta-analyses incorporat…</description>
-</item>
-<item>
-<title>The social production of silence and vulnerability after child sexual abuse: A qualitative study of young women from the Romanian child protection system</title>
-<link>https://doi.org/10.1016/j.chiabu.2026.108436</link>
-<guid isPermaLink="false">10.1016/j.chiabu.2026.108436</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 아동 성학대 이후 침묵과 취약성의 사회적 생산: 루마니아 아동 보호 체제 내 젊은 여성들을 대상으로 한 질적 연구
-Child Abuse &amp; Neglect · Raiu, Bădărău
-
-BACKGROUND
-Child sexual abuse (CSA) is often embedded in broader contexts of cumulative victimization, while opportunities for disclosure and protection are shaped by familial, relational, and institutional conditions. These processes remain insufficiently understood among young people with histories of placement in child protection systems.
-
-OBJECTIVE
-This study explored young women's retrospective accounts of CSA and how they understood the conditions shaping silence, vulnerability, disclosure, and recovery in the context of their histories of placement in the Romanian child protection syste…</description>
-</item>
-<item>
-<title>Family Factors in Sibling Sexual Abuse: A Comparative Study With Interfamilial and Peer Child Sexual Abuse</title>
-<link>https://doi.org/10.1177/08862605261490518</link>
-<guid isPermaLink="false">10.1177/08862605261490518</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 형제자간 성적 학대에 미치는 가족적 요인: 가족 내 성적 학대 및 또래 간 아동 성적 학대와의 비교 연구
-Journal of Interpersonal Violence · van Berkel, van Lieshout, Bicanic
-
-Sibling sexual abuse (SSA) cases were compared with two other types of child sexual abuse (CSA): sexual abuse by an adult family member and sexual abuse by a peer to identify differences in individual, family, abuse, and actor characteristics. In addition, differences in parental responses upon disclosure were examined given the importance of parental support for long-term trauma processing of children. Data from 131 client records from a children’s mental health center were used, with 43 to 44 records per type of CSA. Results suggested some specific individual and family characteristics assoc…</description>
 </item>
 </channel></rss>
