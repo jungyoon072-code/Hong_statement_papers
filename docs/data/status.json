@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:30:29+09:00",
+ "generated_at": "2026-12-18T06:46:05+09:00",
  "mode": "수집",
  "rescan_reason": "",
  "sources": {
@@ -117,8 +117,8 @@
   },
   "jecp": {
    "ok": true,
-   "fetched": 4,
-   "since": "2026-12-08"
+   "fetched": 1,
+   "since": "2026-12-14"
   },
   "jcsa": {
    "ok": true,
@@ -127,8 +127,8 @@
   },
   "acta": {
    "ok": true,
-   "fetched": 27,
-   "since": "2026-12-13"
+   "fetched": 25,
+   "since": "2026-12-14"
   },
   "front": {
    "ok": true,
@@ -147,8 +147,8 @@
   },
   "jepa": {
    "ok": true,
-   "fetched": 2,
-   "since": "2026-12-07"
+   "fetched": 1,
+   "since": "2026-12-14"
   },
   "cjb": {
    "ok": true,
@@ -188,12 +188,12 @@
  },
  "counts": {
   "total": 805,
-  "new_this_run": 3,
+  "new_this_run": 0,
   "removed_this_run": 0,
   "pending": 25,
   "journals_ok": 30,
   "journals_failed": 0,
-  "translated_this_run": 4,
+  "translated_this_run": 0,
   "translation_waiting": 233,
   "translated_papers": 800
  },
@@ -206,5 +206,5 @@
   "초록이 아직 공개되지 않은 논문 25편은 초록이 나오면 다시 판별합니다."
  ],
  "openalex_key": true,
- "last_success": "2026-12-18T01:30:29+09:00"
+ "last_success": "2026-12-18T06:46:05+09:00"
 }
