@@ -1,158 +1,158 @@
 {
  "journals": {
   "ejpalc": {
-   "watermark": "2026-11-03",
-   "last_ok": "2026-12-18T18:45:39+09:00",
-   "fetched": 1
+   "watermark": "2026-12-18",
+   "last_ok": "2026-12-19T01:13:26+09:00",
+   "fetched": 2
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 3
   },
   "lcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 2
   },
   "pcl": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 1
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 1
   },
   "bsl": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 2
   },
   "acp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 3
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 2
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 1
   },
   "jipop": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-18T18:45:39+09:00",
-   "fetched": 3
+   "last_ok": "2026-12-19T01:13:26+09:00",
+   "fetched": 1
   },
   "tva": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 2
   },
   "can": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 5
   },
   "cm": {
-   "watermark": "2026-11-30",
-   "last_ok": "2026-12-18T18:45:39+09:00",
-   "fetched": 1
+   "watermark": "2026-12-18",
+   "last_ok": "2026-12-19T01:13:26+09:00",
+   "fetched": 2
   },
   "jiv": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-18T18:45:39+09:00",
-   "fetched": 12
+   "last_ok": "2026-12-19T01:13:26+09:00",
+   "fetched": 13
   },
   "jecp": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 3
   },
   "jcsa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 4
   },
   "acta": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-18T18:45:39+09:00",
-   "fetched": 27
+   "last_ok": "2026-12-19T01:13:26+09:00",
+   "fetched": 25
   },
   "front": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-18T18:45:39+09:00",
-   "fetched": 203
+   "last_ok": "2026-12-19T01:13:26+09:00",
+   "fetched": 174
   },
   "crpi": {
    "watermark": "2026-12-12",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 1
   },
   "jlsp": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 1
   },
   "jepa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 1
   },
   "mem": {
    "watermark": "2026-12-08",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 2
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 1
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 3
   },
   "pps": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 1
   },
   "psysci": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-18T18:45:39+09:00",
+   "last_ok": "2026-12-19T01:13:26+09:00",
    "fetched": 1
   }
  },
  "broad": {
-  "watermark": "2026-12-18"
+  "watermark": "2026-12-19"
  },
  "deepl_glossary": {
   "id": "76694e01-4aa4-4d71-b9af-c8788c3d3161",
@@ -160,26 +160,6 @@
  },
  "config_hash": "192f174211b498e6",
  "pending": [
-  {
-   "doi": "10.1016/j.chiabu.2026.108433",
-   "title": "Commentary: What eight randomized trials of Nurse-Family Partnership teach us about families in greatest need",
-   "journal": "Child Abuse & Neglect",
-   "jid": "can",
-   "group": "child",
-   "authors": [
-    {
-     "g": "Richard D.",
-     "f": "Krugman"
-    }
-   ],
-   "date": "2026-11-27",
-   "date_prec": "day",
-   "created": "2026-11-27",
-   "volume": "183",
-   "page": "108433",
-   "article_number": "108433",
-   "since": "2026-12-04"
-  },
   {
    "doi": "10.1037/bul0000541.supp",
    "title": "Supplemental Material for Cattell–Horn–Carroll-Based Perspectives on the Flynn Effect: A Meta-Analysis on Generational IQ Test Score Changes (1909–2024)",
@@ -508,27 +488,6 @@
    "since": "2026-12-16"
   },
   {
-   "doi": "10.1007/s40653-026-00983-3",
-   "title": "Parental Support Mediates Depressive Symptoms Among Adults Who Disclosed Child Sexual Abuse: National Longitudinal Survey Data",
-   "journal": "Journal of Child & Adolescent Trauma",
-   "jid": "other",
-   "group": "other",
-   "authors": [
-    {
-     "g": "Jane Long",
-     "f": "Weatherred",
-     "o": "0000-0001-9133-0563"
-    }
-   ],
-   "date": "2026-12-16",
-   "date_prec": "day",
-   "created": "2026-12-16",
-   "volume": "20",
-   "issue": "1",
-   "article_number": "47",
-   "since": "2026-12-16"
-  },
-  {
    "doi": "10.1016/j.nexres.2026.102795",
    "title": "Truth according to machine: AI’s influence on human credibility assessment",
    "journal": "Next Research",
@@ -617,183 +576,6 @@
    "date_prec": "day",
    "created": "2026-12-16",
    "since": "2026-12-17"
-  },
-  {
-   "doi": "10.1016/j.chiabu.2026.108468",
-   "title": "Parental violence and food insecurity among Filipino adolescents: A six-wave longitudinal study",
-   "journal": "Child Abuse & Neglect",
-   "jid": "can",
-   "group": "child",
-   "authors": [
-    {
-     "g": "Supa",
-     "f": "Pengpid"
-    },
-    {
-     "g": "Earl Francis I.",
-     "f": "Mallari",
-     "o": "0000-0001-8668-659X"
-    },
-    {
-     "g": "Arbie Diane",
-     "f": "Flores",
-     "o": "0000-0002-6185-1322"
-    },
-    {
-     "g": "Karl",
-     "f": "Peltzer"
-    }
-   ],
-   "date": "2026-12-17",
-   "date_prec": "day",
-   "created": "2026-12-17",
-   "volume": "184",
-   "page": "108468",
-   "article_number": "108468",
-   "since": "2026-12-18"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108313",
-   "title": "Fast and focused: Exploring if-then plans in visual categorization of food stimuli",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Rabia",
-     "f": "Dilawar"
-    },
-    {
-     "g": "Jiska S.",
-     "f": "Suckut"
-    },
-    {
-     "g": "Mechteld Maria",
-     "f": "van den Hoek Ostende"
-    },
-    {
-     "g": "Barbara",
-     "f": "Kaup"
-    },
-    {
-     "g": "Jennifer",
-     "f": "Svaldi"
-    },
-    {
-     "g": "Caterina",
-     "f": "Gawrilow"
-    }
-   ],
-   "date": "2026-12-17",
-   "date_prec": "day",
-   "created": "2026-12-17",
-   "volume": "272",
-   "page": "108313",
-   "article_number": "108313",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108313",
-   "oa_status": "cc",
-   "since": "2026-12-18"
-  },
-  {
-   "doi": "10.1016/j.chiabu.2026.108467",
-   "title": "Dose–response relationship between childhood maltreatment and irritable bowel syndrome accounting for polygenic risk",
-   "journal": "Child Abuse & Neglect",
-   "jid": "can",
-   "group": "child",
-   "authors": [
-    {
-     "g": "Yiming",
-     "f": "Zhang"
-    },
-    {
-     "g": "Jiarui",
-     "f": "Mi"
-    },
-    {
-     "g": "Nan",
-     "f": "Zhao"
-    },
-    {
-     "g": "Ziqi",
-     "f": "Wan"
-    },
-    {
-     "g": "Xiaoqing",
-     "f": "Li"
-    },
-    {
-     "g": "Xiaoyin",
-     "f": "Bai"
-    },
-    {
-     "g": "Hong",
-     "f": "Yang"
-    }
-   ],
-   "date": "2026-12-18",
-   "date_prec": "day",
-   "created": "2026-12-18",
-   "volume": "184",
-   "page": "108467",
-   "article_number": "108467",
-   "since": "2026-12-18"
-  },
-  {
-   "doi": "10.1016/j.chiabu.2026.108470",
-   "title": "Welfare regimes and the public's intention to report suspected child maltreatment: A nine-jurisdiction comparison",
-   "journal": "Child Abuse & Neglect",
-   "jid": "can",
-   "group": "child",
-   "authors": [
-    {
-     "g": "Tomohiro",
-     "f": "Ioku",
-     "o": "0000-0001-5499-6470"
-    },
-    {
-     "g": "Tomoya",
-     "f": "Mukai"
-    },
-    {
-     "g": "Yuma",
-     "f": "Matsuki"
-    },
-    {
-     "g": "Yuki",
-     "f": "Yuyama"
-    },
-    {
-     "g": "Masahiro",
-     "f": "Sadamura"
-    },
-    {
-     "g": "Akiko",
-     "f": "Tanaka"
-    },
-    {
-     "g": "Shuma",
-     "f": "Iwatani"
-    },
-    {
-     "g": "Aki",
-     "f": "Akamine"
-    },
-    {
-     "g": "Yoshiko",
-     "f": "Habuchi"
-    },
-    {
-     "g": "Eiichiro",
-     "f": "Watamura"
-    }
-   ],
-   "date": "2026-12-18",
-   "date_prec": "day",
-   "created": "2026-12-18",
-   "volume": "184",
-   "page": "108470",
-   "article_number": "108470",
-   "since": "2026-12-18"
   },
   {
    "doi": "10.1016/j.jecp.2026.106725",
@@ -902,11 +684,191 @@
    "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108344",
    "oa_status": "cc",
    "since": "2026-12-18"
+  },
+  {
+   "doi": "10.5093/ejpalc2026a10",
+   "title": "Bystander Responses to Violence against Women and Girls: Revising the Bystander Effect in Men and Women",
+   "journal": "The European Journal of Psychology Applied to Legal Context",
+   "jid": "ejpalc",
+   "group": "core",
+   "authors": [
+    {
+     "g": "Andrés",
+     "f": "Sánchez-Prada"
+    },
+    {
+     "g": "Ainara",
+     "f": "Nardi-Rodriguez"
+    },
+    {
+     "g": "Leila I.",
+     "f": "Vázquez-González"
+    },
+    {
+     "g": "Virginia",
+     "f": "Ferreiro-Basurto"
+    },
+    {
+     "g": "Victoria A.",
+     "f": "Ferrer-Perez"
+    }
+   ],
+   "date": "2026-12-18",
+   "date_prec": "day",
+   "created": "2026-12-18",
+   "volume": "18",
+   "article_number": "e260185",
+   "since": "2026-12-19"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.107071",
+   "title": "Exploring techno-psychological motivators of university students' actual use of AI-driven EFL writing tools: An extended Technology Acceptance Model",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Wenting",
+     "f": "Liu",
+     "o": "0009-0006-2100-6593"
+    },
+    {
+     "g": "Yupeng",
+     "f": "Lin",
+     "o": "0000-0002-3182-2459"
+    }
+   ],
+   "date": "2026-12-18",
+   "date_prec": "day",
+   "created": "2026-12-18",
+   "volume": "272",
+   "page": "107071",
+   "article_number": "107071",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.107071",
+   "oa_status": "cc",
+   "since": "2026-12-19"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108338",
+   "title": "The hierarchy of parental educational responses: Sibling-relative achievement, expectations, and expenditures in China",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Lin",
+     "f": "Guo"
+    },
+    {
+     "g": "He",
+     "f": "Wang"
+    },
+    {
+     "g": "Bin",
+     "f": "Cheng"
+    },
+    {
+     "g": "Wei",
+     "f": "Liu"
+    },
+    {
+     "g": "Kaidi",
+     "f": "Feng"
+    },
+    {
+     "g": "Shanna",
+     "f": "Li"
+    },
+    {
+     "g": "Ying",
+     "f": "Liu"
+    }
+   ],
+   "date": "2026-12-18",
+   "date_prec": "day",
+   "created": "2026-12-18",
+   "volume": "272",
+   "page": "108338",
+   "article_number": "108338",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108338",
+   "oa_status": "cc",
+   "since": "2026-12-19"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108365",
+   "title": "Perfectionism, shame, and anxiety in paruresis: Assessment and large-scale exploration of the psychological features of shy bladder syndrome",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Ágnes",
+     "f": "Zsila"
+    },
+    {
+     "g": "Benedek",
+     "f": "Frisnyák"
+    },
+    {
+     "g": "Pál",
+     "f": "Jeviczki"
+    },
+    {
+     "g": "Nóra",
+     "f": "Koltányi"
+    },
+    {
+     "g": "Kitti Klaudia",
+     "f": "Kovács"
+    },
+    {
+     "g": "Kitti",
+     "f": "Remport"
+    },
+    {
+     "g": "Balázs",
+     "f": "Matuszka"
+    }
+   ],
+   "date": "2026-12-18",
+   "date_prec": "day",
+   "created": "2026-12-18",
+   "volume": "272",
+   "page": "108365",
+   "article_number": "108365",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108365",
+   "oa_status": "cc",
+   "since": "2026-12-19"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108348",
+   "title": "Perceived sporting competence, classmate support, and peer victimization among Chinese secondary school students: The role of general self-competence",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Zhuang",
+     "f": "Zhou"
+    },
+    {
+     "g": "Jiawei",
+     "f": "Shao"
+    }
+   ],
+   "date": "2026-12-18",
+   "date_prec": "day",
+   "created": "2026-12-18",
+   "volume": "272",
+   "page": "108348",
+   "article_number": "108348",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108348",
+   "oa_status": "cc",
+   "since": "2026-12-19"
   }
  ],
  "rejected": {
   "10.1002/acp.70329": "2026-12-10",
-  "10.1002/acp.70330": "2026-12-08",
   "10.1002/acp.70332": "2026-12-10",
   "10.1002/acp.70336": "2026-12-16",
   "10.1002/acp.70337": "2026-12-15",
@@ -914,11 +876,10 @@
   "10.1002/bsl.70112": "2026-12-10",
   "10.1002/bsl.70114": "2026-12-16",
   "10.1002/jip.70030": "2026-12-18",
-  "10.1016/j.actpsy.2026.108059": "2026-12-08",
+  "10.1007/s40653-026-00983-3": "2026-12-16",
   "10.1016/j.actpsy.2026.108087": "2026-12-14",
   "10.1016/j.actpsy.2026.108215": "2026-12-14",
   "10.1016/j.actpsy.2026.108230": "2026-12-10",
-  "10.1016/j.actpsy.2026.108270": "2026-12-08",
   "10.1016/j.actpsy.2026.108271": "2026-12-10",
   "10.1016/j.actpsy.2026.108273": "2026-12-13",
   "10.1016/j.actpsy.2026.108276": "2026-12-10",
@@ -929,9 +890,7 @@
   "10.1016/j.actpsy.2026.108287": "2026-12-09",
   "10.1016/j.actpsy.2026.108288": "2026-12-16",
   "10.1016/j.actpsy.2026.108289": "2026-12-15",
-  "10.1016/j.actpsy.2026.108290": "2026-12-08",
   "10.1016/j.actpsy.2026.108291": "2026-12-12",
-  "10.1016/j.actpsy.2026.108292": "2026-12-08",
   "10.1016/j.actpsy.2026.108293": "2026-12-15",
   "10.1016/j.actpsy.2026.108294": "2026-12-09",
   "10.1016/j.actpsy.2026.108295": "2026-12-16",
@@ -942,6 +901,7 @@
   "10.1016/j.actpsy.2026.108309": "2026-12-16",
   "10.1016/j.actpsy.2026.108310": "2026-12-16",
   "10.1016/j.actpsy.2026.108311": "2026-12-16",
+  "10.1016/j.actpsy.2026.108313": "2026-12-17",
   "10.1016/j.actpsy.2026.108314": "2026-12-13",
   "10.1016/j.actpsy.2026.108315": "2026-12-12",
   "10.1016/j.actpsy.2026.108318": "2026-12-16",
@@ -964,7 +924,10 @@
   "10.1016/j.chiabu.2026.108463": "2026-12-10",
   "10.1016/j.chiabu.2026.108464": "2026-12-14",
   "10.1016/j.chiabu.2026.108465": "2026-12-16",
+  "10.1016/j.chiabu.2026.108467": "2026-12-18",
+  "10.1016/j.chiabu.2026.108468": "2026-12-17",
   "10.1016/j.chiabu.2026.108469": "2026-12-16",
+  "10.1016/j.chiabu.2026.108470": "2026-12-18",
   "10.1016/j.jecp.2026.106695": "2026-12-09",
   "10.1016/j.jecp.2026.106720": "2026-12-11",
   "10.1016/j.jecp.2026.106722": "2026-12-09",
@@ -974,12 +937,10 @@
   "10.1037/mac0000318": "2026-12-10",
   "10.1037/mac0000320": "2026-12-10",
   "10.1037/xap0000596": "2026-12-17",
-  "10.1080/09658211.2026.2773481": "2026-12-08",
   "10.1080/10538712.2026.2768365": "2026-12-11",
   "10.1080/10538712.2026.2779780": "2026-12-17",
   "10.1080/1068316x.2026.2776132": "2026-12-10",
   "10.1111/lcrp.70072": "2026-12-16",
-  "10.1111/lcrp.70079": "2026-12-08",
   "10.1111/lcrp.70080": "2026-12-10",
   "10.1177/0261927x261511801": "2026-12-09",
   "10.1177/0261927x261516184": "2026-12-14",
@@ -987,8 +948,8 @@
   "10.1177/08862605261497405": "2026-12-09",
   "10.1177/08862605261500459": "2026-12-18",
   "10.1177/08862605261504985": "2026-12-09",
-  "10.1177/08862605261506753": "2026-12-08",
   "10.1177/08862605261506788": "2026-12-09",
+  "10.1177/08862605261509951": "2026-12-18",
   "10.1177/08862605261509952": "2026-12-09",
   "10.1177/08862605261509954": "2026-12-09",
   "10.1177/08862605261509957": "2026-12-09",
@@ -999,13 +960,13 @@
   "10.1177/08862605261509979": "2026-12-16",
   "10.1177/08862605261509985": "2026-12-09",
   "10.1177/08862605261511923": "2026-12-16",
-  "10.1177/08862605261511930": "2026-12-08",
   "10.1177/08862605261511932": "2026-12-17",
   "10.1177/08862605261511935": "2026-12-16",
   "10.1177/08862605261511939": "2026-12-16",
   "10.1177/08862605261514484": "2026-12-16",
   "10.1177/08862605261515155": "2026-12-17",
   "10.1177/09567976261498041": "2026-12-09",
+  "10.1177/10775595261510982": "2026-12-18",
   "10.1177/15248380261490924": "2026-12-13",
   "10.1177/15248380261497415": "2026-12-13",
   "10.1177/15248380261497732": "2026-12-17",
@@ -1247,9 +1208,11 @@
   "10.3389/fpsyg.2026.2002439": "2026-12-18",
   "10.3389/fpsyg.2026.2002709": "2026-12-11",
   "10.3389/fpsyg.2026.2002858": "2026-12-11",
+  "10.3389/fpsyg.2026.2002876": "2026-12-18",
   "10.3389/fpsyg.2026.2003494": "2026-12-11",
   "10.3389/fpsyg.2026.2003657": "2026-12-11",
   "10.3389/fpsyg.2026.2003754": "2026-12-11",
+  "10.3389/fpsyg.2026.2003805": "2026-12-18",
   "10.3389/fpsyg.2026.2004095": "2026-12-14",
   "10.3389/fpsyg.2026.2004262": "2026-12-11",
   "10.3389/fpsyg.2026.2004403": "2026-12-11",
@@ -1375,6 +1338,7 @@
   "10.3389/fpsyg.2026.2036581": "2026-12-11",
   "10.3389/fpsyg.2026.2036755": "2026-12-11",
   "10.3389/fpsyg.2026.2037558": "2026-12-11",
+  "10.3389/fpsyg.2026.2037715": "2026-12-18",
   "10.3389/fpsyg.2026.2037741": "2026-12-11",
   "10.3389/fpsyg.2026.2037746": "2026-12-09",
   "10.3389/fpsyg.2026.2037834": "2026-12-15",
@@ -1417,10 +1381,9 @@
   "10.3389/fpsyg.2026.2065823": "2026-12-17",
   "10.3389/fpsyg.2026.2069071": "2026-12-17",
   "10.3390/biomedicines14122915": "2026-12-10",
-  "10.52465/josre.v4i1.388": "2026-12-08",
   "10.56238/levv17n67-034": "2026-12-10",
   "10.56689/proceedings.v5i3.3338": "2026-12-14",
   "10.84016/v1i3-029": "2026-12-13"
  },
- "last_success": "2026-12-18T18:45:39+09:00"
+ "last_success": "2026-12-19T01:13:26+09:00"
 }
