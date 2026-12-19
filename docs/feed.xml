@@ -5,6 +5,24 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>An Attention-Based Early Feature-Level Fusion Framework for Deception Detection Utilizing Spatiotemporal Video, Domain-Adaptive Linguistic, and Multi-Feature Acoustic Cues</title>
+<link>https://doi.org/10.22266/ijies2027.0131.84</link>
+<guid isPermaLink="false">10.22266/ijies2027.0131.84</guid>
+<pubDate>Sat, 19 Dec 2026 18:45:54 +0900</pubDate>
+<description>International Journal of Intelligent Engineering and Systems · Harishbhai, Vaghela
+
+Automated deception detection is a challenging multimodal learning problem because deceptive behavior may involve subtle visual, linguistic, and acoustic cues. This paper proposes an attention-based early feature-level fusion framework that jointly models these three modalities. For video, we introduce Segment-wise Landmark Deviation Selection (SLDS), which uses 468 facial landmarks to select informative frames. A CNN, BiLSTM, and temporal attention model capture spatial and temporal information from these frames. For language, we adapt BERT-BASE through fold-wise domain-adaptive masked langua…</description>
+</item>
+<item>
+<title>Mock-Juror Decision-Making for a Sexual Assault Case: The Influence of Alibi and Race</title>
+<link>https://doi.org/10.1177/08862605261514481</link>
+<guid isPermaLink="false">10.1177/08862605261514481</guid>
+<pubDate>Sat, 19 Dec 2026 18:45:54 +0900</pubDate>
+<description>Journal of Interpersonal Violence · Pica, Fraser, Hildenbrand, Matthewson, Pozzulo, Thompson
+
+Sexual assault trials often involve conflicting testimonies and limited physical evidence, making them especially susceptible to jurors’ subjective interpretations and biases. Researchers have found that defendant and witness race can influence decision-making whereby minority defendants are typically viewed less favorably. In addition, alibi research has found that the stronger the alibi, the more believable it is. To date, very little research has examined how defendant race and alibi evidence strength, together, may influence mock-jurors’ judgments. The current study examined how a defendan…</description>
+</item>
+<item>
 <title>Vulnerable Witness: Levinas on Divine Infinity and the Finite Subject</title>
 <link>https://doi.org/10.3390/rel17121497</link>
 <guid isPermaLink="false">10.3390/rel17121497</guid>
@@ -604,41 +622,5 @@ Journal of Health Service Psychology · Dalenberg, Thompson, Hargraves</descript
 Frontiers in Psychology · Bernal-Suárez, González-Martín
 
 Assessing suicidal thoughts and behaviors depends on information the patient may not volunteer, so a trainee can fail either because the critical question was never asked or because disclosed information was scored incorrectly. Measures of confidence or overall accuracy cannot distinguish these failures. We piloted a virtual patient based on a large language model with a predefined profile, interviewed by 21 final-year undergraduate psychology students, who then completed the Columbia Suicide Severity Rating Scale Screen Version. The study measured changes in perceived self-efficacy and, throu…</description>
-</item>
-<item>
-<title>Intergenerational and interchangeable forms of child maltreatment in low-income families</title>
-<link>https://doi.org/10.1016/j.chiabu.2026.108446</link>
-<guid isPermaLink="false">10.1016/j.chiabu.2026.108446</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 저소득 가정에서 나타나는 세대 간 및 상호 교환 가능한 형태의 아동 학대
-Child Abuse &amp; Neglect · Haggar, McConnell
-
-BACKGROUND
-Intergenerational child maltreatment has been widely studied, but few studies consider how childhood maltreatment type influences patterns of intergenerational continuation.
-
-OBJECTIVE
-Leveraging the LONGSCAN data, this study examines the relationship between the type of maltreatment allegedly experienced by a child and the type of maltreatment previously experienced by their caregiver.
-
-PARTICIPANTS AND SETTING
-The Longitudinal Study on Child Abuse and Neglect (LONGSCAN) includes at-risk children age 0-4 in the United States (N = 919).
-
-METHODS
-Binary and multinomial logistic regre…</description>
-</item>
-<item>
-<title>Affiliate stigma, ostracism, life satisfaction, and resilience among parents of children with autism spectrum disorder in İstanbul, Türkiye: an explanatory sequential mixed-methods study</title>
-<link>https://doi.org/10.3389/fpsyg.2026.1970577</link>
-<guid isPermaLink="false">10.3389/fpsyg.2026.1970577</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 터키 이스탄불에 거주하는 자폐 스펙트럼 장애 아동의 부모를 대상으로 한 사회적 낙인, 배척, 삶의 만족도 및 회복탄력성에 관한 연구: 설명적 순차적 혼합 방법론 연구
-Frontiers in Psychology · Çınaroğlu, Yılmazer
-
-Background:
-
-Parents of children with autism spectrum disorder (ASD) may experience affiliate stigma, social exclusion, and reduced well-being. Evidence from Türkiye is limited, and few studies integrate survey findings with qualitative accounts of everyday caregiving. This study examined associations among affiliate stigma, ostracism, life satisfaction, and resilience, and explored how parents described these experiences. It was designed as a theoretically informed adaptation and extension of a model recently tested in China.
-
-Methods:
-
-An explanatory sequential mixed-methods design was used.…</description>
 </item>
 </channel></rss>

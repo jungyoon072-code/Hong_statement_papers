@@ -2,152 +2,152 @@
  "journals": {
   "ejpalc": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 1
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 3
   },
   "lcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 2
   },
   "pcl": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 1
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 1
   },
   "bsl": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 2
   },
   "acp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 3
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 2
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 1
   },
   "jipop": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 1
   },
   "tva": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 2
   },
   "can": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 5
   },
   "cm": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 1
   },
   "jiv": {
-   "watermark": "2026-12-18",
-   "last_ok": "2026-12-19T10:14:41+09:00",
-   "fetched": 13
+   "watermark": "2026-12-19",
+   "last_ok": "2026-12-19T18:45:54+09:00",
+   "fetched": 16
   },
   "jecp": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 3
   },
   "jcsa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 4
   },
   "acta": {
-   "watermark": "2026-12-18",
-   "last_ok": "2026-12-19T10:14:41+09:00",
-   "fetched": 26
+   "watermark": "2026-12-19",
+   "last_ok": "2026-12-19T18:45:54+09:00",
+   "fetched": 35
   },
   "front": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 176
   },
   "crpi": {
    "watermark": "2026-12-12",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 1
   },
   "jlsp": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 1
   },
   "jepa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 1
   },
   "mem": {
    "watermark": "2026-12-08",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 2
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 1
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 3
   },
   "pps": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 1
   },
   "psysci": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-19T10:14:41+09:00",
+   "last_ok": "2026-12-19T18:45:54+09:00",
    "fetched": 3
   }
  },
@@ -895,6 +895,331 @@
    "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108202",
    "oa_status": "cc",
    "since": "2026-12-19"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108264",
+   "title": "Associations between adherence to the 24-h movement guidelines and probable attention-deficit/hyperactivity disorder among Spanish university students: The UNILIFE-M study",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Samuel",
+     "f": "Manzano-Carrasco",
+     "o": "0000-0002-1468-7398"
+    },
+    {
+     "g": "José Adrián",
+     "f": "Montenegro-Espinosa",
+     "o": "0009-0004-5387-4083"
+    },
+    {
+     "g": "Fiorella",
+     "f": "Quiroz-Cárdenas",
+     "o": "0009-0007-3048-5298"
+    },
+    {
+     "g": "María",
+     "f": "Mendoza-Muñoz",
+     "o": "0000-0001-9502-5486"
+    },
+    {
+     "g": "Felipe Barreto",
+     "f": "Schuch",
+     "o": "0000-0002-5190-4515"
+    },
+    {
+     "g": "José Francisco",
+     "f": "López-Gil",
+     "o": "0000-0002-7412-7624"
+    },
+    {
+     "g": "Pablo",
+     "f": "Galan-Lopez",
+     "o": "0000-0002-9072-1375"
+    }
+   ],
+   "date": "2026-12-19",
+   "date_prec": "day",
+   "created": "2026-12-19",
+   "volume": "272",
+   "page": "108264",
+   "article_number": "108264",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108264",
+   "oa_status": "cc",
+   "since": "2026-12-19"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108319",
+   "title": "Sensory processing sensitivity and autism spectrum disorder in adult women without intellectual disability: An exploratory pilot study",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Ewa",
+     "f": "Ferensztajn-Rochowiak",
+     "o": "0000-0001-7701-8389"
+    },
+    {
+     "g": "Małgorzata",
+     "f": "Gałczyńska-Rusin",
+     "o": "0000-0003-2264-6577"
+    },
+    {
+     "g": "Agnieszka",
+     "f": "Słopień",
+     "o": "0000-0001-7821-8972"
+    }
+   ],
+   "date": "2026-12-19",
+   "date_prec": "day",
+   "created": "2026-12-19",
+   "volume": "272",
+   "page": "108319",
+   "article_number": "108319",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108319",
+   "oa_status": "cc",
+   "since": "2026-12-19"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108361",
+   "title": "Assessing the association between acculturation, bilingualism, and emotion regulation in adolescence",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Andrés F.",
+     "f": "Hernández"
+    },
+    {
+     "g": "Eva M.",
+     "f": "Müller-Oehring"
+    },
+    {
+     "g": "Robert",
+     "f": "Hickson"
+    },
+    {
+     "g": "Jonastasya",
+     "f": "Griffith"
+    },
+    {
+     "g": "Tilman",
+     "f": "Schulte"
+    }
+   ],
+   "date": "2026-12-19",
+   "date_prec": "day",
+   "created": "2026-12-19",
+   "volume": "272",
+   "page": "108361",
+   "article_number": "108361",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108361",
+   "oa_status": "cc",
+   "since": "2026-12-19"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108323",
+   "title": "Internet addiction and mindfulness as parallel pathways to academic stress and sleep quality in first-semester college students",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Chien-Chung",
+     "f": "Huang"
+    },
+    {
+     "g": "Rong",
+     "f": "Tian"
+    },
+    {
+     "g": "Jeffrey",
+     "f": "Mertz"
+    }
+   ],
+   "date": "2026-12-19",
+   "date_prec": "day",
+   "created": "2026-12-19",
+   "volume": "272",
+   "page": "108323",
+   "article_number": "108323",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108323",
+   "oa_status": "cc",
+   "since": "2026-12-19"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108327",
+   "title": "When work loses meaning: Examining alienation, burnout, and job performance in universities",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Muhammad Azeem",
+     "f": "Ashraf"
+    },
+    {
+     "g": "Hira",
+     "f": "Atiq"
+    },
+    {
+     "g": "Khalid",
+     "f": "Saleem"
+    },
+    {
+     "g": "Muhammad",
+     "f": "Aftab"
+    },
+    {
+     "g": "Muhammad",
+     "f": "Mohsin"
+    }
+   ],
+   "date": "2026-12-19",
+   "date_prec": "day",
+   "created": "2026-12-19",
+   "volume": "272",
+   "page": "108327",
+   "article_number": "108327",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108327",
+   "oa_status": "cc",
+   "since": "2026-12-19"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108325",
+   "title": "Social influence and facilitating conditions predict learners' intention to adopt screen-based 360-degree VR in EFL classrooms",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "I. Wayan Eka Dian",
+     "f": "Rahmanu",
+     "o": "0000-0002-2001-8553"
+    },
+    {
+     "g": "Gyöngyvér",
+     "f": "Molnár",
+     "o": "0000-0003-4890-6904"
+    }
+   ],
+   "date": "2026-12-19",
+   "date_prec": "day",
+   "created": "2026-12-19",
+   "volume": "272",
+   "page": "108325",
+   "article_number": "108325",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108325",
+   "oa_status": "cc",
+   "since": "2026-12-19"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108339",
+   "title": "Shaping psychological resilience in vulnerable farming communities: Do big five and meta-personality traits offer insights?",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Perez L.",
+     "f": "Kemeni Kambiet"
+    },
+    {
+     "g": "Tarik",
+     "f": "TCHFADI"
+    },
+    {
+     "g": "Mohamed Achraf",
+     "f": "JAA"
+    },
+    {
+     "g": "Jennifer",
+     "f": "Crespo"
+    },
+    {
+     "g": "Victor",
+     "f": "Ongoma"
+    }
+   ],
+   "date": "2026-12-19",
+   "date_prec": "day",
+   "created": "2026-12-19",
+   "volume": "272",
+   "page": "108339",
+   "article_number": "108339",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108339",
+   "oa_status": "cc",
+   "since": "2026-12-19"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108317",
+   "title": "Differentiated pathways from family socioeconomic status and home literacy environment to reading comprehension: Executive function, oral language, and word recognition",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Tin Q.",
+     "f": "Nguyen"
+    },
+    {
+     "g": "Stephanie N.",
+     "f": "Del Tufo"
+    },
+    {
+     "g": "Amanda",
+     "f": "Martinez-Lincoln"
+    },
+    {
+     "g": "Laurie E.",
+     "f": "Cutting"
+    }
+   ],
+   "date": "2026-12-19",
+   "date_prec": "day",
+   "created": "2026-12-19",
+   "volume": "272",
+   "page": "108317",
+   "article_number": "108317",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108317",
+   "oa_status": "cc",
+   "since": "2026-12-19"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108336",
+   "title": "Beyond narrative content: Multimodal formal features and instant audience interaction in micro-short dramas",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Chenhui",
+     "f": "Yuan",
+     "o": "0009-0007-2143-5125"
+    },
+    {
+     "g": "Bo",
+     "f": "Shu",
+     "o": "0009-0008-2779-5006"
+    },
+    {
+     "g": "Qi",
+     "f": "Li",
+     "o": "0009-0002-8101-2865"
+    }
+   ],
+   "date": "2026-12-19",
+   "date_prec": "day",
+   "created": "2026-12-19",
+   "volume": "272",
+   "page": "108336",
+   "article_number": "108336",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108336",
+   "oa_status": "cc",
+   "since": "2026-12-19"
   }
  ],
  "rejected": {
@@ -990,9 +1315,11 @@
   "10.1177/08862605261509979": "2026-12-16",
   "10.1177/08862605261509985": "2026-12-09",
   "10.1177/08862605261511923": "2026-12-16",
+  "10.1177/08862605261511924": "2026-12-19",
   "10.1177/08862605261511932": "2026-12-17",
   "10.1177/08862605261511935": "2026-12-16",
   "10.1177/08862605261511939": "2026-12-16",
+  "10.1177/08862605261511941": "2026-12-19",
   "10.1177/08862605261514484": "2026-12-16",
   "10.1177/08862605261515155": "2026-12-17",
   "10.1177/09567976261498041": "2026-12-09",
@@ -1419,5 +1746,5 @@
   "10.56689/proceedings.v5i3.3338": "2026-12-14",
   "10.84016/v1i3-029": "2026-12-13"
  },
- "last_success": "2026-12-19T10:14:41+09:00"
+ "last_success": "2026-12-19T18:45:54+09:00"
 }
