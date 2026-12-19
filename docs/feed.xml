@@ -5,6 +5,22 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Machine Learning-Based Financial Statement Fraud Detection: An Analysis of the Role of Big Data Analytics and Internal Auditing in Enhancing Audit Quality</title>
+<link>https://doi.org/10.70610/jcpa.2476</link>
+<guid isPermaLink="false">10.70610/jcpa.2476</guid>
+<pubDate>Sun, 20 Dec 2026 00:27:27 +0900</pubDate>
+<description>Journal of Creative Power and Ambition (JCPA) · Kusnadi Kibet Lesmana, Wales Heriadi, Israfil Munawarah, Kartika Ning Puteri, Frilla Gunariah
+
+This study examines how machine learning (ML), big data analytics (BDA), and internal auditing can work together to strengthen financial statement fraud detection and audit quality. It adopts a systematic literature review with qualitative narrative synthesis, drawing on 20 scholarly studies addressing computational fraud detection, audit analytics, auditor judgment, and internal audit effectiveness. The reviewed literature indicates that supervised learning models—including logistic regression, support vector machines, decision trees, random forests, and boosting algorithms—can identify compl…</description>
+</item>
+<item>
+<title>Male-on-male rape trials and jury decision-making: How rape myths structure consent, credibility, and moral judgements in jury deliberations</title>
+<link>https://doi.org/10.1016/j.jcrimjus.2026.102800</link>
+<guid isPermaLink="false">10.1016/j.jcrimjus.2026.102800</guid>
+<pubDate>Sun, 20 Dec 2026 00:27:27 +0900</pubDate>
+<description>Journal of Criminal Justice · Widanaralalage, Willmott, Hettleman, Allard-Dunbar, Ermenkova, Acton 외</description>
+</item>
+<item>
 <title>An Attention-Based Early Feature-Level Fusion Framework for Deception Detection Utilizing Spatiotemporal Video, Domain-Adaptive Linguistic, and Multi-Feature Acoustic Cues</title>
 <link>https://doi.org/10.22266/ijies2027.0131.84</link>
 <guid isPermaLink="false">10.22266/ijies2027.0131.84</guid>
@@ -604,23 +620,5 @@ Sexual violence (SV) can occur within higher education sport environments. Stude
 Methods:
 
 To effectively prevent SV, it is essential to identify risk factors and barriers to disclosure. This study explored student-athletes’ perceptions of SV, including their definitions of SV, at…</description>
-</item>
-<item>
-<title>Trauma-Informed Forensic Assessment: The Trauma Research Institute Forensic Interview Template</title>
-<link>https://doi.org/10.1007/s42843-026-00165-7</link>
-<guid isPermaLink="false">10.1007/s42843-026-00165-7</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 트라우마에 기반한 법의학적 평가: 트라우마 연구소 법정면담 양식
-Journal of Health Service Psychology · Dalenberg, Thompson, Hargraves</description>
-</item>
-<item>
-<title>Elicitation, disclosure, and scoring errors in the assessment of suicidal thoughts and behaviors: transcript analysis of undergraduate psychology students interviewing an LLM-based virtual patient</title>
-<link>https://doi.org/10.3389/fpsyg.2026.1973816</link>
-<guid isPermaLink="false">10.3389/fpsyg.2026.1973816</guid>
-<pubDate>Fri, 04 Dec 2026 17:21:28 +0900</pubDate>
-<description>[한글 제목] 자살 생각 및 행동 평가에서의 정보 도출, 정보 공개 및 채점 오류: 법학 석사(LLM) 기반의 가상 환자를 면담한 심리학 전공 학부생들의 대화록 분석
-Frontiers in Psychology · Bernal-Suárez, González-Martín
-
-Assessing suicidal thoughts and behaviors depends on information the patient may not volunteer, so a trainee can fail either because the critical question was never asked or because disclosed information was scored incorrectly. Measures of confidence or overall accuracy cannot distinguish these failures. We piloted a virtual patient based on a large language model with a predefined profile, interviewed by 21 final-year undergraduate psychology students, who then completed the Columbia Suicide Severity Rating Scale Screen Version. The study measured changes in perceived self-efficacy and, throu…</description>
 </item>
 </channel></rss>
