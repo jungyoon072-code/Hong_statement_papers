@@ -2,152 +2,152 @@
  "journals": {
   "ejpalc": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 1
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 3
   },
   "lcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 2
   },
   "pcl": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 1
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 1
   },
   "bsl": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-20T06:45:40+09:00",
-   "fetched": 3
+   "last_ok": "2026-12-20T09:53:56+09:00",
+   "fetched": 2
   },
   "acp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 3
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 2
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 1
   },
   "jipop": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 1
   },
   "tva": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 2
   },
   "can": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 7
   },
   "cm": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 1
   },
   "jiv": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 16
   },
   "jecp": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-20T06:45:40+09:00",
-   "fetched": 4
+   "last_ok": "2026-12-20T09:53:56+09:00",
+   "fetched": 5
   },
   "jcsa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 4
   },
   "acta": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 35
   },
   "front": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 176
   },
   "crpi": {
    "watermark": "2026-12-12",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 1
   },
   "jlsp": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-20T06:45:40+09:00",
-   "fetched": 2
+   "last_ok": "2026-12-20T09:53:56+09:00",
+   "fetched": 1
   },
   "jepa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 1
   },
   "mem": {
    "watermark": "2026-12-08",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 2
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 1
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 3
   },
   "pps": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 1
   },
   "psysci": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-20T06:45:40+09:00",
+   "last_ok": "2026-12-20T09:53:56+09:00",
    "fetched": 3
   }
  },
@@ -967,6 +967,36 @@
    "oa_url": "https://doi.org/10.1016/j.ejrai.2026.100150",
    "oa_status": "cc",
    "since": "2026-12-20"
+  },
+  {
+   "doi": "10.1016/j.jecp.2026.106728",
+   "title": "Executive functions and approaches to learning: Concurrent and prospective links from kindergarten to late elementary school in a two-wave study",
+   "journal": "Journal of Experimental Child Psychology",
+   "jid": "jecp",
+   "group": "child",
+   "authors": [
+    {
+     "g": "Maram",
+     "f": "Badarneh"
+    },
+    {
+     "g": "Reout",
+     "f": "Arbel"
+    },
+    {
+     "g": "Yair",
+     "f": "Ziv"
+    }
+   ],
+   "date": "2026-12-19",
+   "date_prec": "day",
+   "created": "2026-12-19",
+   "volume": "276",
+   "page": "106728",
+   "article_number": "106728",
+   "oa_url": "https://doi.org/10.1016/j.jecp.2026.106728",
+   "oa_status": "cc",
+   "since": "2026-12-20"
   }
  ],
  "rejected": {
@@ -1475,5 +1505,5 @@
   "10.56689/proceedings.v5i3.3338": "2026-12-14",
   "10.84016/v1i3-029": "2026-12-13"
  },
- "last_success": "2026-12-20T06:45:40+09:00"
+ "last_success": "2026-12-20T09:53:56+09:00"
 }
