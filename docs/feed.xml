@@ -5,6 +5,24 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Evaluating scaffolding-oriented multi-agent large language model system for clinical interview training</title>
+<link>https://doi.org/10.1038/s41746-026-03083-6</link>
+<guid isPermaLink="false">10.1038/s41746-026-03083-6</guid>
+<pubDate>Mon, 21 Dec 2026 18:45:54 +0900</pubDate>
+<description>npj Digital Medicine · Yang, Liu, Li, Jia, Xiao, Chen 외
+
+Clinical education must prepare medical students to conduct safe, coherent, and patient-centered interviews under conditions of uncertainty. Traditional standardized patient (SP) training is resource-intensive and difficult to scale, while case-based learning alone does not reproduce the real-time communicative demands of a consultation. We developed a scaffolding-oriented multi-agent Large Language Model (LLM) AI Standardized Patient (AI-SP) training platform ( https://github.com/skylynf/agent-medu ). The system includes a patient agent for simulated dialog, a tutor agent providing Socratic p…</description>
+</item>
+<item>
+<title>The Contribution of Forensic Linguistics to Speaker Identification: Cues,Reliability, and the Evaluation of Voice Evidence</title>
+<link>https://doi.org/10.59746/0nch3915</link>
+<guid isPermaLink="false">10.59746/0nch3915</guid>
+<pubDate>Mon, 21 Dec 2026 18:45:54 +0900</pubDate>
+<description>مجلة الفارابي للعلوم الانسانية · سلمان
+
+قلّما نجد سؤالاً في العلوم الجنائية يُطرح بتكرار -أو تُقدم له إجابات تفتقر إلى الدقة المنهجية- مثل السؤال عما إذا كان تسجيلان صوتيان يعودان للشخص نفسه. تستعرض هذه الورقة مساهمة "اللسانيات الجنائية" -إلى جانب تخصصها الشقيق "الصوتيات الجنائية"- في مجال تحديد هوية المتحدث، وتهدف إلى تنظيم هذا المجال الذي شهد نمواً سريعاً ولكنه غير متوازن. وللمراجعة ثلاثة أهداف: التمييز بين تحليل الصوت وتحليل اللغة المكتوبة (وكلاهما يندرج تحت مظلة "اللسانيات الجنائية")؛ وتجميع المعارف المتاحة حول مكامن التفرد الصوتي لدى المتحدث ومدى صمود كل مصدر من مصادر هذا التفرد أمام محاولات التمويه وظروف التسجيل الرديئة؛ ووضع …</description>
+</item>
+<item>
 <title>Human False Memories and Artificial Intelligence Delusions: Why the Analogy Matters for Radiology</title>
 <link>https://doi.org/10.1016/j.ejrai.2026.100150</link>
 <guid isPermaLink="false">10.1016/j.ejrai.2026.100150</guid>
@@ -592,25 +610,5 @@ Open Forum Infectious Diseases · Tadakamalla, Jayaprakash, Pedarasi, Meesala, K
 Background:
 
 Per WHO guidance, oral poliovirus vaccine (OPV) is contraindicated in severely immunocompromised children. India's Intensified Pulse Polio Immunization (IPPI) vaccinates without an immune status assessment. We developed the Child Risk Identification Screening Tool (CRIST), a three-item caregiver-reported instrument, refined through internal team review and first-round cognitive interviews with caregivers.Appendix:Semi-Structured Interview GuideA standardized six-item cognitive interview protocol designed to evaluate candidate parent-facing immunodeficiency screening questions acro…</description>
-</item>
-<item>
-<title>The association between egalitarian gender perception and stereotype-consistent false memories: an individual differences approach</title>
-<link>https://doi.org/10.1007/s10339-026-01411-y</link>
-<guid isPermaLink="false">10.1007/s10339-026-01411-y</guid>
-<pubDate>Fri, 04 Dec 2026 18:20:49 +0900</pubDate>
-<description>[한글 제목] 평등주의적 성별 인식과 고정관념에 부합하는 허위기억 간의 연관성: 개인차 접근법
-Cognitive Processing · Şahin
-
-This study examined whether individual differences in egalitarian gender perception are associated with memory accuracy and response confidence for gender-themed versus neutral material in the Deese-Roediger-McDermott (DRM) paradigm. A sample of 195 adults completed the Gender Perception Scale and a DRM recognition task that included gender-themed and neutral lists. Egalitarian gender perception was unrelated to global recognition sensitivity (d'). More egalitarian perceptions were associated with higher hit rates for studied words from gender-themed lists and fewer false alarms to gender-them…</description>
-</item>
-<item>
-<title>Comparative Study of Admissibility and Credibility of Child Witness under Law and Practice in Pakistan and India</title>
-<link>https://doi.org/10.35484/pssr.2024(8-iv)27</link>
-<guid isPermaLink="false">10.35484/pssr.2024(8-iv)27</guid>
-<pubDate>Fri, 04 Dec 2026 18:20:49 +0900</pubDate>
-<description>[한글 제목] 파키스탄과 인도의 법률 및 실무에 따른 아동 증인의 증거능력 및 신빙성에 관한 비교 연구
-Pakistan Social Sciences Review · Kauser, Leghari, Soomro
-
-The object of present research is to compare the credibility of child witness in Pakistan and India and to determine how to determine and solve the issues of competency and admissibility of testimony of child witness is dealt in Pakistan and India with reference to international Human rights laws. Under Qanun-e-Shahadat, Article 3, the question of "who may testify" and the definition of a witness are covered. The article states categorically that everyone is competent to witness, with the exception of those whom the court determines are too young, infirm, or otherwise unable to grasp the quest…</description>
 </item>
 </channel></rss>
