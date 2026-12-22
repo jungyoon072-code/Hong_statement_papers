@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:32:18+09:00",
+ "generated_at": "2026-12-23T06:45:43+09:00",
  "mode": "수집",
  "rescan_reason": "",
  "sources": {
@@ -107,8 +107,8 @@
   },
   "cm": {
    "ok": true,
-   "fetched": 2,
-   "since": "2026-12-15"
+   "fetched": 1,
+   "since": "2026-12-19"
   },
   "jiv": {
    "ok": true,
@@ -117,8 +117,8 @@
   },
   "jecp": {
    "ok": true,
-   "fetched": 6,
-   "since": "2026-12-18"
+   "fetched": 5,
+   "since": "2026-12-19"
   },
   "jcsa": {
    "ok": true,
@@ -157,8 +157,8 @@
   },
   "mem": {
    "ok": true,
-   "fetched": 3,
-   "since": "2026-12-05"
+   "fetched": 1,
+   "since": "2026-12-19"
   },
   "jnb": {
    "ok": true,
@@ -182,15 +182,15 @@
   },
   "psysci": {
    "ok": true,
-   "fetched": 5,
-   "since": "2026-12-15"
+   "fetched": 4,
+   "since": "2026-12-19"
   }
  },
  "counts": {
   "total": 817,
-  "new_this_run": 1,
+  "new_this_run": 0,
   "removed_this_run": 0,
-  "pending": 28,
+  "pending": 29,
   "journals_ok": 30,
   "journals_failed": 0,
   "translated_this_run": 0,
@@ -203,8 +203,8 @@
  },
  "notes": [
   "번역을 기다리는 논문 글 256건은 DeepL 무료 한도가 다시 채워지면(다음 달) 이어서 번역합니다. 새로 실리는 논문은 남겨 둔 몫으로 먼저 번역합니다.",
-  "초록이 아직 공개되지 않은 논문 28편은 초록이 나오면 다시 판별합니다."
+  "초록이 아직 공개되지 않은 논문 29편은 초록이 나오면 다시 판별합니다."
  ],
  "openalex_key": true,
- "last_success": "2026-12-23T02:32:18+09:00"
+ "last_success": "2026-12-23T06:45:43+09:00"
 }
