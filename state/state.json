@@ -2,157 +2,157 @@
  "journals": {
   "ejpalc": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 1
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 3
   },
   "lcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 2
   },
   "pcl": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 1
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 1
   },
   "bsl": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 2
   },
   "acp": {
    "watermark": "2026-12-21",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 4
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 2
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 1
   },
   "jipop": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 1
   },
   "tva": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 2
   },
   "can": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 4
   },
   "cm": {
-   "watermark": "2026-12-18",
-   "last_ok": "2026-12-22T18:45:41+09:00",
-   "fetched": 1
+   "watermark": "2026-12-22",
+   "last_ok": "2026-12-23T02:32:18+09:00",
+   "fetched": 2
   },
   "jiv": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 16
   },
   "jecp": {
-   "watermark": "2026-12-21",
-   "last_ok": "2026-12-22T18:45:41+09:00",
-   "fetched": 5
+   "watermark": "2026-12-22",
+   "last_ok": "2026-12-23T02:32:18+09:00",
+   "fetched": 6
   },
   "jcsa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 4
   },
   "acta": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 39
   },
   "front": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-22T18:45:41+09:00",
-   "fetched": 110
+   "last_ok": "2026-12-23T02:32:18+09:00",
+   "fetched": 79
   },
   "crpi": {
    "watermark": "2026-12-21",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 1
   },
   "jlsp": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 1
   },
   "jepa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 1
   },
   "mem": {
-   "watermark": "2026-12-08",
-   "last_ok": "2026-12-22T18:45:41+09:00",
-   "fetched": 2
+   "watermark": "2026-12-22",
+   "last_ok": "2026-12-23T02:32:18+09:00",
+   "fetched": 3
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 1
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 3
   },
   "pps": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-22T18:45:41+09:00",
+   "last_ok": "2026-12-23T02:32:18+09:00",
    "fetched": 1
   },
   "psysci": {
-   "watermark": "2026-12-18",
-   "last_ok": "2026-12-22T18:45:41+09:00",
-   "fetched": 3
+   "watermark": "2026-12-22",
+   "last_ok": "2026-12-23T02:32:18+09:00",
+   "fetched": 5
   }
  },
  "broad": {
-  "watermark": "2026-12-22"
+  "watermark": "2026-12-23"
  },
  "deepl_glossary": {
   "id": "76694e01-4aa4-4d71-b9af-c8788c3d3161",
@@ -160,44 +160,6 @@
  },
  "config_hash": "192f174211b498e6",
  "pending": [
-  {
-   "doi": "10.1007/s11896-026-09883-6",
-   "title": "Validation of the Operational and Organizational Police Stress Questionnaires in a Mexican Police Sample",
-   "journal": "Journal of Police and Criminal Psychology",
-   "jid": "jpcp",
-   "group": "core",
-   "authors": [
-    {
-     "g": "Ana",
-     "f": "Fresán-Orellana"
-    },
-    {
-     "g": "J. Nicolás I.",
-     "f": "Martínez-López"
-    },
-    {
-     "g": "Marlen A.",
-     "f": "Gómez-Mendiola"
-    },
-    {
-     "g": "Ricardo A.",
-     "f": "Saracco-Álvarez",
-     "o": "0000-0002-0004-1318"
-    },
-    {
-     "g": "Ariel A.",
-     "f": "Castellanos-Méndez"
-    },
-    {
-     "g": "Humberto",
-     "f": "Nicolini"
-    }
-   ],
-   "date": "2026-12-01",
-   "date_prec": "day",
-   "created": "2026-12-01",
-   "since": "2026-12-04"
-  },
   {
    "doi": "10.1037/mac0000315.supp",
    "title": "Supplemental Material for Statistical Reasoning Regarding Possible Adverse Outcomes of Vaccination",
@@ -531,30 +493,6 @@
    "since": "2026-12-20"
   },
   {
-   "doi": "10.1016/j.jecp.2026.106731",
-   "title": "The role of domain-specific skills in children’s mathematical word problem-solving development: a latent state-Trait model",
-   "journal": "Journal of Experimental Child Psychology",
-   "jid": "jecp",
-   "group": "child",
-   "authors": [
-    {
-     "g": "Xiangzi",
-     "f": "Ouyang"
-    },
-    {
-     "g": "Terry Tin-Yau",
-     "f": "Wong"
-    }
-   ],
-   "date": "2026-12-21",
-   "date_prec": "day",
-   "created": "2026-12-21",
-   "volume": "276",
-   "page": "106731",
-   "article_number": "106731",
-   "since": "2026-12-21"
-  },
-  {
    "doi": "10.1016/j.chiabu.2026.108466",
    "title": "Psychometric properties of the TF-CBT competency scale",
    "journal": "Child Abuse & Neglect",
@@ -597,73 +535,6 @@
    "page": "108466",
    "article_number": "108466",
    "oa_url": "https://doi.org/10.1016/j.chiabu.2026.108466",
-   "oa_status": "cc",
-   "since": "2026-12-22"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108373",
-   "title": "Health literacy, psychosocial factors, and health information-seeking behavior for noncommunicable disease prevention among adults in Northwest Ethiopia: A community-based cross-sectional study",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Nakachew Mekonnen",
-     "f": "Alamirew"
-    },
-    {
-     "g": "Yohannes Kebede",
-     "f": "Lemu"
-    },
-    {
-     "g": "Eshetu",
-     "f": "Girma"
-    },
-    {
-     "g": "Sahai",
-     "f": "Burrowes"
-    }
-   ],
-   "date": "2026-12-22",
-   "date_prec": "day",
-   "created": "2026-12-22",
-   "volume": "272",
-   "page": "108373",
-   "article_number": "108373",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108373",
-   "oa_status": "cc",
-   "since": "2026-12-22"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108397",
-   "title": "Quality of life among pregnant tribal women: Associations with social support, dyadic adjustment, and domestic violence — A cross-sectional study from India",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Manu",
-     "f": "Krishnan",
-     "o": "0000-0001-9465-6526"
-    },
-    {
-     "g": "Kimneihat",
-     "f": "Vaiphei",
-     "o": "0000-0001-7522-5106"
-    },
-    {
-     "g": "Pracheth",
-     "f": "Raghuveer",
-     "o": "0000-0002-9811-561X"
-    }
-   ],
-   "date": "2026-12-22",
-   "date_prec": "day",
-   "created": "2026-12-22",
-   "volume": "272",
-   "page": "108397",
-   "article_number": "108397",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108397",
    "oa_status": "cc",
    "since": "2026-12-22"
   },
@@ -1010,6 +881,78 @@
    "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108379",
    "oa_status": "cc",
    "since": "2026-12-22"
+  },
+  {
+   "doi": "10.1016/j.jecp.2026.106729",
+   "title": "The role of object encoding in relational mapping changes over development",
+   "journal": "Journal of Experimental Child Psychology",
+   "jid": "jecp",
+   "group": "child",
+   "authors": [
+    {
+     "g": "Yujia",
+     "f": "Zhang"
+    },
+    {
+     "g": "John E.",
+     "f": "Opfer",
+     "o": "0000-0001-8406-3196"
+    }
+   ],
+   "date": "2026-12-22",
+   "date_prec": "day",
+   "created": "2026-12-22",
+   "volume": "276",
+   "page": "106729",
+   "article_number": "106729",
+   "oa_url": "https://doi.org/10.1016/j.jecp.2026.106729",
+   "oa_status": "cc",
+   "since": "2026-12-23"
+  },
+  {
+   "doi": "10.1080/09658211.2026.2781947",
+   "title": "Emotional cues regulate memory-guided decision-making differently in gain and loss contexts",
+   "journal": "Memory",
+   "jid": "mem",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Feifei",
+     "f": "Lu",
+     "a": "Fudan University"
+    },
+    {
+     "g": "Yao",
+     "f": "Song",
+     "a": "Fudan University"
+    },
+    {
+     "g": "Shengzhou",
+     "f": "Jia",
+     "a": "Fudan University"
+    },
+    {
+     "g": "Cathy Z. J.",
+     "f": "Liang",
+     "a": "Fudan University"
+    },
+    {
+     "g": "Jianqin",
+     "f": "Wang",
+     "o": "0000-0003-4542-6518",
+     "a": "Fudan University"
+    },
+    {
+     "g": "Chu",
+     "f": "Zhou",
+     "a": "Fudan University"
+    }
+   ],
+   "date": "2026-12-22",
+   "date_prec": "day",
+   "created": "2026-12-22",
+   "page": "1-14",
+   "since": "2026-12-23"
   }
  ],
  "rejected": {
@@ -1034,7 +977,6 @@
   "10.1016/j.actpsy.2026.108284": "2026-12-19",
   "10.1016/j.actpsy.2026.108288": "2026-12-16",
   "10.1016/j.actpsy.2026.108289": "2026-12-15",
-  "10.1016/j.actpsy.2026.108291": "2026-12-12",
   "10.1016/j.actpsy.2026.108293": "2026-12-15",
   "10.1016/j.actpsy.2026.108295": "2026-12-16",
   "10.1016/j.actpsy.2026.108301": "2026-12-14",
@@ -1046,7 +988,6 @@
   "10.1016/j.actpsy.2026.108312": "2026-12-21",
   "10.1016/j.actpsy.2026.108313": "2026-12-17",
   "10.1016/j.actpsy.2026.108314": "2026-12-13",
-  "10.1016/j.actpsy.2026.108315": "2026-12-12",
   "10.1016/j.actpsy.2026.108317": "2026-12-19",
   "10.1016/j.actpsy.2026.108318": "2026-12-16",
   "10.1016/j.actpsy.2026.108319": "2026-12-19",
@@ -1080,8 +1021,10 @@
   "10.1016/j.actpsy.2026.108366": "2026-12-20",
   "10.1016/j.actpsy.2026.108369": "2026-12-17",
   "10.1016/j.actpsy.2026.108370": "2026-12-21",
+  "10.1016/j.actpsy.2026.108373": "2026-12-22",
   "10.1016/j.actpsy.2026.108381": "2026-12-21",
   "10.1016/j.actpsy.2026.108384": "2026-12-20",
+  "10.1016/j.actpsy.2026.108397": "2026-12-22",
   "10.1016/j.chiabu.2026.108439": "2026-12-14",
   "10.1016/j.chiabu.2026.108455": "2026-12-19",
   "10.1016/j.chiabu.2026.108464": "2026-12-14",
@@ -1095,6 +1038,7 @@
   "10.1016/j.jecp.2026.106726": "2026-12-18",
   "10.1016/j.jecp.2026.106727": "2026-12-17",
   "10.1016/j.jecp.2026.106728": "2026-12-19",
+  "10.1016/j.jecp.2026.106731": "2026-12-21",
   "10.1016/j.jecp.2026.106732": "2026-12-19",
   "10.1016/j.jmbbm.2026.107769": "2026-12-19",
   "10.1037/bul0000541": "2026-12-14",
@@ -1121,18 +1065,21 @@
   "10.1177/08862605261515155": "2026-12-17",
   "10.1177/09567976261504331": "2026-12-18",
   "10.1177/09567976261505442": "2026-12-18",
+  "10.1177/09567976261508789": "2026-12-22",
+  "10.1177/09567976261511007": "2026-12-22",
+  "10.1177/10775595261458763": "2026-12-22",
   "10.1177/10775595261510982": "2026-12-18",
   "10.1177/15248380261490924": "2026-12-13",
   "10.1177/15248380261497415": "2026-12-13",
   "10.1177/15248380261497732": "2026-12-17",
   "10.1177/15248380261500017": "2026-12-13",
   "10.1177/17456916261505367": "2026-12-18",
-  "10.1186/s41235-026-00777-z": "2026-12-12",
   "10.1186/s41235-026-00778-y": "2026-12-21",
   "10.3389/fpsyg.2026.1480194": "2026-12-16",
   "10.3389/fpsyg.2026.1740560": "2026-12-22",
   "10.3389/fpsyg.2026.1771738": "2026-12-16",
   "10.3389/fpsyg.2026.1772092": "2026-12-17",
+  "10.3389/fpsyg.2026.1785004": "2026-12-22",
   "10.3389/fpsyg.2026.1788365": "2026-12-21",
   "10.3389/fpsyg.2026.1800386": "2026-12-21",
   "10.3389/fpsyg.2026.1802229": "2026-12-22",
@@ -1152,10 +1099,12 @@
   "10.3389/fpsyg.2026.1884539": "2026-12-17",
   "10.3389/fpsyg.2026.1886322": "2026-12-16",
   "10.3389/fpsyg.2026.1893750": "2026-12-18",
+  "10.3389/fpsyg.2026.1896448": "2026-12-22",
   "10.3389/fpsyg.2026.1897590": "2026-12-17",
   "10.3389/fpsyg.2026.1898742": "2026-12-16",
   "10.3389/fpsyg.2026.1899422": "2026-12-17",
   "10.3389/fpsyg.2026.1900641": "2026-12-21",
+  "10.3389/fpsyg.2026.1905265": "2026-12-22",
   "10.3389/fpsyg.2026.1908743": "2026-12-18",
   "10.3389/fpsyg.2026.1909761": "2026-12-16",
   "10.3389/fpsyg.2026.1909974": "2026-12-16",
@@ -1352,6 +1301,7 @@
   "10.3389/fpsyg.2026.2028340": "2026-12-17",
   "10.3389/fpsyg.2026.2028771": "2026-12-14",
   "10.3389/fpsyg.2026.2029276": "2026-12-16",
+  "10.3389/fpsyg.2026.2029821": "2026-12-22",
   "10.3389/fpsyg.2026.2029953": "2026-12-14",
   "10.3389/fpsyg.2026.2031042": "2026-12-16",
   "10.3389/fpsyg.2026.2031513": "2026-12-22",
@@ -1407,5 +1357,5 @@
   "10.56689/proceedings.v5i3.3338": "2026-12-14",
   "10.84016/v1i3-029": "2026-12-13"
  },
- "last_success": "2026-12-22T18:45:41+09:00"
+ "last_success": "2026-12-23T02:32:18+09:00"
 }
