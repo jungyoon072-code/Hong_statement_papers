@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:15:50+09:00",
+ "generated_at": "2026-12-23T18:45:43+09:00",
  "mode": "수집",
  "rescan_reason": "",
  "sources": {
@@ -102,7 +102,7 @@
   },
   "can": {
    "ok": true,
-   "fetched": 4,
+   "fetched": 5,
    "since": "2026-12-19"
   },
   "cm": {
@@ -127,12 +127,12 @@
   },
   "acta": {
    "ok": true,
-   "fetched": 44,
+   "fetched": 48,
    "since": "2026-12-19"
   },
   "front": {
    "ok": true,
-   "fetched": 79,
+   "fetched": 109,
    "since": "2026-12-19"
   },
   "crpi": {
@@ -157,7 +157,7 @@
   },
   "mem": {
    "ok": true,
-   "fetched": 1,
+   "fetched": 2,
    "since": "2026-12-19"
   },
   "jnb": {
@@ -188,9 +188,9 @@
  },
  "counts": {
   "total": 818,
-  "new_this_run": 1,
+  "new_this_run": 0,
   "removed_this_run": 0,
-  "pending": 33,
+  "pending": 27,
   "journals_ok": 30,
   "journals_failed": 0,
   "translated_this_run": 0,
@@ -203,8 +203,8 @@
  },
  "notes": [
   "번역을 기다리는 논문 글 258건은 DeepL 무료 한도가 다시 채워지면(다음 달) 이어서 번역합니다. 새로 실리는 논문은 남겨 둔 몫으로 먼저 번역합니다.",
-  "초록이 아직 공개되지 않은 논문 33편은 초록이 나오면 다시 판별합니다."
+  "초록이 아직 공개되지 않은 논문 27편은 초록이 나오면 다시 판별합니다."
  ],
  "openalex_key": true,
- "last_success": "2026-12-23T11:15:50+09:00"
+ "last_success": "2026-12-23T18:45:43+09:00"
 }
