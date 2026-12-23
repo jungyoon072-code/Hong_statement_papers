@@ -5,6 +5,15 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Transformation of the institution of interrogation under the legal regime of martial law: balancing operational-investigative expediency, innovation, and the right to defence</title>
+<link>https://doi.org/10.23939/law2026.52.1037</link>
+<guid isPermaLink="false">10.23939/law2026.52.1037</guid>
+<pubDate>Wed, 23 Dec 2026 11:15:50 +0900</pubDate>
+<description>Visnik Nacional’nogo universitetu «Lvivska politehnika». Seria: Uridicni nauki · Shai
+
+A comprehensive study of the transformation of criminal procedural legislation and law enforcement practice in the context of full-scale armed aggression against Ukraine is of particular relevance. The article highlights the problem of finding an optimal balance between the urgent need to ensure the effectiveness of operational-search and investigative activities and the unconditional observance of fundamental constitutional human rights, in particular the right to defence and the privilege against self-incrimination. In the context of the introduction of the legal regime of martial law, the i…</description>
+</item>
+<item>
 <title>From Crime Scene to Witness Narrative: The Psychology of Memory, Language, and Investigative Interviewing in Criminal Investigations</title>
 <link>https://doi.org/10.63056/jllsa.1.4.2025.502</link>
 <guid isPermaLink="false">10.63056/jllsa.1.4.2025.502</guid>
@@ -596,15 +605,5 @@ Psychological evidence from witnesses and victims is central to criminal investi
 ACM Transactions on Reconfigurable Technology and Systems · Yan, Chen, Chen, Huang, Cheng, Zhu
 
 High-level synthesis (HLS) automates the translation of C/C++ programs into register-transfer level (RTL) implementations, yet achieving high-quality designs still requires navigating a vast pragma configuration space. Model-free design space exploration (DSE) incurs prohibitive synthesis costs, whereas model-based DSE relies on surrogate predictors that often generalize poorly in sparse, highly nonlinear configuration spaces—degrading Bayesian optimization (BO) when uncertainty estimates become unreliable for out-of-distribution inputs. We propose LENS-HLS, a two-stage DSE framework that inte…</description>
-</item>
-<item>
-<title>The Psychology of Disclosure after Childhood Sexual Abuse</title>
-<link>https://doi.org/10.36948/ijfmr.2026.v08i06.93315</link>
-<guid isPermaLink="false">10.36948/ijfmr.2026.v08i06.93315</guid>
-<pubDate>Fri, 04 Dec 2026 18:20:49 +0900</pubDate>
-<description>[한글 제목] 아동기 성적 학대 후의 고백에 관한 심리학
-International Journal For Multidisciplinary Research · Joshi, Tomar
-
-Childhood sexual abuse (CSA) is a profound form of trauma that could result in psychological, interpersonal, and social consequences. The sharing of such trauma becomes an essential part of healing, but the disclosure here, rather than being a single event, is actually a much more complex process. The decision to reveal such traumatic experiences is often influenced by many factors such as relationship with the perpetrator, fear, shame, self-blame, threats, family relationships, social stigma, and expectations concerning the response of others. Sharing of trauma is not the only factor responsi…</description>
 </item>
 </channel></rss>

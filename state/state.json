@@ -2,152 +2,152 @@
  "journals": {
   "ejpalc": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 1
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 3
   },
   "lcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 2
   },
   "pcl": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 1
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 1
   },
   "bsl": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 2
   },
   "acp": {
    "watermark": "2026-12-21",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 4
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 2
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 1
   },
   "jipop": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 1
   },
   "tva": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 2
   },
   "can": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 4
   },
   "cm": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 1
   },
   "jiv": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 16
   },
   "jecp": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 5
   },
   "jcsa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 4
   },
   "acta": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-23T06:45:43+09:00",
-   "fetched": 39
+   "last_ok": "2026-12-23T11:15:50+09:00",
+   "fetched": 44
   },
   "front": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 79
   },
   "crpi": {
    "watermark": "2026-12-21",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 1
   },
   "jlsp": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 1
   },
   "jepa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 1
   },
   "mem": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 1
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 1
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 3
   },
   "pps": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 1
   },
   "psysci": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-23T06:45:43+09:00",
+   "last_ok": "2026-12-23T11:15:50+09:00",
    "fetched": 4
   }
  },
@@ -910,51 +910,6 @@
    "since": "2026-12-23"
   },
   {
-   "doi": "10.1080/09658211.2026.2781947",
-   "title": "Emotional cues regulate memory-guided decision-making differently in gain and loss contexts",
-   "journal": "Memory",
-   "jid": "mem",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Feifei",
-     "f": "Lu",
-     "a": "Fudan University"
-    },
-    {
-     "g": "Yao",
-     "f": "Song",
-     "a": "Fudan University"
-    },
-    {
-     "g": "Shengzhou",
-     "f": "Jia",
-     "a": "Fudan University"
-    },
-    {
-     "g": "Cathy Z. J.",
-     "f": "Liang",
-     "a": "Fudan University"
-    },
-    {
-     "g": "Jianqin",
-     "f": "Wang",
-     "o": "0000-0003-4542-6518",
-     "a": "Fudan University"
-    },
-    {
-     "g": "Chu",
-     "f": "Zhou",
-     "a": "Fudan University"
-    }
-   ],
-   "date": "2026-12-22",
-   "date_prec": "day",
-   "created": "2026-12-22",
-   "page": "1-14",
-   "since": "2026-12-23"
-  },
-  {
    "doi": "10.1016/j.jecp.2026.106730",
    "title": "Environmental contributors to early numerical development – A comparison between South Africa and the UK",
    "journal": "Journal of Experimental Child Psychology",
@@ -987,6 +942,145 @@
    "page": "106730",
    "article_number": "106730",
    "oa_url": "https://doi.org/10.1016/j.jecp.2026.106730",
+   "oa_status": "cc",
+   "since": "2026-12-23"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108346",
+   "title": "Associations of academic performance, gender, and health behaviors with perceived stress Among University students: Implications for public health education and emergency preparedness",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Paul West",
+     "f": "Okojie"
+    },
+    {
+     "g": "Linnaya",
+     "f": "Graf"
+    }
+   ],
+   "date": "2026-12-22",
+   "date_prec": "day",
+   "created": "2026-12-22",
+   "volume": "272",
+   "page": "108346",
+   "article_number": "108346",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108346",
+   "oa_status": "cc",
+   "since": "2026-12-23"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108378",
+   "title": "The psychological architecture of organizational commitment in school leadership: A person-centered analysis",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Salman",
+     "f": "Almughyiri",
+     "o": "0000-0003-1563-2863"
+    }
+   ],
+   "date": "2026-12-22",
+   "date_prec": "day",
+   "created": "2026-12-22",
+   "volume": "272",
+   "page": "108378",
+   "article_number": "108378",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108378",
+   "oa_status": "cc",
+   "since": "2026-12-23"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108388",
+   "title": "Problematic social media use, body image dissatisfaction, and gender stereotypes in adolescents",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "María Carmen",
+     "f": "Jiménez-Real"
+    },
+    {
+     "g": "David",
+     "f": "Aparisi",
+     "o": "0000-0001-5970-2419"
+    },
+    {
+     "g": "Ignasi",
+     "f": "Navarro",
+     "o": "0000-0001-5966-9604"
+    },
+    {
+     "g": "Beatriz",
+     "f": "Delgado",
+     "o": "0000-0003-1174-0314"
+    }
+   ],
+   "date": "2026-12-22",
+   "date_prec": "day",
+   "created": "2026-12-22",
+   "volume": "272",
+   "page": "108388",
+   "article_number": "108388",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108388",
+   "oa_status": "cc",
+   "since": "2026-12-23"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108389",
+   "title": "A meta-analytic investigation of cognitive ability and decision style as correlates of framing effect strength",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Marc",
+     "f": "Wyszynski",
+     "o": "0000-0002-5292-4083"
+    }
+   ],
+   "date": "2026-12-22",
+   "date_prec": "day",
+   "created": "2026-12-22",
+   "volume": "272",
+   "page": "108389",
+   "article_number": "108389",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108389",
+   "oa_status": "cc",
+   "since": "2026-12-23"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108391",
+   "title": "Psychological factors associated with AI learning readiness: An integrative model for physical education teachers",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Mustafa Enes",
+     "f": "Işıkgöz"
+    },
+    {
+     "g": "Ahmet",
+     "f": "Eskicumalı"
+    },
+    {
+     "g": "Mustafa",
+     "f": "Öztunç"
+    }
+   ],
+   "date": "2026-12-22",
+   "date_prec": "day",
+   "created": "2026-12-22",
+   "volume": "272",
+   "page": "108391",
+   "article_number": "108391",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108391",
    "oa_status": "cc",
    "since": "2026-12-23"
   }
@@ -1079,6 +1173,7 @@
   "10.1016/j.jmbbm.2026.107769": "2026-12-19",
   "10.1037/bul0000541": "2026-12-14",
   "10.1037/xap0000596": "2026-12-17",
+  "10.1080/09658211.2026.2781947": "2026-12-22",
   "10.1080/10538712.2026.2779780": "2026-12-17",
   "10.1111/lcrp.70072": "2026-12-16",
   "10.1111/psyp.70488": "2026-12-19",
@@ -1395,5 +1490,5 @@
   "10.56689/proceedings.v5i3.3338": "2026-12-14",
   "10.84016/v1i3-029": "2026-12-13"
  },
- "last_success": "2026-12-23T06:45:43+09:00"
+ "last_success": "2026-12-23T11:15:50+09:00"
 }
