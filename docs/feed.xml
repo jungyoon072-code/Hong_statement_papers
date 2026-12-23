@@ -5,6 +5,26 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>The history of an idea: The ‘ PEACE method’ of investigative interviewing</title>
+<link>https://doi.org/10.1111/lcrp.70083</link>
+<guid isPermaLink="false">10.1111/lcrp.70083</guid>
+<pubDate>Thu, 24 Dec 2026 02:13:42 +0900</pubDate>
+<description>Legal and Criminological Psychology · Bull
+
+This invited article commences with a history of the development of the ‘PEACE method’ of investigative interviewing. It ends with the topics of future prospects and international recommendations regarding the adoption of the ‘PEACE method’. Along the way, it focuses on reasons for coercion, early developments advocating a peaceful approach to interrogating, effects of the mandatory recording of interviews, published studies of the efficacy of the ‘PEACE method’, the concept of ‘advanced interview’ training, the effects of rapport and empathy, when to disclose information to suspects, suspects…</description>
+</item>
+<item>
+<title>Enhancing Source‐Monitoring Abilities in Primary School Children via Implicit Learning and Metacognitive Strategies</title>
+<link>https://doi.org/10.1002/acp.70340</link>
+<guid isPermaLink="false">10.1002/acp.70340</guid>
+<pubDate>Thu, 24 Dec 2026 02:13:42 +0900</pubDate>
+<description>Applied Cognitive Psychology · Posten, Roth, Aschermann
+
+Accurate source identification is crucial in domains like education and law. As children increasingly interact with digital devices, distinguishing between self‐generated and device‐generated content becomes particularly important. This research examined whether digital source‐monitoring abilities of primary‐school children can be improved at retrieval via implicit learning and explicit metacognitive strategy use. Second‐ and fourth‐grade children (
+N
+= 126; age range: 7–11 years) completed a computerized word grid task, alternately revealing words with an algorithm (the “Computer”). Following…</description>
+</item>
+<item>
 <title>Transformation of the institution of interrogation under the legal regime of martial law: balancing operational-investigative expediency, innovation, and the right to defence</title>
 <link>https://doi.org/10.23939/law2026.52.1037</link>
 <guid isPermaLink="false">10.23939/law2026.52.1037</guid>
@@ -585,25 +605,5 @@ Sexual violence remains a profoundly underreported public health and human right
 Methods in Science and Technology Studies · Teixeira da Silva
 
 The scientific community has interest in being able to differentiate a scholarly or academic journal from a non-scholarly one, even more so if the latter is hijacked or suspected to be predatory. Manual attempts to discern these two categories of journals have not been entirely successful for several years. The closest attempt to try and classify the “predatory” nature of open access journals was by Jeffrey Beall, but his original blacklists were discontinued in 2017. A study recently published in this journal used the Beall blacklists to develop a machine-learning model (DOI: 10.64539/msts.v2…</description>
-</item>
-<item>
-<title>From Trauma to Testimony: An Integrative Psychological Framework for Memory, Disclosure, and Investigative Interviewing in Criminal Cases</title>
-<link>https://doi.org/10.63056/jllsa.2.11.2026.479</link>
-<guid isPermaLink="false">10.63056/jllsa.2.11.2026.479</guid>
-<pubDate>Sat, 05 Dec 2026 04:00:32 +0900</pubDate>
-<description>[한글 제목] 트라우마에서 증언으로: 형사 사건에서의 기억, 사실 공개 및 수사면담을 위한 통합적 심리학적 틀
-Journal of Language, Literature &amp; Social Affairs · Ahsan
-
-Psychological evidence from witnesses and victims is central to criminal investigations, yet the interpretation of their accounts is frequently shaped by competing assumptions about trauma, emotional behaviour, and memory accuracy. This conceptual research article develops the Contextual Memory and Interviewing Framework (CMIF), a transparent model for examining how event exposure, selective encoding, postevent social information, disclosure conditions, interview practices, and independent corroboration jointly influence the informational value of testimony. Drawing on convergent insights from…</description>
-</item>
-<item>
-<title>Beyond Surrogate Accuracy: Credibility-Aware LLM-Guided Design Space Exploration for High-Level Synthesis</title>
-<link>https://doi.org/10.1145/3871844</link>
-<guid isPermaLink="false">10.1145/3871844</guid>
-<pubDate>Fri, 04 Dec 2026 18:20:49 +0900</pubDate>
-<description>[한글 제목] 대리 모델의 정확도를 넘어: 고수준 합성을 위한 신빙성 기반 LLM 유도 설계 공간 탐색
-ACM Transactions on Reconfigurable Technology and Systems · Yan, Chen, Chen, Huang, Cheng, Zhu
-
-High-level synthesis (HLS) automates the translation of C/C++ programs into register-transfer level (RTL) implementations, yet achieving high-quality designs still requires navigating a vast pragma configuration space. Model-free design space exploration (DSE) incurs prohibitive synthesis costs, whereas model-based DSE relies on surrogate predictors that often generalize poorly in sparse, highly nonlinear configuration spaces—degrading Bayesian optimization (BO) when uncertainty estimates become unreliable for out-of-distribution inputs. We propose LENS-HLS, a two-stage DSE framework that inte…</description>
 </item>
 </channel></rss>
