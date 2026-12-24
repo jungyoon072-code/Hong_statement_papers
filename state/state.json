@@ -2,157 +2,157 @@
  "journals": {
   "ejpalc": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 1
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 3
   },
   "lcp": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 1
   },
   "pcl": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 1
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 1
   },
   "bsl": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 2
   },
   "acp": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 5
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 2
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 1
   },
   "jipop": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 1
   },
   "tva": {
-   "watermark": "2026-12-23",
-   "last_ok": "2026-12-24T18:45:54+09:00",
-   "fetched": 1
+   "watermark": "2026-12-24",
+   "last_ok": "2026-12-25T02:14:03+09:00",
+   "fetched": 5
   },
   "can": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 6
   },
   "cm": {
-   "watermark": "2026-12-23",
-   "last_ok": "2026-12-24T18:45:54+09:00",
-   "fetched": 2
+   "watermark": "2026-12-24",
+   "last_ok": "2026-12-25T02:14:03+09:00",
+   "fetched": 3
   },
   "jiv": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 13
   },
   "jecp": {
-   "watermark": "2026-12-22",
-   "last_ok": "2026-12-24T18:45:54+09:00",
-   "fetched": 5
+   "watermark": "2026-12-24",
+   "last_ok": "2026-12-25T02:14:03+09:00",
+   "fetched": 6
   },
   "jcsa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 4
   },
   "acta": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-24T18:45:54+09:00",
-   "fetched": 53
+   "last_ok": "2026-12-25T02:14:03+09:00",
+   "fetched": 55
   },
   "front": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-24T18:45:54+09:00",
-   "fetched": 179
+   "last_ok": "2026-12-25T02:14:03+09:00",
+   "fetched": 180
   },
   "crpi": {
    "watermark": "2026-12-21",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 1
   },
   "jlsp": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 1
   },
   "jepa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 1
   },
   "mem": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 2
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 1
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 3
   },
   "pps": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 1
   },
   "psysci": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-24T18:45:54+09:00",
+   "last_ok": "2026-12-25T02:14:03+09:00",
    "fetched": 4
   }
  },
  "broad": {
-  "watermark": "2026-12-24"
+  "watermark": "2026-12-25"
  },
  "deepl_glossary": {
   "id": "76694e01-4aa4-4d71-b9af-c8788c3d3161",
@@ -160,65 +160,6 @@
  },
  "config_hash": "192f174211b498e6",
  "pending": [
-  {
-   "doi": "10.1037/mac0000315.supp",
-   "title": "Supplemental Material for Statistical Reasoning Regarding Possible Adverse Outcomes of Vaccination",
-   "journal": "Journal of Applied Research in Memory and Cognition",
-   "jid": "jarmc",
-   "group": "core",
-   "date": "2026-12-03",
-   "date_prec": "day",
-   "created": "2026-12-03",
-   "since": "2026-12-04"
-  },
-  {
-   "doi": "10.1037/mac0000318.supp",
-   "title": "Supplemental Material for Divided Attention During Encoding Constrains the Benefits of Interim Testing for Subsequent Learning",
-   "journal": "Journal of Applied Research in Memory and Cognition",
-   "jid": "jarmc",
-   "group": "core",
-   "date": "2026-12-03",
-   "date_prec": "day",
-   "created": "2026-12-03",
-   "oa_url": "https://supp.apa.org/psycarticles/supplemental/mac0000318/mac0000318_open-practices-disclosure-form.pdf",
-   "oa_status": "hybrid",
-   "since": "2026-12-04"
-  },
-  {
-   "doi": "10.1037/bul0000538.supp",
-   "title": "Supplemental Material for When Power Tempers Risk-Taking: A Meta-Analytic Review on the Moderating Role of Diverse Pathways to Other-Orientation",
-   "journal": "Psychological Bulletin",
-   "jid": "psybul",
-   "group": "top",
-   "date": "2026-12-03",
-   "date_prec": "day",
-   "created": "2026-12-03",
-   "oa_url": "https://doi.org/10.1037/bul0000538.supp",
-   "oa_status": "hybrid",
-   "since": "2026-12-04"
-  },
-  {
-   "doi": "10.1037/bul0000539.supp",
-   "title": "Supplemental Material for Examination of the Benefits of Inhibitory Retrieval Strategies Across Human Fear Extinction and Exposure-Based Interventions: A Qualitative and Meta-Analytic Review",
-   "journal": "Psychological Bulletin",
-   "jid": "psybul",
-   "group": "top",
-   "date": "2026-12-03",
-   "date_prec": "day",
-   "created": "2026-12-03",
-   "since": "2026-12-04"
-  },
-  {
-   "doi": "10.1037/bul0000543.supp",
-   "title": "Supplemental Material for Decoding Speech Modulation Across Registers: A Bayesian Network Meta-Analysis of Acoustic Patterns in Infant-, Foreigner-, and Pet-Directed Speech",
-   "journal": "Psychological Bulletin",
-   "jid": "psybul",
-   "group": "top",
-   "date": "2026-12-03",
-   "date_prec": "day",
-   "created": "2026-12-03",
-   "since": "2026-12-04"
-  },
   {
    "doi": "10.1016/j.chb.2026.109275",
    "title": "Benchmarking large language models for depression screening across generations, reasoning strategies, and modalities using standardised clinical interview data",
@@ -491,441 +432,6 @@
    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0145213426006009/pdf",
    "oa_status": "bronze",
    "since": "2026-12-20"
-  },
-  {
-   "doi": "10.1016/j.chiabu.2026.108471",
-   "title": "Child sexual exploitation and abuse in digital environments: Structure, evolution and gaps of an expanding research field. A multilingual bibliometric analysis using open-access databases (2000–2026)",
-   "journal": "Child Abuse & Neglect",
-   "jid": "can",
-   "group": "child",
-   "authors": [
-    {
-     "g": "Daniela",
-     "f": "Guardo Rua"
-    }
-   ],
-   "date": "2026-12-23",
-   "date_prec": "day",
-   "created": "2026-12-23",
-   "volume": "184",
-   "page": "108471",
-   "article_number": "108471",
-   "oa_url": "https://doi.org/10.2139/ssrn.7395561",
-   "oa_status": "green",
-   "since": "2026-12-23"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108362",
-   "title": "“I do not wear sexuality on my sleeves”- lived experiences of lesbian and gay employees in Indian corporate",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Neha",
-     "f": "Sharma"
-    },
-    {
-     "g": "Hemlata",
-     "f": "Gaikwad"
-    },
-    {
-     "g": "Suruchi",
-     "f": "Pandey"
-    }
-   ],
-   "date": "2026-12-23",
-   "date_prec": "day",
-   "created": "2026-12-23",
-   "volume": "272",
-   "page": "108362",
-   "article_number": "108362",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108362",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108401",
-   "title": "Coping strategies associated with repetitive negative thinking: Combining cross-sectional and longitudinal evidence",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Kilian",
-     "f": "Stenzel",
-     "o": "0009-0004-9115-5354"
-    },
-    {
-     "g": "Rafaela",
-     "f": "Gehr"
-    },
-    {
-     "g": "Anna",
-     "f": "Panzeri",
-     "o": "0000-0001-5999-858X"
-    },
-    {
-     "g": "Max",
-     "f": "Berg",
-     "o": "0000-0003-3060-7869"
-    }
-   ],
-   "date": "2026-12-23",
-   "date_prec": "day",
-   "created": "2026-12-23",
-   "volume": "272",
-   "page": "108401",
-   "article_number": "108401",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108401",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108402",
-   "title": "Preliminary evidence for coffee aroma as a preperformance regulation tool: Effects on anxiety, cortical activity, and shooting performance",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Dittaya",
-     "f": "Jindarat",
-     "o": "0009-0007-6379-6359"
-    },
-    {
-     "g": "Papatsorn",
-     "f": "Ramyarangsi",
-     "o": "0000-0002-3925-7036"
-    },
-    {
-     "g": "Vorasith",
-     "f": "Siripornpanich",
-     "o": "0000-0002-6614-4520"
-    },
-    {
-     "g": "Amornpan",
-     "f": "Ajjimaporn",
-     "o": "0000-0001-6009-3147"
-    }
-   ],
-   "date": "2026-12-23",
-   "date_prec": "day",
-   "created": "2026-12-23",
-   "volume": "272",
-   "page": "108402",
-   "article_number": "108402",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108402",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108403",
-   "title": "Economic burden policies trigger perverse incentives: A study on the mechanism of diminishing effectiveness of China's plastic bag levy",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Lingjie",
-     "f": "Ren"
-    },
-    {
-     "g": "Qingrong",
-     "f": "Chen"
-    },
-    {
-     "g": "Xiaomei",
-     "f": "Wang"
-    },
-    {
-     "g": "Yuan",
-     "f": "Jiang"
-    }
-   ],
-   "date": "2026-12-23",
-   "date_prec": "day",
-   "created": "2026-12-23",
-   "volume": "272",
-   "page": "108403",
-   "article_number": "108403",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108403",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108409",
-   "title": "Undergraduate medical students' perceptions of artificial intelligence-supported medical courses: A cross-sectional survey at two Chinese universities",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Gui-Feng",
-     "f": "Lu"
-    },
-    {
-     "g": "Hui",
-     "f": "Jiang"
-    },
-    {
-     "g": "Xin-Hua",
-     "f": "He"
-    },
-    {
-     "g": "Ya-Xin",
-     "f": "Hong"
-    },
-    {
-     "g": "Xin-Ming",
-     "f": "Liang"
-    },
-    {
-     "g": "Fei",
-     "f": "Geng"
-    }
-   ],
-   "date": "2026-12-23",
-   "date_prec": "day",
-   "created": "2026-12-23",
-   "volume": "272",
-   "page": "108409",
-   "article_number": "108409",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108409",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108411",
-   "title": "Engagement and burnout beyond the classroom: AI-mediated informal digital learning of English among Chinese university students",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Puyang",
-     "f": "Sun",
-     "o": "0009-0009-3919-4301"
-    },
-    {
-     "g": "Manfu",
-     "f": "Duan",
-     "o": "0009-0003-9299-5139"
-    }
-   ],
-   "date": "2026-12-23",
-   "date_prec": "day",
-   "created": "2026-12-23",
-   "volume": "272",
-   "page": "108411",
-   "article_number": "108411",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108411",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108308",
-   "title": "Comparing motivational interviewing–based resistance training and structured resistance-band exercise in adults with type 2 diabetes: A randomized controlled trial",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Ting-Ru",
-     "f": "Lin"
-    },
-    {
-     "g": "Chii-Min",
-     "f": "Hwu"
-    },
-    {
-     "g": "Shiow-Chwen",
-     "f": "Tsai"
-    },
-    {
-     "g": "Chiao-Nan",
-     "f": "Chen"
-    },
-    {
-     "g": "Chieh-Yu",
-     "f": "Liu"
-    },
-    {
-     "g": "Jyh-Gang",
-     "f": "Leu"
-    },
-    {
-     "g": "Tsae-Jyy",
-     "f": "Wang"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108308",
-   "article_number": "108308",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108308",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108320",
-   "title": "Integrating generative artificial intelligence into programming education: A meta-analysis of effects on cognitive and affective outcomes",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Zhaorui",
-     "f": "Chen"
-    },
-    {
-     "g": "Yang",
-     "f": "Xi"
-    },
-    {
-     "g": "Jian",
-     "f": "Sun"
-    },
-    {
-     "g": "Haoyan",
-     "f": "Huang"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108320",
-   "article_number": "108320",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108320",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108355",
-   "title": "How to attract tourists to revisit cultural destinations: the role of the virtual influencer?",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Nguyen",
-     "f": "Le"
-    },
-    {
-     "g": "Huyen Thi Ngoc",
-     "f": "Le"
-    },
-    {
-     "g": "Ngoc Thi Bich",
-     "f": "Mai"
-    },
-    {
-     "g": "Nguyen The",
-     "f": "Huynh"
-    },
-    {
-     "g": "Ly Thi Bao",
-     "f": "Nguyen"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108355",
-   "article_number": "108355",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108355",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108356",
-   "title": "Your spotlight, my shadow: How employees' AI symbolization affects coworkers service performance and life well-being",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Wenjuan",
-     "f": "Mei"
-    },
-    {
-     "g": "Jinnan",
-     "f": "Wu"
-    },
-    {
-     "g": "Meilan",
-     "f": "Nong"
-    },
-    {
-     "g": "Fang",
-     "f": "Wang"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108356",
-   "article_number": "108356",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108356",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108382",
-   "title": "Identity development among adolescent descendants of transnational marriages: An exploratory study",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Junming",
-     "f": "Chen"
-    },
-    {
-     "g": "Rongrong",
-     "f": "Guo"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108382",
-   "article_number": "108382",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108382",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108404",
-   "title": "Breadth, depth, and contact frequency: Social network properties as predictors of face recognition abilities in emerging adults",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Myles N.",
-     "f": "Arrington"
-    },
-    {
-     "g": "K. Suzanne",
-     "f": "Scherf"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108404",
-   "article_number": "108404",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108404",
-   "oa_status": "cc",
-   "since": "2026-12-24"
   },
   {
    "doi": "10.1016/j.chiabu.2026.108472",
@@ -1294,6 +800,76 @@
    "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108392",
    "oa_status": "cc",
    "since": "2026-12-24"
+  },
+  {
+   "doi": "10.1016/j.jecp.2026.106734",
+   "title": "The home spatial environment and its relation to spatial skills for Chinese kindergarteners",
+   "journal": "Journal of Experimental Child Psychology",
+   "jid": "jecp",
+   "group": "child",
+   "authors": [
+    {
+     "g": "Han",
+     "f": "Yuan"
+    },
+    {
+     "g": "Hui",
+     "f": "Li"
+    }
+   ],
+   "date": "2026-12-24",
+   "date_prec": "day",
+   "created": "2026-12-24",
+   "volume": "276",
+   "page": "106734",
+   "article_number": "106734",
+   "since": "2026-12-25"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108396",
+   "title": "Who looks forward to, attends, and finds meaning in the workplace holiday party?",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Hannes",
+     "f": "Zacher",
+     "o": "0000-0001-6336-2947"
+    }
+   ],
+   "date": "2026-12-24",
+   "date_prec": "day",
+   "created": "2026-12-24",
+   "volume": "272",
+   "page": "108396",
+   "article_number": "108396",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108396",
+   "oa_status": "cc",
+   "since": "2026-12-25"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108400",
+   "title": "Digital competence, agency, and representational authority in later life: Media representations of older adults in China Daily",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Hui",
+     "f": "Li",
+     "o": "0000-0002-2276-5034"
+    }
+   ],
+   "date": "2026-12-24",
+   "date_prec": "day",
+   "created": "2026-12-24",
+   "volume": "272",
+   "page": "108400",
+   "article_number": "108400",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108400",
+   "oa_status": "cc",
+   "since": "2026-12-25"
   }
  ],
  "rejected": {
@@ -1308,25 +884,22 @@
   "10.1002/jip.70030": "2026-12-18",
   "10.1007/s40653-026-00983-3": "2026-12-16",
   "10.1016/j.actpsy.2026.107071": "2026-12-18",
-  "10.1016/j.actpsy.2026.108087": "2026-12-14",
   "10.1016/j.actpsy.2026.108170": "2026-12-20",
   "10.1016/j.actpsy.2026.108200": "2026-12-22",
   "10.1016/j.actpsy.2026.108202": "2026-12-18",
-  "10.1016/j.actpsy.2026.108215": "2026-12-14",
   "10.1016/j.actpsy.2026.108261": "2026-12-23",
   "10.1016/j.actpsy.2026.108264": "2026-12-19",
   "10.1016/j.actpsy.2026.108265": "2026-12-23",
-  "10.1016/j.actpsy.2026.108282": "2026-12-14",
   "10.1016/j.actpsy.2026.108284": "2026-12-19",
   "10.1016/j.actpsy.2026.108288": "2026-12-16",
   "10.1016/j.actpsy.2026.108289": "2026-12-15",
   "10.1016/j.actpsy.2026.108293": "2026-12-15",
   "10.1016/j.actpsy.2026.108295": "2026-12-16",
   "10.1016/j.actpsy.2026.108298": "2026-12-22",
-  "10.1016/j.actpsy.2026.108301": "2026-12-14",
   "10.1016/j.actpsy.2026.108305": "2026-12-16",
   "10.1016/j.actpsy.2026.108306": "2026-12-22",
   "10.1016/j.actpsy.2026.108307": "2026-12-21",
+  "10.1016/j.actpsy.2026.108308": "2026-12-24",
   "10.1016/j.actpsy.2026.108309": "2026-12-16",
   "10.1016/j.actpsy.2026.108310": "2026-12-16",
   "10.1016/j.actpsy.2026.108311": "2026-12-16",
@@ -1336,6 +909,7 @@
   "10.1016/j.actpsy.2026.108317": "2026-12-19",
   "10.1016/j.actpsy.2026.108318": "2026-12-16",
   "10.1016/j.actpsy.2026.108319": "2026-12-19",
+  "10.1016/j.actpsy.2026.108320": "2026-12-24",
   "10.1016/j.actpsy.2026.108321": "2026-12-15",
   "10.1016/j.actpsy.2026.108322": "2026-12-16",
   "10.1016/j.actpsy.2026.108323": "2026-12-19",
@@ -1362,10 +936,13 @@
   "10.1016/j.actpsy.2026.108351": "2026-12-19",
   "10.1016/j.actpsy.2026.108353": "2026-12-20",
   "10.1016/j.actpsy.2026.108354": "2026-12-22",
+  "10.1016/j.actpsy.2026.108355": "2026-12-24",
+  "10.1016/j.actpsy.2026.108356": "2026-12-24",
   "10.1016/j.actpsy.2026.108357": "2026-12-23",
   "10.1016/j.actpsy.2026.108359": "2026-12-22",
   "10.1016/j.actpsy.2026.108360": "2026-12-23",
   "10.1016/j.actpsy.2026.108361": "2026-12-19",
+  "10.1016/j.actpsy.2026.108362": "2026-12-23",
   "10.1016/j.actpsy.2026.108363": "2026-12-20",
   "10.1016/j.actpsy.2026.108364": "2026-12-20",
   "10.1016/j.actpsy.2026.108365": "2026-12-18",
@@ -1379,6 +956,7 @@
   "10.1016/j.actpsy.2026.108379": "2026-12-22",
   "10.1016/j.actpsy.2026.108380": "2026-12-22",
   "10.1016/j.actpsy.2026.108381": "2026-12-21",
+  "10.1016/j.actpsy.2026.108382": "2026-12-24",
   "10.1016/j.actpsy.2026.108384": "2026-12-20",
   "10.1016/j.actpsy.2026.108387": "2026-12-22",
   "10.1016/j.actpsy.2026.108388": "2026-12-22",
@@ -1386,16 +964,21 @@
   "10.1016/j.actpsy.2026.108391": "2026-12-22",
   "10.1016/j.actpsy.2026.108397": "2026-12-22",
   "10.1016/j.actpsy.2026.108399": "2026-12-23",
+  "10.1016/j.actpsy.2026.108401": "2026-12-23",
+  "10.1016/j.actpsy.2026.108402": "2026-12-23",
+  "10.1016/j.actpsy.2026.108403": "2026-12-23",
+  "10.1016/j.actpsy.2026.108404": "2026-12-24",
   "10.1016/j.actpsy.2026.108405": "2026-12-23",
-  "10.1016/j.chiabu.2026.108439": "2026-12-14",
+  "10.1016/j.actpsy.2026.108409": "2026-12-23",
+  "10.1016/j.actpsy.2026.108411": "2026-12-23",
   "10.1016/j.chiabu.2026.108455": "2026-12-19",
-  "10.1016/j.chiabu.2026.108464": "2026-12-14",
   "10.1016/j.chiabu.2026.108465": "2026-12-16",
   "10.1016/j.chiabu.2026.108466": "2026-12-22",
   "10.1016/j.chiabu.2026.108467": "2026-12-18",
   "10.1016/j.chiabu.2026.108468": "2026-12-17",
   "10.1016/j.chiabu.2026.108469": "2026-12-16",
   "10.1016/j.chiabu.2026.108470": "2026-12-18",
+  "10.1016/j.chiabu.2026.108471": "2026-12-23",
   "10.1016/j.chiabu.2026.108473": "2026-12-22",
   "10.1016/j.jecp.2026.106725": "2026-12-18",
   "10.1016/j.jecp.2026.106726": "2026-12-18",
@@ -1406,14 +989,12 @@
   "10.1016/j.jecp.2026.106731": "2026-12-21",
   "10.1016/j.jecp.2026.106732": "2026-12-19",
   "10.1016/j.jmbbm.2026.107769": "2026-12-19",
-  "10.1037/bul0000541": "2026-12-14",
   "10.1037/xap0000596": "2026-12-17",
   "10.1080/09658211.2026.2775434": "2026-12-23",
   "10.1080/09658211.2026.2781947": "2026-12-22",
   "10.1080/10538712.2026.2779780": "2026-12-17",
   "10.1111/lcrp.70072": "2026-12-16",
   "10.1111/psyp.70488": "2026-12-19",
-  "10.1177/0261927x261516184": "2026-12-14",
   "10.1177/0261927x261517325": "2026-12-19",
   "10.1177/08862605261500152": "2026-12-23",
   "10.1177/08862605261500452": "2026-12-23",
@@ -1449,9 +1030,13 @@
   "10.1177/09567976261511008": "2026-12-22",
   "10.1177/10775595261458763": "2026-12-22",
   "10.1177/10775595261510982": "2026-12-18",
+  "10.1177/10775595261515388": "2026-12-24",
   "10.1177/10775595261520625": "2026-12-23",
   "10.1177/15248380261497732": "2026-12-17",
   "10.1177/15248380261512786": "2026-12-23",
+  "10.1177/15248380261514488": "2026-12-24",
+  "10.1177/15248380261514505": "2026-12-24",
+  "10.1177/15248380261517194": "2026-12-24",
   "10.1177/17456916261505367": "2026-12-18",
   "10.1186/s41235-026-00778-y": "2026-12-21",
   "10.3389/fpsyg.2026.1480194": "2026-12-16",
@@ -1467,7 +1052,6 @@
   "10.3389/fpsyg.2026.1810665": "2026-12-16",
   "10.3389/fpsyg.2026.1812977": "2026-12-21",
   "10.3389/fpsyg.2026.1814970": "2026-12-18",
-  "10.3389/fpsyg.2026.1815542": "2026-12-14",
   "10.3389/fpsyg.2026.1823475": "2026-12-23",
   "10.3389/fpsyg.2026.1829710": "2026-12-22",
   "10.3389/fpsyg.2026.1834937": "2026-12-17",
@@ -1506,7 +1090,6 @@
   "10.3389/fpsyg.2026.1914172": "2026-12-15",
   "10.3389/fpsyg.2026.1915510": "2026-12-22",
   "10.3389/fpsyg.2026.1917694": "2026-12-16",
-  "10.3389/fpsyg.2026.1920386": "2026-12-14",
   "10.3389/fpsyg.2026.1920514": "2026-12-17",
   "10.3389/fpsyg.2026.1921661": "2026-12-15",
   "10.3389/fpsyg.2026.1921880": "2026-12-24",
@@ -1519,8 +1102,6 @@
   "10.3389/fpsyg.2026.1932032": "2026-12-23",
   "10.3389/fpsyg.2026.1934304": "2026-12-17",
   "10.3389/fpsyg.2026.1934698": "2026-12-23",
-  "10.3389/fpsyg.2026.1935309": "2026-12-14",
-  "10.3389/fpsyg.2026.1935473": "2026-12-14",
   "10.3389/fpsyg.2026.1937391": "2026-12-24",
   "10.3389/fpsyg.2026.1937983": "2026-12-15",
   "10.3389/fpsyg.2026.1938975": "2026-12-16",
@@ -1529,13 +1110,10 @@
   "10.3389/fpsyg.2026.1939486": "2026-12-16",
   "10.3389/fpsyg.2026.1940513": "2026-12-18",
   "10.3389/fpsyg.2026.1940735": "2026-12-23",
-  "10.3389/fpsyg.2026.1941445": "2026-12-14",
   "10.3389/fpsyg.2026.1942248": "2026-12-24",
   "10.3389/fpsyg.2026.1942998": "2026-12-16",
   "10.3389/fpsyg.2026.1943245": "2026-12-23",
-  "10.3389/fpsyg.2026.1943251": "2026-12-14",
   "10.3389/fpsyg.2026.1943734": "2026-12-17",
-  "10.3389/fpsyg.2026.1944165": "2026-12-14",
   "10.3389/fpsyg.2026.1944950": "2026-12-18",
   "10.3389/fpsyg.2026.1945099": "2026-12-16",
   "10.3389/fpsyg.2026.1945242": "2026-12-15",
@@ -1544,7 +1122,6 @@
   "10.3389/fpsyg.2026.1948205": "2026-12-22",
   "10.3389/fpsyg.2026.1948638": "2026-12-21",
   "10.3389/fpsyg.2026.1948685": "2026-12-22",
-  "10.3389/fpsyg.2026.1949000": "2026-12-14",
   "10.3389/fpsyg.2026.1949627": "2026-12-21",
   "10.3389/fpsyg.2026.1950014": "2026-12-23",
   "10.3389/fpsyg.2026.1950021": "2026-12-18",
@@ -1555,7 +1132,6 @@
   "10.3389/fpsyg.2026.1953951": "2026-12-16",
   "10.3389/fpsyg.2026.1954041": "2026-12-15",
   "10.3389/fpsyg.2026.1955579": "2026-12-18",
-  "10.3389/fpsyg.2026.1957261": "2026-12-14",
   "10.3389/fpsyg.2026.1958893": "2026-12-23",
   "10.3389/fpsyg.2026.1959273": "2026-12-15",
   "10.3389/fpsyg.2026.1959332": "2026-12-22",
@@ -1565,34 +1141,28 @@
   "10.3389/fpsyg.2026.1962074": "2026-12-17",
   "10.3389/fpsyg.2026.1962085": "2026-12-23",
   "10.3389/fpsyg.2026.1963707": "2026-12-18",
-  "10.3389/fpsyg.2026.1963911": "2026-12-14",
   "10.3389/fpsyg.2026.1964109": "2026-12-17",
   "10.3389/fpsyg.2026.1964748": "2026-12-17",
   "10.3389/fpsyg.2026.1965123": "2026-12-17",
   "10.3389/fpsyg.2026.1965354": "2026-12-24",
-  "10.3389/fpsyg.2026.1965469": "2026-12-14",
   "10.3389/fpsyg.2026.1965537": "2026-12-17",
   "10.3389/fpsyg.2026.1965797": "2026-12-16",
   "10.3389/fpsyg.2026.1965879": "2026-12-24",
   "10.3389/fpsyg.2026.1966112": "2026-12-18",
   "10.3389/fpsyg.2026.1966816": "2026-12-16",
-  "10.3389/fpsyg.2026.1968111": "2026-12-14",
   "10.3389/fpsyg.2026.1968275": "2026-12-16",
   "10.3389/fpsyg.2026.1968280": "2026-12-16",
   "10.3389/fpsyg.2026.1968353": "2026-12-16",
   "10.3389/fpsyg.2026.1969342": "2026-12-16",
   "10.3389/fpsyg.2026.1969765": "2026-12-18",
   "10.3389/fpsyg.2026.1969920": "2026-12-17",
-  "10.3389/fpsyg.2026.1969945": "2026-12-14",
   "10.3389/fpsyg.2026.1969968": "2026-12-21",
   "10.3389/fpsyg.2026.1971288": "2026-12-23",
   "10.3389/fpsyg.2026.1972097": "2026-12-16",
   "10.3389/fpsyg.2026.1972472": "2026-12-16",
   "10.3389/fpsyg.2026.1972598": "2026-12-22",
   "10.3389/fpsyg.2026.1972732": "2026-12-15",
-  "10.3389/fpsyg.2026.1973138": "2026-12-14",
   "10.3389/fpsyg.2026.1973210": "2026-12-22",
-  "10.3389/fpsyg.2026.1973412": "2026-12-14",
   "10.3389/fpsyg.2026.1973841": "2026-12-17",
   "10.3389/fpsyg.2026.1973910": "2026-12-17",
   "10.3389/fpsyg.2026.1974493": "2026-12-17",
@@ -1612,18 +1182,14 @@
   "10.3389/fpsyg.2026.1978738": "2026-12-15",
   "10.3389/fpsyg.2026.1979462": "2026-12-23",
   "10.3389/fpsyg.2026.1979525": "2026-12-23",
-  "10.3389/fpsyg.2026.1979826": "2026-12-14",
   "10.3389/fpsyg.2026.1979940": "2026-12-23",
   "10.3389/fpsyg.2026.1980857": "2026-12-22",
   "10.3389/fpsyg.2026.1981167": "2026-12-21",
-  "10.3389/fpsyg.2026.1981357": "2026-12-14",
   "10.3389/fpsyg.2026.1982278": "2026-12-16",
-  "10.3389/fpsyg.2026.1982311": "2026-12-14",
   "10.3389/fpsyg.2026.1982417": "2026-12-17",
   "10.3389/fpsyg.2026.1982736": "2026-12-17",
   "10.3389/fpsyg.2026.1982826": "2026-12-23",
   "10.3389/fpsyg.2026.1982864": "2026-12-17",
-  "10.3389/fpsyg.2026.1982894": "2026-12-14",
   "10.3389/fpsyg.2026.1983472": "2026-12-23",
   "10.3389/fpsyg.2026.1984489": "2026-12-24",
   "10.3389/fpsyg.2026.1985925": "2026-12-22",
@@ -1632,7 +1198,6 @@
   "10.3389/fpsyg.2026.1987460": "2026-12-16",
   "10.3389/fpsyg.2026.1987779": "2026-12-23",
   "10.3389/fpsyg.2026.1987963": "2026-12-17",
-  "10.3389/fpsyg.2026.1988422": "2026-12-14",
   "10.3389/fpsyg.2026.1988437": "2026-12-24",
   "10.3389/fpsyg.2026.1988576": "2026-12-22",
   "10.3389/fpsyg.2026.1988602": "2026-12-22",
@@ -1643,7 +1208,6 @@
   "10.3389/fpsyg.2026.1994283": "2026-12-21",
   "10.3389/fpsyg.2026.1994336": "2026-12-22",
   "10.3389/fpsyg.2026.1994388": "2026-12-17",
-  "10.3389/fpsyg.2026.1994546": "2026-12-14",
   "10.3389/fpsyg.2026.1995034": "2026-12-21",
   "10.3389/fpsyg.2026.1995260": "2026-12-18",
   "10.3389/fpsyg.2026.1995769": "2026-12-17",
@@ -1673,7 +1237,6 @@
   "10.3389/fpsyg.2026.2003430": "2026-12-22",
   "10.3389/fpsyg.2026.2003650": "2026-12-22",
   "10.3389/fpsyg.2026.2003805": "2026-12-18",
-  "10.3389/fpsyg.2026.2004095": "2026-12-14",
   "10.3389/fpsyg.2026.2005304": "2026-12-21",
   "10.3389/fpsyg.2026.2005318": "2026-12-23",
   "10.3389/fpsyg.2026.2005851": "2026-12-16",
@@ -1692,14 +1255,12 @@
   "10.3389/fpsyg.2026.2011548": "2026-12-15",
   "10.3389/fpsyg.2026.2011725": "2026-12-22",
   "10.3389/fpsyg.2026.2012118": "2026-12-18",
-  "10.3389/fpsyg.2026.2012687": "2026-12-14",
   "10.3389/fpsyg.2026.2012824": "2026-12-23",
   "10.3389/fpsyg.2026.2012837": "2026-12-17",
   "10.3389/fpsyg.2026.2012852": "2026-12-23",
   "10.3389/fpsyg.2026.2012965": "2026-12-15",
   "10.3389/fpsyg.2026.2013151": "2026-12-21",
   "10.3389/fpsyg.2026.2014241": "2026-12-24",
-  "10.3389/fpsyg.2026.2014288": "2026-12-14",
   "10.3389/fpsyg.2026.2014728": "2026-12-16",
   "10.3389/fpsyg.2026.2014864": "2026-12-21",
   "10.3389/fpsyg.2026.2015306": "2026-12-16",
@@ -1716,7 +1277,6 @@
   "10.3389/fpsyg.2026.2018930": "2026-12-16",
   "10.3389/fpsyg.2026.2019005": "2026-12-16",
   "10.3389/fpsyg.2026.2019022": "2026-12-23",
-  "10.3389/fpsyg.2026.2019430": "2026-12-14",
   "10.3389/fpsyg.2026.2019519": "2026-12-17",
   "10.3389/fpsyg.2026.2019644": "2026-12-22",
   "10.3389/fpsyg.2026.2019667": "2026-12-24",
@@ -1746,11 +1306,9 @@
   "10.3389/fpsyg.2026.2027961": "2026-12-16",
   "10.3389/fpsyg.2026.2028340": "2026-12-17",
   "10.3389/fpsyg.2026.2028696": "2026-12-23",
-  "10.3389/fpsyg.2026.2028771": "2026-12-14",
   "10.3389/fpsyg.2026.2028924": "2026-12-23",
   "10.3389/fpsyg.2026.2029276": "2026-12-16",
   "10.3389/fpsyg.2026.2029821": "2026-12-22",
-  "10.3389/fpsyg.2026.2029953": "2026-12-14",
   "10.3389/fpsyg.2026.2029983": "2026-12-23",
   "10.3389/fpsyg.2026.2031042": "2026-12-16",
   "10.3389/fpsyg.2026.2031513": "2026-12-22",
@@ -1758,14 +1316,10 @@
   "10.3389/fpsyg.2026.2031895": "2026-12-24",
   "10.3389/fpsyg.2026.2032555": "2026-12-16",
   "10.3389/fpsyg.2026.2033198": "2026-12-23",
-  "10.3389/fpsyg.2026.2033349": "2026-12-14",
   "10.3389/fpsyg.2026.2033677": "2026-12-23",
-  "10.3389/fpsyg.2026.2033753": "2026-12-14",
   "10.3389/fpsyg.2026.2034217": "2026-12-24",
   "10.3389/fpsyg.2026.2034859": "2026-12-22",
   "10.3389/fpsyg.2026.2034939": "2026-12-21",
-  "10.3389/fpsyg.2026.2035431": "2026-12-14",
-  "10.3389/fpsyg.2026.2035608": "2026-12-14",
   "10.3389/fpsyg.2026.2035633": "2026-12-22",
   "10.3389/fpsyg.2026.2035701": "2026-12-18",
   "10.3389/fpsyg.2026.2035930": "2026-12-21",
@@ -1787,6 +1341,7 @@
   "10.3389/fpsyg.2026.2043640": "2026-12-17",
   "10.3389/fpsyg.2026.2044013": "2026-12-16",
   "10.3389/fpsyg.2026.2044299": "2026-12-18",
+  "10.3389/fpsyg.2026.2045175": "2026-12-24",
   "10.3389/fpsyg.2026.2045403": "2026-12-15",
   "10.3389/fpsyg.2026.2046537": "2026-12-17",
   "10.3389/fpsyg.2026.2047055": "2026-12-17",
@@ -1799,7 +1354,6 @@
   "10.3389/fpsyg.2026.2049382": "2026-12-22",
   "10.3389/fpsyg.2026.2049425": "2026-12-17",
   "10.3389/fpsyg.2026.2050008": "2026-12-16",
-  "10.3389/fpsyg.2026.2051491": "2026-12-14",
   "10.3389/fpsyg.2026.2052195": "2026-12-16",
   "10.3389/fpsyg.2026.2052468": "2026-12-16",
   "10.3389/fpsyg.2026.2052895": "2026-12-16",
@@ -1830,8 +1384,7 @@
   "10.3389/fpsyg.2026.2073164": "2026-12-23",
   "10.3389/fpsyg.2026.2073650": "2026-12-24",
   "10.3389/fpsyg.2026.2079130": "2026-12-24",
-  "10.5093/ejpalc2026a10": "2026-12-18",
-  "10.56689/proceedings.v5i3.3338": "2026-12-14"
+  "10.5093/ejpalc2026a10": "2026-12-18"
  },
- "last_success": "2026-12-24T18:45:54+09:00"
+ "last_success": "2026-12-25T02:14:03+09:00"
 }
