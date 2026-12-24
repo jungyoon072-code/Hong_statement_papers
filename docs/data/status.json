@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:14:03+09:00",
+ "generated_at": "2026-12-25T06:45:37+09:00",
  "mode": "수집",
  "rescan_reason": "",
  "sources": {
@@ -98,7 +98,7 @@
   "tva": {
    "ok": true,
    "fetched": 5,
-   "since": "2026-12-20"
+   "since": "2026-12-21"
   },
   "can": {
    "ok": true,
@@ -108,7 +108,7 @@
   "cm": {
    "ok": true,
    "fetched": 3,
-   "since": "2026-12-20"
+   "since": "2026-12-21"
   },
   "jiv": {
    "ok": true,
@@ -117,8 +117,8 @@
   },
   "jecp": {
    "ok": true,
-   "fetched": 6,
-   "since": "2026-12-19"
+   "fetched": 4,
+   "since": "2026-12-21"
   },
   "jcsa": {
    "ok": true,
@@ -127,7 +127,7 @@
   },
   "acta": {
    "ok": true,
-   "fetched": 55,
+   "fetched": 56,
    "since": "2026-12-21"
   },
   "front": {
@@ -157,7 +157,7 @@
   },
   "mem": {
    "ok": true,
-   "fetched": 2,
+   "fetched": 3,
    "since": "2026-12-20"
   },
   "jnb": {
@@ -187,14 +187,14 @@
   }
  },
  "counts": {
-  "total": 822,
+  "total": 823,
   "new_this_run": 1,
   "removed_this_run": 0,
-  "pending": 23,
+  "pending": 25,
   "journals_ok": 30,
   "journals_failed": 0,
   "translated_this_run": 0,
-  "translation_waiting": 266,
+  "translation_waiting": 268,
   "translated_papers": 800
  },
  "deepl_usage": {
@@ -202,9 +202,9 @@
   "limit": 1000000
  },
  "notes": [
-  "번역을 기다리는 논문 글 266건은 DeepL 무료 한도가 다시 채워지면(다음 달) 이어서 번역합니다. 새로 실리는 논문은 남겨 둔 몫으로 먼저 번역합니다.",
-  "초록이 아직 공개되지 않은 논문 23편은 초록이 나오면 다시 판별합니다."
+  "번역을 기다리는 논문 글 268건은 DeepL 무료 한도가 다시 채워지면(다음 달) 이어서 번역합니다. 새로 실리는 논문은 남겨 둔 몫으로 먼저 번역합니다.",
+  "초록이 아직 공개되지 않은 논문 25편은 초록이 나오면 다시 판별합니다."
  ],
  "openalex_key": true,
- "last_success": "2026-12-25T02:14:03+09:00"
+ "last_success": "2026-12-25T06:45:37+09:00"
 }
