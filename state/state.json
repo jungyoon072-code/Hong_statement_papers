@@ -2,152 +2,152 @@
  "journals": {
   "ejpalc": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 1
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 3
   },
   "lcp": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 1
   },
   "pcl": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 1
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 1
   },
   "bsl": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 2
   },
   "acp": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 5
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 2
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 1
   },
   "jipop": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 1
   },
   "tva": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 1
   },
   "can": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 3
   },
   "cm": {
-   "watermark": "2026-12-22",
-   "last_ok": "2026-12-24T06:45:40+09:00",
-   "fetched": 1
+   "watermark": "2026-12-23",
+   "last_ok": "2026-12-24T11:33:45+09:00",
+   "fetched": 2
   },
   "jiv": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 13
   },
   "jecp": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 5
   },
   "jcsa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 4
   },
   "acta": {
-   "watermark": "2026-12-23",
-   "last_ok": "2026-12-24T06:45:40+09:00",
-   "fetched": 40
+   "watermark": "2026-12-24",
+   "last_ok": "2026-12-24T11:33:45+09:00",
+   "fetched": 53
   },
   "front": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 149
   },
   "crpi": {
    "watermark": "2026-12-21",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 1
   },
   "jlsp": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 1
   },
   "jepa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 1
   },
   "mem": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 2
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 1
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 3
   },
   "pps": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 1
   },
   "psysci": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-24T06:45:40+09:00",
+   "last_ok": "2026-12-24T11:33:45+09:00",
    "fetched": 4
   }
  },
@@ -781,6 +781,465 @@
    "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108333",
    "oa_status": "cc",
    "since": "2026-12-24"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108362",
+   "title": "“I do not wear sexuality on my sleeves”- lived experiences of lesbian and gay employees in Indian corporate",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Neha",
+     "f": "Sharma"
+    },
+    {
+     "g": "Hemlata",
+     "f": "Gaikwad"
+    },
+    {
+     "g": "Suruchi",
+     "f": "Pandey"
+    }
+   ],
+   "date": "2026-12-23",
+   "date_prec": "day",
+   "created": "2026-12-23",
+   "volume": "272",
+   "page": "108362",
+   "article_number": "108362",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108362",
+   "oa_status": "cc",
+   "since": "2026-12-24"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108401",
+   "title": "Coping strategies associated with repetitive negative thinking: Combining cross-sectional and longitudinal evidence",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Kilian",
+     "f": "Stenzel",
+     "o": "0009-0004-9115-5354"
+    },
+    {
+     "g": "Rafaela",
+     "f": "Gehr"
+    },
+    {
+     "g": "Anna",
+     "f": "Panzeri",
+     "o": "0000-0001-5999-858X"
+    },
+    {
+     "g": "Max",
+     "f": "Berg",
+     "o": "0000-0003-3060-7869"
+    }
+   ],
+   "date": "2026-12-23",
+   "date_prec": "day",
+   "created": "2026-12-23",
+   "volume": "272",
+   "page": "108401",
+   "article_number": "108401",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108401",
+   "oa_status": "cc",
+   "since": "2026-12-24"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108402",
+   "title": "Preliminary evidence for coffee aroma as a preperformance regulation tool: Effects on anxiety, cortical activity, and shooting performance",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Dittaya",
+     "f": "Jindarat",
+     "o": "0009-0007-6379-6359"
+    },
+    {
+     "g": "Papatsorn",
+     "f": "Ramyarangsi",
+     "o": "0000-0002-3925-7036"
+    },
+    {
+     "g": "Vorasith",
+     "f": "Siripornpanich",
+     "o": "0000-0002-6614-4520"
+    },
+    {
+     "g": "Amornpan",
+     "f": "Ajjimaporn",
+     "o": "0000-0001-6009-3147"
+    }
+   ],
+   "date": "2026-12-23",
+   "date_prec": "day",
+   "created": "2026-12-23",
+   "volume": "272",
+   "page": "108402",
+   "article_number": "108402",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108402",
+   "oa_status": "cc",
+   "since": "2026-12-24"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108403",
+   "title": "Economic burden policies trigger perverse incentives: A study on the mechanism of diminishing effectiveness of China's plastic bag levy",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Lingjie",
+     "f": "Ren"
+    },
+    {
+     "g": "Qingrong",
+     "f": "Chen"
+    },
+    {
+     "g": "Xiaomei",
+     "f": "Wang"
+    },
+    {
+     "g": "Yuan",
+     "f": "Jiang"
+    }
+   ],
+   "date": "2026-12-23",
+   "date_prec": "day",
+   "created": "2026-12-23",
+   "volume": "272",
+   "page": "108403",
+   "article_number": "108403",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108403",
+   "oa_status": "cc",
+   "since": "2026-12-24"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108409",
+   "title": "Undergraduate medical students' perceptions of artificial intelligence-supported medical courses: A cross-sectional survey at two Chinese universities",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Gui-Feng",
+     "f": "Lu"
+    },
+    {
+     "g": "Hui",
+     "f": "Jiang"
+    },
+    {
+     "g": "Xin-Hua",
+     "f": "He"
+    },
+    {
+     "g": "Ya-Xin",
+     "f": "Hong"
+    },
+    {
+     "g": "Xin-Ming",
+     "f": "Liang"
+    },
+    {
+     "g": "Fei",
+     "f": "Geng"
+    }
+   ],
+   "date": "2026-12-23",
+   "date_prec": "day",
+   "created": "2026-12-23",
+   "volume": "272",
+   "page": "108409",
+   "article_number": "108409",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108409",
+   "oa_status": "cc",
+   "since": "2026-12-24"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108411",
+   "title": "Engagement and burnout beyond the classroom: AI-mediated informal digital learning of English among Chinese university students",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Puyang",
+     "f": "Sun",
+     "o": "0009-0009-3919-4301"
+    },
+    {
+     "g": "Manfu",
+     "f": "Duan",
+     "o": "0009-0003-9299-5139"
+    }
+   ],
+   "date": "2026-12-23",
+   "date_prec": "day",
+   "created": "2026-12-23",
+   "volume": "272",
+   "page": "108411",
+   "article_number": "108411",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108411",
+   "oa_status": "cc",
+   "since": "2026-12-24"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108308",
+   "title": "Comparing motivational interviewing–based resistance training and structured resistance-band exercise in adults with type 2 diabetes: A randomized controlled trial",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Ting-Ru",
+     "f": "Lin"
+    },
+    {
+     "g": "Chii-Min",
+     "f": "Hwu"
+    },
+    {
+     "g": "Shiow-Chwen",
+     "f": "Tsai"
+    },
+    {
+     "g": "Chiao-Nan",
+     "f": "Chen"
+    },
+    {
+     "g": "Chieh-Yu",
+     "f": "Liu"
+    },
+    {
+     "g": "Jyh-Gang",
+     "f": "Leu"
+    },
+    {
+     "g": "Tsae-Jyy",
+     "f": "Wang"
+    }
+   ],
+   "date": "2026-12-24",
+   "date_prec": "day",
+   "created": "2026-12-24",
+   "volume": "272",
+   "page": "108308",
+   "article_number": "108308",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108308",
+   "oa_status": "cc",
+   "since": "2026-12-24"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108320",
+   "title": "Integrating generative artificial intelligence into programming education: A meta-analysis of effects on cognitive and affective outcomes",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Zhaorui",
+     "f": "Chen"
+    },
+    {
+     "g": "Yang",
+     "f": "Xi"
+    },
+    {
+     "g": "Jian",
+     "f": "Sun"
+    },
+    {
+     "g": "Haoyan",
+     "f": "Huang"
+    }
+   ],
+   "date": "2026-12-24",
+   "date_prec": "day",
+   "created": "2026-12-24",
+   "volume": "272",
+   "page": "108320",
+   "article_number": "108320",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108320",
+   "oa_status": "cc",
+   "since": "2026-12-24"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108355",
+   "title": "How to attract tourists to revisit cultural destinations: the role of the virtual influencer?",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Nguyen",
+     "f": "Le"
+    },
+    {
+     "g": "Huyen Thi Ngoc",
+     "f": "Le"
+    },
+    {
+     "g": "Ngoc Thi Bich",
+     "f": "Mai"
+    },
+    {
+     "g": "Nguyen The",
+     "f": "Huynh"
+    },
+    {
+     "g": "Ly Thi Bao",
+     "f": "Nguyen"
+    }
+   ],
+   "date": "2026-12-24",
+   "date_prec": "day",
+   "created": "2026-12-24",
+   "volume": "272",
+   "page": "108355",
+   "article_number": "108355",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108355",
+   "oa_status": "cc",
+   "since": "2026-12-24"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108356",
+   "title": "Your spotlight, my shadow: How employees' AI symbolization affects coworkers service performance and life well-being",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Wenjuan",
+     "f": "Mei"
+    },
+    {
+     "g": "Jinnan",
+     "f": "Wu"
+    },
+    {
+     "g": "Meilan",
+     "f": "Nong"
+    },
+    {
+     "g": "Fang",
+     "f": "Wang"
+    }
+   ],
+   "date": "2026-12-24",
+   "date_prec": "day",
+   "created": "2026-12-24",
+   "volume": "272",
+   "page": "108356",
+   "article_number": "108356",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108356",
+   "oa_status": "cc",
+   "since": "2026-12-24"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108367",
+   "title": "Migration-related stress and mental health outcomes in hospitalised migrant psychiatric patients: An observational study",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Eleonora",
+     "f": "Gambaro"
+    },
+    {
+     "g": "Arianna",
+     "f": "Platini"
+    },
+    {
+     "g": "Carla",
+     "f": "Gramaglia"
+    },
+    {
+     "g": "Luca",
+     "f": "del Gaudio"
+    },
+    {
+     "g": "Giacomo",
+     "f": "Stingo"
+    },
+    {
+     "g": "Daniela",
+     "f": "Ferrante"
+    },
+    {
+     "g": "Patrizia",
+     "f": "Zeppegno"
+    }
+   ],
+   "date": "2026-12-24",
+   "date_prec": "day",
+   "created": "2026-12-24",
+   "volume": "272",
+   "page": "108367",
+   "article_number": "108367",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108367",
+   "oa_status": "cc",
+   "since": "2026-12-24"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108382",
+   "title": "Identity development among adolescent descendants of transnational marriages: An exploratory study",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Junming",
+     "f": "Chen"
+    },
+    {
+     "g": "Rongrong",
+     "f": "Guo"
+    }
+   ],
+   "date": "2026-12-24",
+   "date_prec": "day",
+   "created": "2026-12-24",
+   "volume": "272",
+   "page": "108382",
+   "article_number": "108382",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108382",
+   "oa_status": "cc",
+   "since": "2026-12-24"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108404",
+   "title": "Breadth, depth, and contact frequency: Social network properties as predictors of face recognition abilities in emerging adults",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Myles N.",
+     "f": "Arrington"
+    },
+    {
+     "g": "K. Suzanne",
+     "f": "Scherf"
+    }
+   ],
+   "date": "2026-12-24",
+   "date_prec": "day",
+   "created": "2026-12-24",
+   "volume": "272",
+   "page": "108404",
+   "article_number": "108404",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108404",
+   "oa_status": "cc",
+   "since": "2026-12-24"
   }
  ],
  "rejected": {
@@ -928,6 +1387,7 @@
   "10.1177/09567976261511008": "2026-12-22",
   "10.1177/10775595261458763": "2026-12-22",
   "10.1177/10775595261510982": "2026-12-18",
+  "10.1177/10775595261520625": "2026-12-23",
   "10.1177/15248380261497732": "2026-12-17",
   "10.1177/15248380261512786": "2026-12-23",
   "10.1177/17456916261505367": "2026-12-18",
@@ -1281,5 +1741,5 @@
   "10.5093/ejpalc2026a10": "2026-12-18",
   "10.56689/proceedings.v5i3.3338": "2026-12-14"
  },
- "last_success": "2026-12-24T06:45:40+09:00"
+ "last_success": "2026-12-24T11:33:45+09:00"
 }

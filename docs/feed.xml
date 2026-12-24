@@ -5,6 +5,15 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Beyond Fixed Windows for Behavioral Cues: Event-Driven Adaptive Multimodal Representation for Deception Detection</title>
+<link>https://doi.org/10.1145/3877232</link>
+<guid isPermaLink="false">10.1145/3877232</guid>
+<pubDate>Thu, 24 Dec 2026 11:33:45 +0900</pubDate>
+<description>ACM Transactions on Multimedia Computing, Communications, and Applications · Qiao, Hu, Zhu, Wang
+
+Existing automatic deception detection (ADD) predominantly relies on fixed-window paradigms for behavioral temporal feature extraction, a practice that fundamentally misaligns with the intrinsic dynamics of deceptive behavior. To overcome this limitation, we propose an Event-Driven Adaptive Representation framework that systematically addresses three core challenges: (1) Temporal fragmentation: The pronounced scale heterogeneity between fleeting facial micro-expressions and sustained limb movements causes rigid grids to fragment coherent semantic events. We resolve this by replacing heuristic …</description>
+</item>
+<item>
 <title>The history of an idea: The ‘ PEACE method’ of investigative interviewing</title>
 <link>https://doi.org/10.1111/lcrp.70083</link>
 <guid isPermaLink="false">10.1111/lcrp.70083</guid>
@@ -595,15 +604,5 @@ People are increasingly coming across climate change information on social media
 Journal of Interpersonal Violence · Saifi, Yammine, Kerbaj, Kabalan, Daoud, Akiki 외
 
 Sexual violence remains a profoundly underreported public health and human rights issue, especially in culturally conservative societies where stigma and institutional distrust persist. This cross-sectional study investigates the likelihood of reporting sexual assault among 642 Lebanese women aged 18 to 36 years and identifies the factors that influence disclosure. Participants completed an anonymous online survey collecting sociodemographic information as well as measures such as the Sexual Experiences Survey, the Distress Disclosure Scale, the Perception of Resistance Scale, the Rape Attribu…</description>
-</item>
-<item>
-<title>Independent Assessment of the Credibility of a Machine-Learning Model for Identifying Non-Credible Scholarly Journals is Required</title>
-<link>https://doi.org/10.64539/msts.v2i2.2026.601</link>
-<guid isPermaLink="false">10.64539/msts.v2i2.2026.601</guid>
-<pubDate>Sat, 05 Dec 2026 04:00:32 +0900</pubDate>
-<description>[한글 제목] 신뢰할 수 없는 학술지를 식별하기 위한 기계 학습 모델의 신빙성에 대한 독립적인 평가가 필요하다
-Methods in Science and Technology Studies · Teixeira da Silva
-
-The scientific community has interest in being able to differentiate a scholarly or academic journal from a non-scholarly one, even more so if the latter is hijacked or suspected to be predatory. Manual attempts to discern these two categories of journals have not been entirely successful for several years. The closest attempt to try and classify the “predatory” nature of open access journals was by Jeffrey Beall, but his original blacklists were discontinued in 2017. A study recently published in this journal used the Beall blacklists to develop a machine-learning model (DOI: 10.64539/msts.v2…</description>
 </item>
 </channel></rss>
