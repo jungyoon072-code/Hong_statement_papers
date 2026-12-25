@@ -2,152 +2,152 @@
  "journals": {
   "ejpalc": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 1
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 3
   },
   "lcp": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 1
   },
   "pcl": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 1
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 1
   },
   "bsl": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 2
   },
   "acp": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 5
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 2
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 1
   },
   "jipop": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 1
   },
   "tva": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 5
   },
   "can": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 6
   },
   "cm": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 3
   },
   "jiv": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 13
   },
   "jecp": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 4
   },
   "jcsa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 4
   },
   "acta": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 56
   },
   "front": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 180
   },
   "crpi": {
    "watermark": "2026-12-21",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 1
   },
   "jlsp": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 1
   },
   "jepa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 1
   },
   "mem": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 3
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 1
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 3
   },
   "pps": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 1
   },
   "psysci": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-25T11:30:29+09:00",
+   "last_ok": "2026-12-25T18:45:36+09:00",
    "fetched": 4
   }
  },
@@ -434,374 +434,6 @@
    "since": "2026-12-20"
   },
   {
-   "doi": "10.1016/j.chiabu.2026.108472",
-   "title": "Factors impacting the disclosure of harmful sexual behaviour between siblings: A qualitative systematic review of individual, family, and contextual influences",
-   "journal": "Child Abuse & Neglect",
-   "jid": "can",
-   "group": "child",
-   "authors": [
-    {
-     "g": "Hanan K.S.",
-     "f": "Khalaf"
-    },
-    {
-     "g": "Holly",
-     "f": "Smith"
-    },
-    {
-     "g": "Deborah",
-     "f": "Chinn"
-    },
-    {
-     "g": "Jeyda",
-     "f": "Ibrahim"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "184",
-   "page": "108472",
-   "article_number": "108472",
-   "oa_url": "https://doi.org/10.1016/j.chiabu.2026.108472",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.chiabu.2026.108487",
-   "title": "“Take the gift cards but be careful”: Trust, surveillance, and the experience of “support” for Black families navigating Ontario's child welfare system",
-   "journal": "Child Abuse & Neglect",
-   "jid": "can",
-   "group": "child",
-   "authors": [
-    {
-     "g": "Travonne",
-     "f": "Edwards",
-     "o": "0000-0001-6054-2774"
-    },
-    {
-     "g": "Andre",
-     "f": "Laylor"
-    },
-    {
-     "g": "Lakeisha",
-     "f": "Hartzenberg"
-    },
-    {
-     "g": "Sukayna",
-     "f": "Sabriye"
-    },
-    {
-     "g": "Bryn",
-     "f": "King"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "184",
-   "page": "108487",
-   "article_number": "108487",
-   "oa_url": "https://doi.org/10.1016/j.chiabu.2026.108487",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.chiabu.2026.108437",
-   "title": "A randomized waitlist control trial of the PRACTICE Course for Personal, Professional, and Organizational Well-being",
-   "journal": "Child Abuse & Neglect",
-   "jid": "can",
-   "group": "child",
-   "authors": [
-    {
-     "g": "Esther",
-     "f": "Deblinger",
-     "o": "0000-0003-1081-2961"
-    },
-    {
-     "g": "Elisabeth",
-     "f": "Pollio",
-     "o": "0009-0004-9308-5409"
-    },
-    {
-     "g": "Julie P.",
-     "f": "Harrison",
-     "o": "0000-0003-3903-1253"
-    },
-    {
-     "g": "Beth",
-     "f": "Cooper",
-     "o": "0000-0001-8655-1230"
-    },
-    {
-     "g": "Charalampos",
-     "f": "Papachristou",
-     "o": "0000-0001-7189-074X"
-    },
-    {
-     "g": "Nicole",
-     "f": "Schuler",
-     "o": "0009-0003-7647-9863"
-    },
-    {
-     "g": "Francesca L.",
-     "f": "Martelli",
-     "o": "0009-0005-9941-3351"
-    },
-    {
-     "g": "Robert A.",
-     "f": "Steer",
-     "o": "0000-0001-6499-6802"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "184",
-   "page": "108437",
-   "article_number": "108437",
-   "oa_url": "https://doi.org/10.1016/j.chiabu.2026.108437",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108386",
-   "title": "Temporal dynamics of local and global effects in distractor interference",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Fredrik",
-     "f": "Allenmark"
-    },
-    {
-     "g": "Hao",
-     "f": "Yu"
-    },
-    {
-     "g": "Zhuanghua",
-     "f": "Shi"
-    },
-    {
-     "g": "Hermann J.",
-     "f": "Müller"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108386",
-   "article_number": "108386",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108386",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108426",
-   "title": "Social media usage, affective experiences and mental health amongst young adults of Northern India",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Dhruv",
-     "f": "Aggarwal"
-    },
-    {
-     "g": "Ranya",
-     "f": "Kaurr"
-    },
-    {
-     "g": "Amanpreet",
-     "f": "Kaur"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108426",
-   "article_number": "108426",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108426",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108372",
-   "title": "Leveraging value co-production to facilitate attitude change in customers with pre-purchase cognitive dissonance: A case study of tattoo services",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Neslihan",
-     "f": "Paker",
-     "o": "0000-0001-8087-7758"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108372",
-   "article_number": "108372",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108372",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108374",
-   "title": "Comparative efficacy, acceptability, and long-term effects of different non-pharmacological interventions on executive function in children and adolescents with ADHD: A network meta-analysis",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Jingyi",
-     "f": "Zhou"
-    },
-    {
-     "g": "Yifan",
-     "f": "Zhang"
-    },
-    {
-     "g": "Xin",
-     "f": "Wang"
-    },
-    {
-     "g": "Fan",
-     "f": "Zhang"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108374",
-   "article_number": "108374",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108374",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108406",
-   "title": "Body appreciation, supplement beliefs, and social appearance anxiety: A conditional process model in recreational fitness-center users",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Murat",
-     "f": "Uygurtaş",
-     "o": "0000-0001-6479-4194"
-    },
-    {
-     "g": "Nurettin Göksu",
-     "f": "Çini",
-     "o": "0000-0001-8966-9285"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108406",
-   "article_number": "108406",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108406",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108302",
-   "title": "The scent of a sound, shape, or shade: Crossmodal correspondences in olfactory perception and training",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Ragnhild",
-     "f": "Eg"
-    },
-    {
-     "g": "Ulla",
-     "f": "Kidmose"
-    },
-    {
-     "g": "Hanne Bak",
-     "f": "Jensen"
-    },
-    {
-     "g": "María",
-     "f": "Lorente Lamas"
-    },
-    {
-     "g": "Elena",
-     "f": "Martínez García"
-    },
-    {
-     "g": "Christelle",
-     "f": "Porcherot-Lassallette"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108302",
-   "article_number": "108302",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108302",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108392",
-   "title": "Depressive symptoms and related factors in nursing students: A descriptive cross-sectional study",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Mohammad Reza",
-     "f": "Saleminejad"
-    },
-    {
-     "g": "Masoumeh",
-     "f": "Jafarzadeh"
-    },
-    {
-     "g": "Fatemeh Jafari",
-     "f": "Pour"
-    },
-    {
-     "g": "Seyed Moein Sharif",
-     "f": "Hashemi"
-    },
-    {
-     "g": "Fatemeh",
-     "f": "Hasani"
-    },
-    {
-     "g": "Mehrnaz",
-     "f": "Ardaneh"
-    },
-    {
-     "g": "Amirali",
-     "f": "Amraie"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108392",
-   "article_number": "108392",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108392",
-   "oa_status": "cc",
-   "since": "2026-12-24"
-  },
-  {
    "doi": "10.1016/j.jecp.2026.106734",
    "title": "The home spatial environment and its relation to spatial skills for Chinese kindergarteners",
    "journal": "Journal of Experimental Child Psychology",
@@ -823,111 +455,6 @@
    "volume": "276",
    "page": "106734",
    "article_number": "106734",
-   "since": "2026-12-25"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108396",
-   "title": "Who looks forward to, attends, and finds meaning in the workplace holiday party?",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Hannes",
-     "f": "Zacher",
-     "o": "0000-0001-6336-2947"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108396",
-   "article_number": "108396",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108396",
-   "oa_status": "cc",
-   "since": "2026-12-25"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108400",
-   "title": "Digital competence, agency, and representational authority in later life: Media representations of older adults in China Daily",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Hui",
-     "f": "Li",
-     "o": "0000-0002-2276-5034"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108400",
-   "article_number": "108400",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108400",
-   "oa_status": "cc",
-   "since": "2026-12-25"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108412",
-   "title": "Psychological and cognitive antecedents of generative AI dependency: The moderating roles of efficiency and interaction motivations",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Jieun",
-     "f": "Kim"
-    },
-    {
-     "g": "Junghwan",
-     "f": "Kim"
-    },
-    {
-     "g": "Min Sung",
-     "f": "Kim"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "volume": "272",
-   "page": "108412",
-   "article_number": "108412",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108412",
-   "oa_status": "cc",
-   "since": "2026-12-25"
-  },
-  {
-   "doi": "10.1080/09658211.2026.2782761",
-   "title": "From open autobiographical memories to future resolutions: the role of regret and emotional closure",
-   "journal": "Memory",
-   "jid": "mem",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Sezin",
-     "f": "Öner",
-     "a": "Kadir Has University"
-    },
-    {
-     "g": "Ceren",
-     "f": "Dönerkayalı",
-     "a": "Kadir Has University"
-    },
-    {
-     "g": "Sami",
-     "f": "Gülgöz",
-     "a": "Koç University"
-    }
-   ],
-   "date": "2026-12-24",
-   "date_prec": "day",
-   "created": "2026-12-24",
-   "page": "1-20",
    "since": "2026-12-25"
   }
  ],
@@ -955,6 +482,7 @@
   "10.1016/j.actpsy.2026.108293": "2026-12-15",
   "10.1016/j.actpsy.2026.108295": "2026-12-16",
   "10.1016/j.actpsy.2026.108298": "2026-12-22",
+  "10.1016/j.actpsy.2026.108302": "2026-12-24",
   "10.1016/j.actpsy.2026.108305": "2026-12-16",
   "10.1016/j.actpsy.2026.108306": "2026-12-22",
   "10.1016/j.actpsy.2026.108307": "2026-12-21",
@@ -1009,7 +537,9 @@
   "10.1016/j.actpsy.2026.108367": "2026-12-24",
   "10.1016/j.actpsy.2026.108369": "2026-12-17",
   "10.1016/j.actpsy.2026.108370": "2026-12-21",
+  "10.1016/j.actpsy.2026.108372": "2026-12-24",
   "10.1016/j.actpsy.2026.108373": "2026-12-22",
+  "10.1016/j.actpsy.2026.108374": "2026-12-24",
   "10.1016/j.actpsy.2026.108375": "2026-12-22",
   "10.1016/j.actpsy.2026.108378": "2026-12-22",
   "10.1016/j.actpsy.2026.108379": "2026-12-22",
@@ -1017,19 +547,27 @@
   "10.1016/j.actpsy.2026.108381": "2026-12-21",
   "10.1016/j.actpsy.2026.108382": "2026-12-24",
   "10.1016/j.actpsy.2026.108384": "2026-12-20",
+  "10.1016/j.actpsy.2026.108386": "2026-12-24",
   "10.1016/j.actpsy.2026.108387": "2026-12-22",
   "10.1016/j.actpsy.2026.108388": "2026-12-22",
   "10.1016/j.actpsy.2026.108389": "2026-12-22",
   "10.1016/j.actpsy.2026.108391": "2026-12-22",
+  "10.1016/j.actpsy.2026.108392": "2026-12-24",
+  "10.1016/j.actpsy.2026.108396": "2026-12-24",
   "10.1016/j.actpsy.2026.108397": "2026-12-22",
   "10.1016/j.actpsy.2026.108399": "2026-12-23",
+  "10.1016/j.actpsy.2026.108400": "2026-12-24",
   "10.1016/j.actpsy.2026.108401": "2026-12-23",
   "10.1016/j.actpsy.2026.108402": "2026-12-23",
   "10.1016/j.actpsy.2026.108403": "2026-12-23",
   "10.1016/j.actpsy.2026.108404": "2026-12-24",
   "10.1016/j.actpsy.2026.108405": "2026-12-23",
+  "10.1016/j.actpsy.2026.108406": "2026-12-24",
   "10.1016/j.actpsy.2026.108409": "2026-12-23",
   "10.1016/j.actpsy.2026.108411": "2026-12-23",
+  "10.1016/j.actpsy.2026.108412": "2026-12-24",
+  "10.1016/j.actpsy.2026.108426": "2026-12-24",
+  "10.1016/j.chiabu.2026.108437": "2026-12-24",
   "10.1016/j.chiabu.2026.108455": "2026-12-19",
   "10.1016/j.chiabu.2026.108465": "2026-12-16",
   "10.1016/j.chiabu.2026.108466": "2026-12-22",
@@ -1038,7 +576,9 @@
   "10.1016/j.chiabu.2026.108469": "2026-12-16",
   "10.1016/j.chiabu.2026.108470": "2026-12-18",
   "10.1016/j.chiabu.2026.108471": "2026-12-23",
+  "10.1016/j.chiabu.2026.108472": "2026-12-24",
   "10.1016/j.chiabu.2026.108473": "2026-12-22",
+  "10.1016/j.chiabu.2026.108487": "2026-12-24",
   "10.1016/j.jecp.2026.106725": "2026-12-18",
   "10.1016/j.jecp.2026.106726": "2026-12-18",
   "10.1016/j.jecp.2026.106727": "2026-12-17",
@@ -1051,6 +591,7 @@
   "10.1037/xap0000596": "2026-12-17",
   "10.1080/09658211.2026.2775434": "2026-12-23",
   "10.1080/09658211.2026.2781947": "2026-12-22",
+  "10.1080/09658211.2026.2782761": "2026-12-24",
   "10.1080/10538712.2026.2779780": "2026-12-17",
   "10.1111/lcrp.70072": "2026-12-16",
   "10.1111/psyp.70488": "2026-12-19",
@@ -1445,5 +986,5 @@
   "10.3389/fpsyg.2026.2079130": "2026-12-24",
   "10.5093/ejpalc2026a10": "2026-12-18"
  },
- "last_success": "2026-12-25T11:30:29+09:00"
+ "last_success": "2026-12-25T18:45:36+09:00"
 }
