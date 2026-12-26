@@ -2,152 +2,152 @@
  "journals": {
   "ejpalc": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 1
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 3
   },
   "lcp": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 1
   },
   "pcl": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 1
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 1
   },
   "bsl": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 2
   },
   "acp": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 5
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 2
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 1
   },
   "jipop": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 1
   },
   "tva": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 5
   },
   "can": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 6
   },
   "cm": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 3
   },
   "jiv": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 13
   },
   "jecp": {
    "watermark": "2026-12-25",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 4
   },
   "jcsa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 4
   },
   "acta": {
-   "watermark": "2026-12-25",
-   "last_ok": "2026-12-26T11:17:48+09:00",
-   "fetched": 51
+   "watermark": "2026-12-26",
+   "last_ok": "2026-12-26T18:45:41+09:00",
+   "fetched": 53
   },
   "front": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 180
   },
   "crpi": {
    "watermark": "2026-12-21",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 1
   },
   "jlsp": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 1
   },
   "jepa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 1
   },
   "mem": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 3
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 1
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 3
   },
   "pps": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 1
   },
   "psysci": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-26T11:17:48+09:00",
+   "last_ok": "2026-12-26T18:45:41+09:00",
    "fetched": 4
   }
  },
@@ -434,77 +434,56 @@
    "since": "2026-12-20"
   },
   {
-   "doi": "10.1016/j.jecp.2026.106733",
-   "title": "Children infer strength from dangerous behavior by age 6: Evidence from Japan",
-   "journal": "Journal of Experimental Child Psychology",
-   "jid": "jecp",
-   "group": "child",
-   "authors": [
-    {
-     "g": "Akira",
-     "f": "Ono",
-     "o": "0009-0005-7572-1560"
-    },
-    {
-     "g": "Ryuji",
-     "f": "Oguni",
-     "o": "0000-0002-5869-547X"
-    },
-    {
-     "g": "Xianwei",
-     "f": "Meng",
-     "o": "0000-0002-7873-7518"
-    }
-   ],
-   "date": "2026-12-25",
-   "date_prec": "day",
-   "created": "2026-12-25",
-   "volume": "276",
-   "page": "106733",
-   "article_number": "106733",
-   "oa_url": "https://doi.org/10.1016/j.jecp.2026.106733",
-   "oa_status": "cc",
-   "since": "2026-12-26"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108256",
-   "title": "Effects of script, paper, and Japanese enculturation on aesthetic judgments of Japanese calligraphy",
+   "doi": "10.1016/j.actpsy.2026.108383",
+   "title": "Teacher agency and educational transformation: A phenomenological study in a developing country context",
    "journal": "Acta Psychologica",
    "jid": "acta",
    "group": "adjacent",
    "authors": [
     {
-     "g": "Michael",
-     "f": "Sprengel"
+     "g": "Emine Akkaş",
+     "f": "Baysal",
+     "o": "0000-0002-5711-0847"
     },
     {
-     "g": "Valentin",
-     "f": "Wagner"
-    },
-    {
-     "g": "Uta",
-     "f": "Lauer"
-    },
-    {
-     "g": "Jimpei",
-     "f": "Hitsuwari"
-    },
-    {
-     "g": "Jörg B.",
-     "f": "Quenzer"
-    },
-    {
-     "g": "Thomas",
-     "f": "Jacobsen"
+     "g": "Gurbuz",
+     "f": "Ocak",
+     "o": "0000-0001-8568-0364"
     }
    ],
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "date_prec": "day",
-   "created": "2026-12-25",
+   "created": "2026-12-26",
    "volume": "272",
-   "page": "108256",
-   "article_number": "108256",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108256",
+   "page": "108383",
+   "article_number": "108383",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108383",
+   "oa_status": "cc",
+   "since": "2026-12-26"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108408",
+   "title": "An investigation on the beliefs behind problematic cannabis use: Development and preliminary validation of two measures of cannabis -related metacognitions",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Steven",
+     "f": "Love"
+    },
+    {
+     "g": "Kerry",
+     "f": "Armstrong"
+    }
+   ],
+   "date": "2026-12-26",
+   "date_prec": "day",
+   "created": "2026-12-26",
+   "volume": "272",
+   "page": "108408",
+   "article_number": "108408",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108408",
    "oa_status": "cc",
    "since": "2026-12-26"
   }
@@ -522,6 +501,7 @@
   "10.1016/j.actpsy.2026.108170": "2026-12-20",
   "10.1016/j.actpsy.2026.108200": "2026-12-22",
   "10.1016/j.actpsy.2026.108202": "2026-12-18",
+  "10.1016/j.actpsy.2026.108256": "2026-12-25",
   "10.1016/j.actpsy.2026.108261": "2026-12-23",
   "10.1016/j.actpsy.2026.108264": "2026-12-19",
   "10.1016/j.actpsy.2026.108265": "2026-12-23",
@@ -633,6 +613,7 @@
   "10.1016/j.jecp.2026.106730": "2026-12-22",
   "10.1016/j.jecp.2026.106731": "2026-12-21",
   "10.1016/j.jecp.2026.106732": "2026-12-19",
+  "10.1016/j.jecp.2026.106733": "2026-12-25",
   "10.1016/j.jecp.2026.106734": "2026-12-24",
   "10.1016/j.jmbbm.2026.107769": "2026-12-19",
   "10.1037/xap0000596": "2026-12-17",
@@ -1013,5 +994,5 @@
   "10.3389/fpsyg.2026.2079130": "2026-12-24",
   "10.5093/ejpalc2026a10": "2026-12-18"
  },
- "last_success": "2026-12-26T11:17:48+09:00"
+ "last_success": "2026-12-26T18:45:41+09:00"
 }
