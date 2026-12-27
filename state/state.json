@@ -2,152 +2,152 @@
  "journals": {
   "ejpalc": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 1
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 3
   },
   "lcp": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 1
   },
   "pcl": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 1
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 1
   },
   "bsl": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 2
   },
   "acp": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 5
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-27T10:28:00+09:00",
-   "fetched": 13
+   "last_ok": "2026-12-27T18:45:39+09:00",
+   "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 2
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 1
   },
   "jipop": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 1
   },
   "tva": {
    "watermark": "2026-12-26",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 6
   },
   "can": {
-   "watermark": "2026-12-24",
-   "last_ok": "2026-12-27T10:28:00+09:00",
-   "fetched": 6
+   "watermark": "2026-12-27",
+   "last_ok": "2026-12-27T18:45:39+09:00",
+   "fetched": 7
   },
   "cm": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 3
   },
   "jiv": {
    "watermark": "2026-12-26",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 15
   },
   "jecp": {
    "watermark": "2026-12-25",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 4
   },
   "jcsa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 4
   },
   "acta": {
-   "watermark": "2026-12-26",
-   "last_ok": "2026-12-27T10:28:00+09:00",
-   "fetched": 35
+   "watermark": "2026-12-27",
+   "last_ok": "2026-12-27T18:45:39+09:00",
+   "fetched": 36
   },
   "front": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 180
   },
   "crpi": {
    "watermark": "2026-12-21",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 1
   },
   "jlsp": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 1
   },
   "jepa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 1
   },
   "mem": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 3
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 1
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 3
   },
   "pps": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 1
   },
   "psysci": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-27T10:28:00+09:00",
+   "last_ok": "2026-12-27T18:45:39+09:00",
    "fetched": 4
   }
  },
@@ -383,85 +383,47 @@
    "since": "2026-12-20"
   },
   {
-   "doi": "10.1016/j.actpsy.2026.108383",
-   "title": "Teacher agency and educational transformation: A phenomenological study in a developing country context",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
+   "doi": "10.1016/j.chiabu.2026.108497",
+   "title": "Child sexual victimization and anger among adolescents during peer interactions: A virtual reality study",
+   "journal": "Child Abuse & Neglect",
+   "jid": "can",
+   "group": "child",
    "authors": [
     {
-     "g": "Emine Akkaş",
-     "f": "Baysal",
-     "o": "0000-0002-5711-0847"
+     "g": "Ernest N.",
+     "f": "Jouriles"
     },
     {
-     "g": "Gurbuz",
-     "f": "Ocak",
-     "o": "0000-0001-8568-0364"
-    }
-   ],
-   "date": "2026-12-26",
-   "date_prec": "day",
-   "created": "2026-12-26",
-   "volume": "272",
-   "page": "108383",
-   "article_number": "108383",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108383",
-   "oa_status": "cc",
-   "since": "2026-12-26"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108408",
-   "title": "An investigation on the beliefs behind problematic cannabis use: Development and preliminary validation of two measures of cannabis -related metacognitions",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Steven",
-     "f": "Love"
+     "g": "Julia P.",
+     "f": "Griffin"
     },
     {
-     "g": "Kerry",
-     "f": "Armstrong"
-    }
-   ],
-   "date": "2026-12-26",
-   "date_prec": "day",
-   "created": "2026-12-26",
-   "volume": "272",
-   "page": "108408",
-   "article_number": "108408",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108408",
-   "oa_status": "cc",
-   "since": "2026-12-26"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108275",
-   "title": "Codevelopment of grit facets and life satisfaction in adolescence: Disentangling between- and within-person dynamics",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Yena",
-     "f": "Kyeong",
-     "o": "0000-0002-9740-6941"
+     "g": "Jamie",
+     "f": "Nguyen"
     },
     {
-     "g": "Sun-Young",
-     "f": "Park",
-     "o": "0009-0004-8144-7812"
+     "g": "Katherine A.",
+     "f": "Merchant"
+    },
+    {
+     "g": "Valerie A.",
+     "f": "Simon"
+    },
+    {
+     "g": "Renee",
+     "f": "McDonald"
+    },
+    {
+     "g": "David",
+     "f": "Rosenfield"
     }
    ],
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "date_prec": "day",
-   "created": "2026-12-26",
-   "volume": "272",
-   "page": "108275",
-   "article_number": "108275",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108275",
-   "oa_status": "cc",
+   "created": "2026-12-27",
+   "volume": "184",
+   "page": "108497",
+   "article_number": "108497",
    "since": "2026-12-27"
   }
  ],
@@ -479,6 +441,7 @@
   "10.1016/j.actpsy.2026.108261": "2026-12-23",
   "10.1016/j.actpsy.2026.108264": "2026-12-19",
   "10.1016/j.actpsy.2026.108265": "2026-12-23",
+  "10.1016/j.actpsy.2026.108275": "2026-12-26",
   "10.1016/j.actpsy.2026.108284": "2026-12-19",
   "10.1016/j.actpsy.2026.108298": "2026-12-22",
   "10.1016/j.actpsy.2026.108302": "2026-12-24",
@@ -534,6 +497,7 @@
   "10.1016/j.actpsy.2026.108380": "2026-12-22",
   "10.1016/j.actpsy.2026.108381": "2026-12-21",
   "10.1016/j.actpsy.2026.108382": "2026-12-24",
+  "10.1016/j.actpsy.2026.108383": "2026-12-26",
   "10.1016/j.actpsy.2026.108384": "2026-12-20",
   "10.1016/j.actpsy.2026.108386": "2026-12-24",
   "10.1016/j.actpsy.2026.108387": "2026-12-22",
@@ -551,6 +515,7 @@
   "10.1016/j.actpsy.2026.108404": "2026-12-24",
   "10.1016/j.actpsy.2026.108405": "2026-12-23",
   "10.1016/j.actpsy.2026.108406": "2026-12-24",
+  "10.1016/j.actpsy.2026.108408": "2026-12-26",
   "10.1016/j.actpsy.2026.108409": "2026-12-23",
   "10.1016/j.actpsy.2026.108411": "2026-12-23",
   "10.1016/j.actpsy.2026.108412": "2026-12-24",
@@ -883,5 +848,5 @@
   "10.3389/fpsyg.2026.2079130": "2026-12-24",
   "10.5093/ejpalc2026a10": "2026-12-18"
  },
- "last_success": "2026-12-27T10:28:00+09:00"
+ "last_success": "2026-12-27T18:45:39+09:00"
 }
