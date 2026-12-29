@@ -5,6 +5,15 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>A Methodological Innovation for Deception Detection:: Verified Results in a Criminal Case Using a CQT/DoD Protocol</title>
+<link>https://doi.org/10.31749/2380-0550-ep2026-2-04</link>
+<guid isPermaLink="false">10.31749/2380-0550-ep2026-2-04</guid>
+<pubDate>Wed, 30 Dec 2026 06:45:43 +0900</pubDate>
+<description>European Polygraph · Palmatier, Barry
+
+Despite decades of research, the scientific validity of polygraph deception detection remains elusive, largely due to a scarcity of outcome-verified field studies. This paper presents a methodological innovation detailing a novel dual-paradigm polygraph protocol that integrates the traditional Comparison Question Test (CQT) with a field-adapted variant of a Differentiation of Deception (DoD) paradigm. While academic literature suggests the DoD paradigm offers superior methodological rigor for understanding deception, it previously lacked empirical validation in applied settings. To evaluate th…</description>
+</item>
+<item>
 <title>Beyond Public Perceptions: Examining Rape Myth Acceptance, Sexual Prejudice, and Propensity for Sexual Aggression Toward Heterosexual, Gay, and Bisexual Male Victims</title>
 <link>https://doi.org/10.1177/08862605261514482</link>
 <guid isPermaLink="false">10.1177/08862605261514482</guid>
@@ -581,15 +590,5 @@ Child abuse can have serious consequences for children’s health and well-being
 <pubDate>Wed, 09 Dec 2026 18:45:38 +0900</pubDate>
 <description>[한글 제목] 아동 성학대 혐의의 신빙성은 이혼 및 양육권 분쟁과 무관하다
 Psychiatric News · </description>
-</item>
-<item>
-<title>AI INTERVIEWER: A RESUME-GROUNDED MOCK INTERVIEW PLATFORM WITH LLM-BASED ANSWER EVALUATION</title>
-<link>https://doi.org/10.55248/gengpi.07.1226.40050</link>
-<guid isPermaLink="false">10.55248/gengpi.07.1226.40050</guid>
-<pubDate>Wed, 09 Dec 2026 15:42:57 +0900</pubDate>
-<description>[한글 제목] AI 면담자: 이력서 기반의 모의 면접 플랫폼 및 LLM 기반 답변 평가 시스템
-International Journal of Research Publication and Reviews · Kumar, Ahamed
-
-Candidates preparing for job interviews rarely get realistic, personalised practice with immediate feedback, and generic question banks ignore what a resume actually says. This paper presents AI Interviewer, an academic full-stack web application in which a candidate enters a target role and a resume, answers a sequence of questions generated from that resume, receives a score and written feedback for every answer, and reads an overall report. The application integrates a React 18 and Vite front-end, a FastAPI service, a MongoDB database accessed through the Motor driver, and a large language …</description>
 </item>
 </channel></rss>
