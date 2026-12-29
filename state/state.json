@@ -2,152 +2,152 @@
  "journals": {
   "ejpalc": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 1
   },
   "lhb": {
    "watermark": "2026-11-23",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 2
   },
   "jarmc": {
    "watermark": "2026-12-10",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 3
   },
   "lcp": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 1
   },
   "pcl": {
-   "watermark": "2026-12-14",
-   "last_ok": "2026-12-29T13:12:43+09:00",
-   "fetched": 1
+   "watermark": "2026-12-29",
+   "last_ok": "2026-12-29T18:45:40+09:00",
+   "fetched": 2
   },
   "apj": {
    "watermark": "2026-11-25",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 1
   },
   "bsl": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 2
   },
   "acp": {
    "watermark": "2026-12-23",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 5
   },
   "ppl": {
    "watermark": "2026-10-28",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 14
   },
   "jpcp": {
    "watermark": "2026-12-16",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 2
   },
   "pppl": {
    "watermark": "2026-11-30",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 1
   },
   "jipop": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 1
   },
   "tva": {
    "watermark": "2026-12-28",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 2
   },
   "can": {
    "watermark": "2026-12-28",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 3
   },
   "cm": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 3
   },
   "jiv": {
    "watermark": "2026-12-28",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 3
   },
   "jecp": {
    "watermark": "2026-12-25",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 4
   },
   "jcsa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 4
   },
   "acta": {
    "watermark": "2026-12-29",
-   "last_ok": "2026-12-29T13:12:43+09:00",
-   "fetched": 18
+   "last_ok": "2026-12-29T18:45:40+09:00",
+   "fetched": 19
   },
   "front": {
    "watermark": "2026-12-28",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 37
   },
   "crpi": {
    "watermark": "2026-12-21",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 1
   },
   "jlsp": {
    "watermark": "2026-12-19",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 1
   },
   "jepa": {
    "watermark": "2026-12-17",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 1
   },
   "cjb": {
    "watermark": "2026-12-07",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 1
   },
   "mem": {
    "watermark": "2026-12-24",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 3
   },
   "jnb": {
    "watermark": "2026-12-02",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 1
   },
   "psybul": {
    "watermark": "2026-12-14",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 1
   },
   "pspi": {
    "watermark": "2026-06-04",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 3
   },
   "pps": {
    "watermark": "2026-12-18",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 1
   },
   "psysci": {
    "watermark": "2026-12-22",
-   "last_ok": "2026-12-29T13:12:43+09:00",
+   "last_ok": "2026-12-29T18:45:40+09:00",
    "fetched": 4
   }
  },
@@ -383,172 +383,6 @@
    "since": "2026-12-20"
   },
   {
-   "doi": "10.1016/j.chiabu.2026.108488",
-   "title": "Tell Nicole: Engaging child survivors of domestic abuse to inform the government response to their support needs",
-   "journal": "Child Abuse & Neglect",
-   "jid": "can",
-   "group": "child",
-   "authors": [
-    {
-     "g": "Nicola",
-     "f": "McConnell"
-    },
-    {
-     "g": "Jacqueline",
-     "f": "Gilbank"
-    },
-    {
-     "g": "Kerrie",
-     "f": "Fawcett"
-    }
-   ],
-   "date": "2026-12-28",
-   "date_prec": "day",
-   "created": "2026-12-28",
-   "volume": "184",
-   "page": "108488",
-   "article_number": "108488",
-   "oa_url": "https://doi.org/10.1016/j.chiabu.2026.108488",
-   "oa_status": "cc",
-   "since": "2026-12-28"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108352",
-   "title": "Hand–foot coordination timing and stepping accuracy under sequential and random ball delivery in younger and older adults during table tennis",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Kyungwan",
-     "f": "Kim",
-     "o": "0000-0002-8662-8602"
-    },
-    {
-     "g": "Nicolas",
-     "f": "Rebouskos"
-    },
-    {
-     "g": "Timo",
-     "f": "Klein-Soetebier",
-     "o": "0000-0001-5515-9439"
-    },
-    {
-     "g": "Wiebren",
-     "f": "Zijlstra",
-     "o": "0000-0002-3038-1575"
-    }
-   ],
-   "date": "2026-12-28",
-   "date_prec": "day",
-   "created": "2026-12-28",
-   "volume": "272",
-   "page": "108352",
-   "article_number": "108352",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108352",
-   "oa_status": "cc",
-   "since": "2026-12-28"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108427",
-   "title": "Serious for cash: How incentives reduce “don't know” responses and boost accuracy",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Asako",
-     "f": "Miura"
-    },
-    {
-     "g": "Tetsuro",
-     "f": "Kobayashi"
-    }
-   ],
-   "date": "2026-12-28",
-   "date_prec": "day",
-   "created": "2026-12-28",
-   "volume": "272",
-   "page": "108427",
-   "article_number": "108427",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108427",
-   "oa_status": "cc",
-   "since": "2026-12-28"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108394",
-   "title": "Exploring how university students use an evidence-based integrated practice model to learn quantitative research methods",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Deqiao",
-     "f": "Zhao"
-    },
-    {
-     "g": "Robin",
-     "f": "Averill"
-    },
-    {
-     "g": "Linda",
-     "f": "Bonne"
-    }
-   ],
-   "date": "2026-12-28",
-   "date_prec": "day",
-   "created": "2026-12-28",
-   "volume": "272",
-   "page": "108394",
-   "article_number": "108394",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108394",
-   "oa_status": "cc",
-   "since": "2026-12-28"
-  },
-  {
-   "doi": "10.2196/110419",
-   "title": "Personal Statement Topics, Sentiment, and Admissions Outcomes in Osteopathic Medical School Applicants: Retrospective Cohort Study Using Natural Language Processing (Preprint)",
-   "journal": "JMIR Medical Education",
-   "jid": "other",
-   "group": "other",
-   "authors": [
-    {
-     "g": "Aaron",
-     "f": "Olsen",
-     "o": "0000-0003-0679-8634"
-    },
-    {
-     "g": "Joshua",
-     "f": "Junge",
-     "o": "0000-0001-8613-9529"
-    },
-    {
-     "g": "Gregory",
-     "f": "Booth",
-     "o": "0000-0001-7825-6290"
-    },
-    {
-     "g": "George",
-     "f": "Balazs",
-     "o": "0000-0003-2822-2986"
-    },
-    {
-     "g": "Gevork",
-     "f": "Harootunian",
-     "o": "0000-0003-4074-4146"
-    },
-    {
-     "g": "Mark",
-     "f": "Speicher",
-     "o": "0000-0002-5273-8299"
-    }
-   ],
-   "date": "2026-08-25",
-   "date_prec": "day",
-   "created": "2026-12-28",
-   "since": "2026-12-28"
-  },
-  {
    "doi": "10.1016/j.chiabu.2026.108490",
    "title": "Words into action? A content analysis of government commitments to parent and caregiver support at the first Global Ministerial Conference on Ending Violence against Children",
    "journal": "Child Abuse & Neglect",
@@ -602,82 +436,8 @@
    "volume": "184",
    "page": "108490",
    "article_number": "108490",
-   "since": "2026-12-29"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108342",
-   "title": "Do we anticipate the position of an object differently when we cause its motion?",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Pierre-Adams",
-     "f": "Ouattara Oulé"
-    },
-    {
-     "g": "Elise",
-     "f": "Prigent"
-    },
-    {
-     "g": "Alexis",
-     "f": "Le Besnerais"
-    },
-    {
-     "g": "Jin",
-     "f": "Yang"
-    },
-    {
-     "g": "Ouriel",
-     "f": "Grynszpan"
-    }
-   ],
-   "date": "2026-12-28",
-   "date_prec": "day",
-   "created": "2026-12-28",
-   "volume": "272",
-   "page": "108342",
-   "article_number": "108342",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108342",
-   "oa_status": "cc",
-   "since": "2026-12-29"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108376",
-   "title": "Does blended learning work in K-12 science education? A multilevel meta-analysis",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Xiaoxu",
-     "f": "Lu",
-     "o": "0009-0003-9967-5795"
-    },
-    {
-     "g": "Jiaxin",
-     "f": "Chen",
-     "o": "0009-0008-8336-3275"
-    },
-    {
-     "g": "Luyue",
-     "f": "Li",
-     "o": "0009-0001-1964-9067"
-    },
-    {
-     "g": "Danhui",
-     "f": "Zhang",
-     "o": "0000-0001-9010-1304"
-    }
-   ],
-   "date": "2026-12-28",
-   "date_prec": "day",
-   "created": "2026-12-28",
-   "volume": "272",
-   "page": "108376",
-   "article_number": "108376",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108376",
-   "oa_status": "cc",
+   "oa_url": "https://doi.org/10.2139/ssrn.7691938",
+   "oa_status": "green",
    "since": "2026-12-29"
   },
   {
@@ -723,36 +483,6 @@
    "page": "108280",
    "article_number": "108280",
    "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108280",
-   "oa_status": "cc",
-   "since": "2026-12-29"
-  },
-  {
-   "doi": "10.1016/j.actpsy.2026.108377",
-   "title": "A 12-week fundamental movement skills training improves executive functions in Chinese preschoolers: A randomized controlled trial",
-   "journal": "Acta Psychologica",
-   "jid": "acta",
-   "group": "adjacent",
-   "authors": [
-    {
-     "g": "Ying",
-     "f": "Lu"
-    },
-    {
-     "g": "Jiafu",
-     "f": "Feng"
-    },
-    {
-     "g": "Jinming",
-     "f": "Xing"
-    }
-   ],
-   "date": "2026-12-29",
-   "date_prec": "day",
-   "created": "2026-12-29",
-   "volume": "272",
-   "page": "108377",
-   "article_number": "108377",
-   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108377",
    "oa_status": "cc",
    "since": "2026-12-29"
   },
@@ -902,6 +632,139 @@
    "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108447",
    "oa_status": "cc",
    "since": "2026-12-29"
+  },
+  {
+   "doi": "10.1080/1068316x.2026.2784981",
+   "title": "Unlocking parole board hearing interviews: a closer look at the questions asked",
+   "journal": "Psychology, Crime & Law",
+   "jid": "pcl",
+   "group": "core",
+   "authors": [
+    {
+     "g": "Kayley",
+     "f": "Kuizenga",
+     "o": "0009-0005-7233-1954",
+     "a": "Carleton University, Ottawa"
+    },
+    {
+     "g": "Heather L.",
+     "f": "Price",
+     "o": "0000-0001-6109-6198",
+     "a": "Thompson Rivers University, Kamloops"
+    },
+    {
+     "g": "Jessica",
+     "f": "Lundy",
+     "o": "0000-0002-3022-4617",
+     "a": "Carleton University, Ottawa"
+    },
+    {
+     "g": "Kirk",
+     "f": "Luther",
+     "o": "0000-0002-2067-9888",
+     "a": "Carleton University, Ottawa"
+    }
+   ],
+   "date": "2026-12-28",
+   "date_prec": "day",
+   "created": "2026-12-29",
+   "page": "1-13",
+   "since": "2026-12-29"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108414",
+   "title": "Developing a multidimensional scale to measure stress in nursing clinical teachers during pandemics",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Chien-Hui",
+     "f": "Pan"
+    },
+    {
+     "g": "Tzen-Yuh",
+     "f": "Chiang"
+    },
+    {
+     "g": "Hung-Chang",
+     "f": "Liao"
+    },
+    {
+     "g": "Ya-Huei",
+     "f": "Wang"
+    }
+   ],
+   "date": "2026-12-29",
+   "date_prec": "day",
+   "created": "2026-12-29",
+   "volume": "272",
+   "page": "108414",
+   "article_number": "108414",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108414",
+   "oa_status": "cc",
+   "since": "2026-12-29"
+  },
+  {
+   "doi": "10.1016/j.actpsy.2026.108424",
+   "title": "Expected or volunteered? Job satisfaction matters less for innovative work behaviour under perceived transformational leadership",
+   "journal": "Acta Psychologica",
+   "jid": "acta",
+   "group": "adjacent",
+   "authors": [
+    {
+     "g": "Tong",
+     "f": "Wang",
+     "o": "0009-0009-7123-7738"
+    },
+    {
+     "g": "Yoke Chin",
+     "f": "Kuah",
+     "o": "0000-0003-3016-5677"
+    },
+    {
+     "g": "Zi Wen Vivien",
+     "f": "Wong",
+     "o": "0000-0001-6362-3166"
+    },
+    {
+     "g": "Lai Soon",
+     "f": "Wong",
+     "o": "0000-0001-6393-0545"
+    }
+   ],
+   "date": "2026-12-29",
+   "date_prec": "day",
+   "created": "2026-12-29",
+   "volume": "272",
+   "page": "108424",
+   "article_number": "108424",
+   "oa_url": "https://doi.org/10.1016/j.actpsy.2026.108424",
+   "oa_status": "cc",
+   "since": "2026-12-29"
+  },
+  {
+   "doi": "10.6007/ijarbss/v16-i12/29565",
+   "title": "Developing and Validating a Qualitative Interview Protocol for Green Chemistry-STEM Module Evaluation in Secondary Science Education",
+   "journal": "International Journal of Academic Research in Business and Social Sciences",
+   "jid": "other",
+   "group": "other",
+   "authors": [
+    {
+     "g": "Wan Mazlina",
+     "f": "Wan Mehammud"
+    },
+    {
+     "g": "Nur Jahan",
+     "f": "Ahmad"
+    }
+   ],
+   "date": "2026-12-24",
+   "date_prec": "day",
+   "created": "2026-12-29",
+   "volume": "16",
+   "issue": "12",
+   "since": "2026-12-29"
   }
  ],
  "rejected": {
@@ -936,11 +799,13 @@
   "10.1016/j.actpsy.2026.108337": "2026-12-21",
   "10.1016/j.actpsy.2026.108339": "2026-12-19",
   "10.1016/j.actpsy.2026.108341": "2026-12-20",
+  "10.1016/j.actpsy.2026.108342": "2026-12-28",
   "10.1016/j.actpsy.2026.108343": "2026-12-21",
   "10.1016/j.actpsy.2026.108346": "2026-12-22",
   "10.1016/j.actpsy.2026.108347": "2026-12-22",
   "10.1016/j.actpsy.2026.108349": "2026-12-22",
   "10.1016/j.actpsy.2026.108351": "2026-12-19",
+  "10.1016/j.actpsy.2026.108352": "2026-12-28",
   "10.1016/j.actpsy.2026.108353": "2026-12-20",
   "10.1016/j.actpsy.2026.108354": "2026-12-22",
   "10.1016/j.actpsy.2026.108355": "2026-12-24",
@@ -959,6 +824,8 @@
   "10.1016/j.actpsy.2026.108373": "2026-12-22",
   "10.1016/j.actpsy.2026.108374": "2026-12-24",
   "10.1016/j.actpsy.2026.108375": "2026-12-22",
+  "10.1016/j.actpsy.2026.108376": "2026-12-28",
+  "10.1016/j.actpsy.2026.108377": "2026-12-29",
   "10.1016/j.actpsy.2026.108378": "2026-12-22",
   "10.1016/j.actpsy.2026.108379": "2026-12-22",
   "10.1016/j.actpsy.2026.108380": "2026-12-22",
@@ -973,6 +840,7 @@
   "10.1016/j.actpsy.2026.108390": "2026-12-27",
   "10.1016/j.actpsy.2026.108391": "2026-12-22",
   "10.1016/j.actpsy.2026.108392": "2026-12-24",
+  "10.1016/j.actpsy.2026.108394": "2026-12-28",
   "10.1016/j.actpsy.2026.108396": "2026-12-24",
   "10.1016/j.actpsy.2026.108397": "2026-12-22",
   "10.1016/j.actpsy.2026.108399": "2026-12-23",
@@ -988,6 +856,7 @@
   "10.1016/j.actpsy.2026.108411": "2026-12-23",
   "10.1016/j.actpsy.2026.108412": "2026-12-24",
   "10.1016/j.actpsy.2026.108426": "2026-12-24",
+  "10.1016/j.actpsy.2026.108427": "2026-12-28",
   "10.1016/j.chiabu.2026.108437": "2026-12-24",
   "10.1016/j.chiabu.2026.108455": "2026-12-19",
   "10.1016/j.chiabu.2026.108466": "2026-12-22",
@@ -995,6 +864,7 @@
   "10.1016/j.chiabu.2026.108472": "2026-12-24",
   "10.1016/j.chiabu.2026.108473": "2026-12-22",
   "10.1016/j.chiabu.2026.108487": "2026-12-24",
+  "10.1016/j.chiabu.2026.108488": "2026-12-28",
   "10.1016/j.chiabu.2026.108497": "2026-12-27",
   "10.1016/j.jecp.2026.106728": "2026-12-19",
   "10.1016/j.jecp.2026.106729": "2026-12-22",
@@ -1256,5 +1126,5 @@
   "10.3389/fpsyg.2026.2074386": "2026-12-28",
   "10.3389/fpsyg.2026.2079130": "2026-12-24"
  },
- "last_success": "2026-12-29T13:12:43+09:00"
+ "last_success": "2026-12-29T18:45:40+09:00"
 }

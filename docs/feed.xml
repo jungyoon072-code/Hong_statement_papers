@@ -5,6 +5,24 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>WHEN RATIOS MISLEAD: RETHINKING FINANCIAL STATEMENT ANALYSIS FOR SUBSCRIPTION-BASED COMPANIES</title>
+<link>https://doi.org/10.37602/ijrehc.2026.7613</link>
+<guid isPermaLink="false">10.37602/ijrehc.2026.7613</guid>
+<pubDate>Tue, 29 Dec 2026 18:45:40 +0900</pubDate>
+<description>INTERNATIONAL JOURNAL OF RESEARCH IN EDUCATION HUMANITIES AND COMMERCE · SUDHAKAR
+
+Recurring-revenue businesses now sit in almost every industry, yet most of the ratios taught in accounting courses and used in credit and equity analysis were designed for firms that sell a product once and collect cash soon after. This paper looks at what happens when those ratios are applied, unchanged, to subscription companies reporting under ASC 606 and IFRS 15. Drawing on the literature on revenue recognition, matching and intangible investment, it traces four distortions: deferred revenue that depresses liquidity ratios, receivable measures computed on the wrong base, operating margins …</description>
+</item>
+<item>
+<title>Personal Statement Topics, Sentiment, and Admissions Outcomes in Osteopathic Medical School Applicants: Retrospective Cohort Study Using Natural Language Processing (Preprint)</title>
+<link>https://doi.org/10.2196/110419</link>
+<guid isPermaLink="false">10.2196/110419</guid>
+<pubDate>Tue, 29 Dec 2026 18:45:40 +0900</pubDate>
+<description>JMIR Medical Education · Olsen, Junge, Booth, Balazs, Harootunian, Speicher
+
+BACKGROUND The use of personal statements in osteopathic medical school admissions varies widely. Thus, their contribution to holistic review remains unsettled. OBJECTIVE This study used natural language processing (NLP) to identify sentiment, topics, and structural features of personal statements used in osteopathic medical school admissions and to examine associations with admission and matriculation. METHODS A retrospective cohort study of deidentified American Association of Colleges of Osteopathic Medicine Application Service (AACOMAS) data from the 2022–2024 cycles was performed. Persona…</description>
+</item>
+<item>
 <title>Lay evaluation of forensic interview with child victims 司法面接に対する一般市民の評価: The role of child age</title>
 <link>https://doi.org/10.4992/pacjpa.90.0_724</link>
 <guid isPermaLink="false">10.4992/pacjpa.90.0_724</guid>
@@ -44,7 +62,9 @@
 <link>https://doi.org/10.4992/pacjpa.90.0_728</link>
 <guid isPermaLink="false">10.4992/pacjpa.90.0_728</guid>
 <pubDate>Mon, 28 Dec 2026 11:06:39 +0900</pubDate>
-<description>The Proceedings of the Annual Convention of the Japanese Psychological Association · Watanabe, Miyadera, Kuhara, Otsuka</description>
+<description>The Proceedings of the Annual Convention of the Japanese Psychological Association · Watanabe, Miyadera, Kuhara, Otsuka
+
+with children Semi-structured interviews with prosecutors who are experienced in conducting child forensic interviews</description>
 </item>
 <item>
 <title>The Jean-Michel Lambert Suicide Letter Case from a Forensic Linguistics Perspective</title>
@@ -564,25 +584,5 @@ Studies of autistic parenthood have consistently highlighted parents’ communic
 <description>GLOBAL: Education Language and Humanity Journal · Asbar, Samsudin, La Ode Rasmin
 
 The proliferation of digital technology has significantly increased text-based legal disputes, making document authentication and authorship identification critical in judicial proceedings. This study aims to investigate the degree of idiolect stability and stylometric variations within a student handwritten text corpus as an initial forensic linguistic baseline (TRL 1–3). A qualitative and quantitative descriptive approach was applied to 10 handwritten essay samples addressing public figure narratives. Physical data were digitized into high-resolution PDF format, transcribed verbatim, and ana…</description>
-</item>
-<item>
-<title>Using Virtual Reality to Improve Eyewitness Memory in Young and Older Adults</title>
-<link>https://doi.org/10.1016/j.chb.2026.109279</link>
-<guid isPermaLink="false">10.1016/j.chb.2026.109279</guid>
-<pubDate>Tue, 08 Dec 2026 08:48:16 +0900</pubDate>
-<description>[한글 제목] 가상 현실을 활용한 청년 및 노년층의 목격자 기억 향상
-Computers in Human Behavior · Ilg, Kaufmann, Schweinberger
-
-Many national police guidelines recommend instructing eyewitnesses to visualise the crime context (mental context reinstatement [CR]) to facilitate memory; yet, Mental-CR might be suboptimal for older adults due to age-related cognitive decline. Addressing this, we asked whether virtual reality context reinstatement (VR-CR) enhances free recall and lineup identification compared to Mental-CR in general and for older adults specifically compared to young adults. We tested VR-CR by presenting a 360° photograph of the crime scene against Mental-CR in 41 young (18-35) and 41 older adults (&gt;60). On…</description>
-</item>
-<item>
-<title>Virtual Avatar Platform with Real-Time Facial Capture and Voice Conversion for Forensic Interview Training</title>
-<link>https://doi.org/10.1109/access.2026.3761069</link>
-<guid isPermaLink="false">10.1109/access.2026.3761069</guid>
-<pubDate>Tue, 08 Dec 2026 06:45:36 +0900</pubDate>
-<description>[한글 제목] 법정면담 훈련을 위한 실시간 얼굴 캡처 및 음성 변환 기능을 갖춘 가상 아바타 플랫폼
-IEEE Access · Klopčič, Žnideršič, Pesek
-
-Forensic interviews with child victims of crime are among the most consequential procedures in any justice system: the quality of the interview directly governs both the protection of the child and the evidentiary value of the case. Traditional training relies on live role-play, which is logistically constrained, methodologically inconsistent, and lacks audiovisual authenticity, while existing virtual-reality (VR) solutions require specialized hardware and are financially and linguistically inaccessible for many national justice systems. We present Metka.ai, a digital training platform that co…</description>
 </item>
 </channel></rss>
