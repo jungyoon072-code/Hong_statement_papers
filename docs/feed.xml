@@ -5,6 +5,33 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Unlocking parole board hearing interviews: a closer look at the questions asked</title>
+<link>https://doi.org/10.1080/1068316x.2026.2784981</link>
+<guid isPermaLink="false">10.1080/1068316x.2026.2784981</guid>
+<pubDate>Wed, 30 Dec 2026 18:45:39 +0900</pubDate>
+<description>Psychology, Crime &amp; Law · Kuizenga, Price, Lundy, Luther
+
+Research on investigative interviewing has largely focused on pre-conviction settings (e.g. witness interviews, suspect interrogations), with less attention paid to post-conviction contexts such as parole hearings. While risk assessment is a necessary component of parole decision-making, pre-determined risk levels may also inadvertently influence the nature of the questioning during the hearing. We examined the types of questions that parole board officers asked as a function of the incarcerated individual’s pre-assessed risk level (low, moderate, high). We coded question types and conducted m…</description>
+</item>
+<item>
+<title>Developing and Validating a Qualitative Interview Protocol for Green Chemistry-STEM Module Evaluation in Secondary Science Education</title>
+<link>https://doi.org/10.6007/ijarbss/v16-i12/29565</link>
+<guid isPermaLink="false">10.6007/ijarbss/v16-i12/29565</guid>
+<pubDate>Wed, 30 Dec 2026 18:45:39 +0900</pubDate>
+<description>International Journal of Academic Research in Business and Social Sciences · Wan Mehammud, Ahmad
+
+The integration of green chemistry principles into STEM education provides opportunities to promote environmental sustainability in secondary science learning. However, evaluating students’ learning experiences requires an appropriate instrument to explore their perspectives on learning motivation, self-regulation, and green chemistry knowledge. This study aimed to develop and validate a qualitative interview protocol for evaluating the Green Chemistry-STEM Module among Form Four science students. A quantitative approach was employed, involving three experts in science education, sustainabilit…</description>
+</item>
+<item>
+<title>How Do Stroke Survivors Use and Evaluate Large Language Models for Health Information Seeking? A Task-Based Think-Aloud and Semi-Structured Interview Study (Preprint)</title>
+<link>https://doi.org/10.2196/110278</link>
+<guid isPermaLink="false">10.2196/110278</guid>
+<pubDate>Wed, 30 Dec 2026 18:45:39 +0900</pubDate>
+<description>Journal of Medical Internet Research · Li, Li, Wang, Zhao, Wang, Zhang 외
+
+BACKGROUND LLMs are increasingly being explored as new tools to support health information seeking. However, stroke survivors may face unique challenges when using digital health technologies due to stroke-related functional impairments. Understanding how stroke survivors interact with LLM systems and adapt AI-generated information to their own health contexts is important for developing more inclusive and patient-centered AI health tools. OBJECTIVE To explore how stroke survivors adaptively use large language models (LLMs) for health information seeking and how they understand and apply AI-ge…</description>
+</item>
+<item>
 <title>Forensic stance profiling: A corpus-assisted protocol for epistemic and evaluative language in trial records, with implications for credibility judgements</title>
 <link>https://doi.org/10.1016/j.actpsy.2026.108432</link>
 <guid isPermaLink="false">10.1016/j.actpsy.2026.108432</guid>
@@ -555,41 +582,5 @@ Engineering Applications of Artificial Intelligence · Önden</description>
 SISTEMASI · Alsaffar
 
 The Real-Life Trial dataset (121 courtroom clips, 56 speakers) is the standard benchmark for high-stakes deception detection, and audio-based classifiers trained on it report accuracies of 75–96%. This study tests whether such results reflect deception or the speaker and the recording. Every clip was annotated with an anonymised speaker identity and perceived gender, validated against a neural speaker-verification model (AUC 0.988). Four acoustic representations (47 prosodic and spectral features, eGeMAPS, ComParE-2016 and a pretrained speaker embedding) were evaluated with nested cross-valida…</description>
-</item>
-<item>
-<title>Artificially influenced? External veracity judgements bias deception detection</title>
-<link>https://doi.org/10.1111/lcrp.70077</link>
-<guid isPermaLink="false">10.1111/lcrp.70077</guid>
-<pubDate>Thu, 10 Dec 2026 18:45:38 +0900</pubDate>
-<description>[한글 제목] 인위적인 영향? 외부적 진실성 판단이 거짓말 탐지에 편향을 일으킨다
-Legal and Criminological Psychology · Cash, Russell, Lauren, Bollinger, Lanman, Hernandez
-
-Purpose:
-
-Myriad research has examined how people determine whether statements are truthful or deceptive. However, pristine, socially sterile experimental paradigms can overlook factors that likely influence real‐world detection accuracy. One factor that remains unclear is how another evaluator's belief that a statement is truthful or deceptive influences an individual's own veracity assessment. The current study examined how access to external veracity judgements ostensibly provided by laypeople, police or AI influenced participants' veracity ratings.
-
-Method:
-
-In a series of four experiments…</description>
-</item>
-<item>
-<title>Giving support to the oath approach in stated preference surveys based on evidence from a lie detection mechanism</title>
-<link>https://doi.org/10.3368/le.103.2.103124-0102r1</link>
-<guid isPermaLink="false">10.3368/le.103.2.103124-0102r1</guid>
-<pubDate>Thu, 10 Dec 2026 18:45:38 +0900</pubDate>
-<description>[한글 제목] 거짓말 탐지 기법의 증거를 바탕으로 한 명시적 선호도 조사에서 ‘선서 방식’을 뒷받침하는 연구
-Land Economics · Crastes dit Sourd, Mahieu, Zawojska
-
-Stated preference surveys are widely used to estimate the economic value of non-market goods, although the validity of these estimates is often questioned. Several approaches have been proposed to improve the reliability of stated preferences, including the oath approach, in which respondents affirm that they will provide truthful answers. We compare this with a lie detection approach designed to encourage truthful responses. The two approaches are evaluated in a public-and private-good context. We find that both the oath and lie detection approaches significantly reduce willingness to pay.</description>
-</item>
-<item>
-<title>What About Me? Children’s Experiences of Children’s Advocacy Centers and Barnahus: A Systematic Scoping Review</title>
-<link>https://doi.org/10.1177/15248380261504984</link>
-<guid isPermaLink="false">10.1177/15248380261504984</guid>
-<pubDate>Thu, 10 Dec 2026 06:45:39 +0900</pubDate>
-<description>[한글 제목] ‘나는 어쩌지?’ 아동 옹호 센터와 바르나후스에서 아동들이 겪은 경험: 체계적 탐색적 문헌고찰
-Trauma, Violence, &amp; Abuse · Haahr-Pedersen, Hardeberg Bach, Trainor, Hansen
-
-Child abuse can have serious consequences for children’s health and well-being, making timely and effective intervention essential. Immediate support is often centered around the multidisciplinary and child-centered response models such as Children’s Advocacy Centers (CAC) and Barnahus (BH). Emerging research highlights the importance of including children’s own voices in service organization, underscoring the need to synthesize this literature to better understand how service provision can be improved. The present scoping review aimed to systematically synthesize evidence on children’s firsth…</description>
 </item>
 </channel></rss>
