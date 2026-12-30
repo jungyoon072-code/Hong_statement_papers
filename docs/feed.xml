@@ -5,6 +5,15 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Childhood Sexual Abuse, Disclosure, Self-Esteem, and Experience in Close Relationships among Young Adults</title>
+<link>https://doi.org/10.56975/ijcrt.v14i12.403695</link>
+<guid isPermaLink="false">10.56975/ijcrt.v14i12.403695</guid>
+<pubDate>Thu, 31 Dec 2026 02:39:39 +0900</pubDate>
+<description>International Journal of Creative Research Thoughts · Joshi, Tomar
+
+Childhood Sexual Abuse (CSA) is a proufound trauma which can have enduring psychological and interpersonal implications. Sharing about such experience could have different implications but disclosure is not merely about revealing the trauma as it is a complex process shaped by fear, shame, anticipated reactions, and access to support. The present study aims to examine self-esteem and experience in close relationships to the history of CSA and disclosure status. A target population consisting of young adults between the ages of 18-25 years was studied using Rosenberg Self-Esteem Scale (RSES) an…</description>
+</item>
+<item>
 <title>Unlocking parole board hearing interviews: a closer look at the questions asked</title>
 <link>https://doi.org/10.1080/1068316x.2026.2784981</link>
 <guid isPermaLink="false">10.1080/1068316x.2026.2784981</guid>
@@ -572,15 +581,5 @@ Computational materials databases have become central infrastructure for data-dr
 <pubDate>Fri, 11 Dec 2026 06:45:35 +0900</pubDate>
 <description>[한글 제목] 인공지능이 다기준 의사결정(MCDM) 분야의 전문가 면담에 혁명을 일으킬 수 있을까? 대규모 언어 모델을 기반으로 한 정보 도출 프레임워크
 Engineering Applications of Artificial Intelligence · Önden</description>
-</item>
-<item>
-<title>Confounding Factors in Speech-based Deception Detection: Evidence from Real-Life Trial Data</title>
-<link>https://doi.org/10.32520/stmsi.v15i12.7141</link>
-<guid isPermaLink="false">10.32520/stmsi.v15i12.7141</guid>
-<pubDate>Fri, 11 Dec 2026 06:45:35 +0900</pubDate>
-<description>[한글 제목] 음성 기반 거짓말 탐지에서의 혼동 요인: 실제 재판 데이터에 기반한 증거
-SISTEMASI · Alsaffar
-
-The Real-Life Trial dataset (121 courtroom clips, 56 speakers) is the standard benchmark for high-stakes deception detection, and audio-based classifiers trained on it report accuracies of 75–96%. This study tests whether such results reflect deception or the speaker and the recording. Every clip was annotated with an anonymised speaker identity and perceived gender, validated against a neural speaker-verification model (AUC 0.988). Four acoustic representations (47 prosodic and spectral features, eGeMAPS, ComParE-2016 and a pretrained speaker embedding) were evaluated with nested cross-valida…</description>
 </item>
 </channel></rss>
