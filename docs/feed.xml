@@ -5,6 +5,15 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>An Exploratory Pilot Study of the The Micro Confession Method of Interrogation: A Supplementary and Legal-Minded Approach to Police Interviewing</title>
+<link>https://doi.org/10.56331/ijps.v5i2.17611</link>
+<guid isPermaLink="false">10.56331/ijps.v5i2.17611</guid>
+<pubDate>Thu, 31 Dec 2026 11:35:55 +0900</pubDate>
+<description>International Journal of Police Science · Ponce, W. Alex Edmonds, Castro, Mills, Kennedy, Ryan 외
+
+The objective of this pilot study was to start the process of validating The Micro Confession Method of Interrogation (MCMI). The MCMI is a complimentary interrogation technique developed for law-enforcement investigators to help them solidify relationships with prosecutors on eliciting critical variables of interest. The development of the MCMI took into account what a prosecutor needs to strengthen the quality of evidence derived from an interrogation after the first admission of guilt. We hypothesized that prosecutors would rate the quality of information gleaned from the MCMI interviews wo…</description>
+</item>
+<item>
 <title>Childhood Sexual Abuse, Disclosure, Self-Esteem, and Experience in Close Relationships among Young Adults</title>
 <link>https://doi.org/10.56975/ijcrt.v14i12.403695</link>
 <guid isPermaLink="false">10.56975/ijcrt.v14i12.403695</guid>
@@ -573,13 +582,5 @@ The widespread application of artificial intelligence (AI) has profoundly transf
 Data Express in Materials · Miao, Jianghao, Tenglong, Jianguo, Yin, Sheng 외
 
 Computational materials databases have become central infrastructure for data-driven discovery of inorganic materials, yet their growth remains strikingly uneven across property families. This perspective synthesizes a systematic survey of mainstream density functional theory (DFT) software, the computational cost and credibility of nineteen material-property families, and the coverage of existing computational databases, into a coherent picture of where the field stands and where it should go. We show that the ecosystem of first-principles codes is methodologically mature: for nearly every pr…</description>
-</item>
-<item>
-<title>Can Artificial Intelligence revolutionize expert interviews in Multi-Criteria Decision Making? A framework for elicitation based on large language models</title>
-<link>https://doi.org/10.1016/j.engappai.2026.116817</link>
-<guid isPermaLink="false">10.1016/j.engappai.2026.116817</guid>
-<pubDate>Fri, 11 Dec 2026 06:45:35 +0900</pubDate>
-<description>[한글 제목] 인공지능이 다기준 의사결정(MCDM) 분야의 전문가 면담에 혁명을 일으킬 수 있을까? 대규모 언어 모델을 기반으로 한 정보 도출 프레임워크
-Engineering Applications of Artificial Intelligence · Önden</description>
 </item>
 </channel></rss>
