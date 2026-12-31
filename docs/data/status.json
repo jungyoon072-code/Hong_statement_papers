@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T02:51:45+09:00",
+ "generated_at": "2027-01-01T06:45:36+09:00",
  "mode": "수집",
  "rescan_reason": "",
  "sources": {
@@ -19,8 +19,8 @@
    "name": "OpenAlex"
   },
   "s2": {
-   "state": "warn",
-   "msg": "Semantic Scholar 가 바빠서 이번에는 건너뜀(다음 실행 때 다시 시도)",
+   "state": "ok",
+   "msg": "",
    "name": "Semantic Scholar"
   },
   "unpaywall": {
@@ -52,8 +52,8 @@
   },
   "lcp": {
    "ok": true,
-   "fetched": 2,
-   "since": "2026-12-20"
+   "fetched": 1,
+   "since": "2026-12-28"
   },
   "pcl": {
    "ok": true,
@@ -92,8 +92,8 @@
   },
   "jipop": {
    "ok": true,
-   "fetched": 2,
-   "since": "2026-12-15"
+   "fetched": 1,
+   "since": "2026-12-28"
   },
   "tva": {
    "ok": true,
@@ -113,12 +113,12 @@
   "jiv": {
    "ok": true,
    "fetched": 8,
-   "since": "2026-12-27"
+   "since": "2026-12-28"
   },
   "jecp": {
    "ok": true,
    "fetched": 4,
-   "since": "2026-12-27"
+   "since": "2026-12-28"
   },
   "jcsa": {
    "ok": true,
@@ -127,8 +127,8 @@
   },
   "acta": {
    "ok": true,
-   "fetched": 34,
-   "since": "2026-12-27"
+   "fetched": 32,
+   "since": "2026-12-28"
   },
   "front": {
    "ok": true,
@@ -152,8 +152,8 @@
   },
   "cjb": {
    "ok": true,
-   "fetched": 2,
-   "since": "2026-12-04"
+   "fetched": 1,
+   "since": "2026-12-28"
   },
   "mem": {
    "ok": true,
@@ -188,7 +188,7 @@
  },
  "counts": {
   "total": 844,
-  "new_this_run": 2,
+  "new_this_run": 0,
   "removed_this_run": 0,
   "pending": 13,
   "journals_ok": 30,
@@ -206,5 +206,5 @@
   "초록이 아직 공개되지 않은 논문 13편은 초록이 나오면 다시 판별합니다."
  ],
  "openalex_key": true,
- "last_success": "2027-01-01T02:51:45+09:00"
+ "last_success": "2027-01-01T06:45:36+09:00"
 }
