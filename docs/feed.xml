@@ -5,6 +5,26 @@
 <description>진술 신빙성 평가·거짓말 탐지·수사면담·아동 진술 분야 주요 학술지의 새 논문을 매일 모아 보여 줍니다</description>
 <language>ko</language>
 <item>
+<title>Crossing Borders in Eyewitness Research: A Comparative Study of Zambian and Dutch Mock Witness Statement Quality</title>
+<link>https://doi.org/10.1002/jip.70032</link>
+<guid isPermaLink="false">10.1002/jip.70032</guid>
+<pubDate>Fri, 01 Jan 2027 02:51:45 +0900</pubDate>
+<description>Journal of Investigative Psychology and Offender Profiling · Rooze, Machacha, de Bruïne, van Veldhuizen
+
+In an increasingly globalised world, investigative interviews must align with the Méndez Principles by accounting for cultural factors that shape eyewitness memory and reporting. In an online quasi‐experiment (
+N
+= 91), we compared testimonies from mock eyewitnesses from Zambia and The Netherlands. Participants watched and were interviewed about footage of an armed robbery. We assessed differences in report length, accuracy, detail type (central vs. background), and suggestibility. Dutch eyewitness reports were longer and included more details, but their word‐detail ratio (i.e., detailedness) …</description>
+</item>
+<item>
+<title>The gap between individualized education programs and classroom practice: experiences of students with disabilities in inclusive physical education in Türkiye</title>
+<link>https://doi.org/10.3389/fpsyg.2026.2021548</link>
+<guid isPermaLink="false">10.3389/fpsyg.2026.2021548</guid>
+<pubDate>Fri, 01 Jan 2027 02:51:45 +0900</pubDate>
+<description>Frontiers in Psychology · Şahin Demirbaş, Beyazoğlu
+
+Individualized education programs (IEPs) are central to inclusive practice, yet little is known about their role in inclusive physical education classrooms, particularly outside Western contexts. This study examined the IEP–practice gap in inclusive middle school physical education in Türkiye, using policy–practice gap and ecological–bioecological lenses. A qualitative multiple embedded case study was conducted within a critical realist paradigm with six physical education teachers (aged 23–44) and eight students with RAM-certified special educational needs in six public middle schools (eight …</description>
+</item>
+<item>
 <title>An Exploratory Pilot Study of the The Micro Confession Method of Interrogation: A Supplementary and Legal-Minded Approach to Police Interviewing</title>
 <link>https://doi.org/10.56331/ijps.v5i2.17611</link>
 <guid isPermaLink="false">10.56331/ijps.v5i2.17611</guid>
@@ -562,25 +582,5 @@ The article discusses the development of forensic linguistic examination at a ti
 Social Work/Maatskaplike Werk · Tau, Mokwele, Smith
 
 Child sexual abuse affects both victims and their non-offending caregivers, who often experience shock, anger and confusion following disclosure. Despite this, interventions frequently prioritise the child, leaving caregivers’ needs unaddressed. This study explored the intervention strategies of designated social workers to support non-offending caregivers after child sexual abuse disclosure, guided by Bronfenbrenner’s ecological systems theory and trauma-focused cognitive behavioural therapy. A qualitative descriptive design was used with 13 designated social workers from a selected welfare d…</description>
-</item>
-<item>
-<title>Reconstructing Financial Statement Analysis Courses in the AI Era: An OBE-Based Approach to Accounting and Financial Management Education</title>
-<link>https://doi.org/10.57239/pjlss-2026-24.2.026</link>
-<guid isPermaLink="false">10.57239/pjlss-2026-24.2.026</guid>
-<pubDate>Sat, 12 Dec 2026 06:45:46 +0900</pubDate>
-<description>[한글 제목] AI 시대에 맞춘 재무제표 진술분석 과정 재구축: 회계 및 재무 관리 교육을 위한 OBE 기반 접근법
-Pakistan Journal of Life and Social Sciences (PJLSS) · Chen, Mu, Cai
-
-The widespread application of artificial intelligence (AI) has profoundly transformed the accounting and financial management industry, creating new demands for professionals with digital financial analysis competencies. Traditional Financial Statement Analysis courses are increasingly insufficient to meet the evolving requirements of accounting education and the development of digital financial management professionals. This study adopts Outcome-Based Education (OBE) as its theoretical framework and restructures the Financial Statement Analysis course around clearly defined learning outcomes.…</description>
-</item>
-<item>
-<title>A Roadmap for Inorganic Computational Materials Databases: Capabilities, Credibility, Coverage, and the Open Frontier</title>
-<link>https://doi.org/10.3724/deim-20260023</link>
-<guid isPermaLink="false">10.3724/deim-20260023</guid>
-<pubDate>Sat, 12 Dec 2026 06:45:46 +0900</pubDate>
-<description>[한글 제목] 무기계산재료 데이터베이스를 위한 로드맵: 기능, 신빙성, 포괄성, 그리고 개척해야 할 새로운 영역
-Data Express in Materials · Miao, Jianghao, Tenglong, Jianguo, Yin, Sheng 외
-
-Computational materials databases have become central infrastructure for data-driven discovery of inorganic materials, yet their growth remains strikingly uneven across property families. This perspective synthesizes a systematic survey of mainstream density functional theory (DFT) software, the computational cost and credibility of nineteen material-property families, and the coverage of existing computational databases, into a coherent picture of where the field stands and where it should go. We show that the ecosystem of first-principles codes is methodologically mature: for nearly every pr…</description>
 </item>
 </channel></rss>
